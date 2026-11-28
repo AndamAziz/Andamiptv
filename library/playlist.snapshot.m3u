@@ -511,7 +511,7 @@ https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_1/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="FALCON 2"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/eatoqkLf.jpg"tvg-chno=""group-title="Sports":http-referrer="",FALCON 2
 http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_2/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="ASO SPORT"tvg-id=""tvg-logo=""tvg-chno=""group-title="Sports":http-referrer="",ASO SPORT
+#EXTINF:-1 tvg-name="ASO SPORT"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/aso-sport.jpg"tvg-chno=""group-title="Sports":http-referrer="",ASO SPORT
 http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/aso_sport/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="SOLO SPORTS"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/we8ooCbf.png"tvg-chno=""group-title="Sports":http-referrer="",SOLO SPORTS
 http://yusftsoreforver.ddns.net/live/ar/xx/solo/solo_1_hd/index.m3u8
