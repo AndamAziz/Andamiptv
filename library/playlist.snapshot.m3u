@@ -514,8 +514,10 @@ http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_1/tracks-v1a1/mo
 http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_2/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="ASO SPORT"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/aso-sport.jpg"tvg-chno=""group-title="Sports":http-referrer="",ASO SPORT
 http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/aso_sport/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="SOLO SPORTS"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/we8ooCbf.png"tvg-chno=""group-title="Sports":http-referrer="",SOLO SPORTS
-http://yusftsoreforver.ddns.net/live/ar/xx/solo/solo_1_hd/index.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 1"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-03-8dba706e-a572-4cd5-a5e9-f3da1b90b5b1.jpg"tvg-chno=""group-title="Sports":http-referrer="",Alwan Sport 1
+https://183.giatvcdn.com/giatv/giatv-avasporttestkrdtv4/avasporttestkrdtv4/playlist.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 3"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-03-8dba706e-a572-4cd5-a5e9-f3da1b90b5b1.jpg"tvg-chno=""group-title="Sports":http-referrer="",Alwan Sport 5
+https://andam.uk/ytlive/sport1you/index.m3u8
 #EXTINF:-1 tvg-name="NRT SPORT"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-79a2df00-ba4e-478e-8643-b88389879db9.jpg"tvg-chno=""group-title="Sports":http-referrer="",NRT SPORT
 https://andam.uk/ytlive/nrtsport/index.m3u8
 #EXTINF:-1 tvg-name="Hi SPORTS HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/gen-hi-sports.png"tvg-chno=""group-title="Sports":http-referrer="",Hi SPORTS HD
@@ -540,10 +542,6 @@ https://lbgo.bozztv.com/ssh101/live/biner-zaxo/chunks.m3u8
 https://cp11.adabmedia.com/hls2/tv3test.m3u8
 #EXTINF:-1 tvg-name="VARZESH SPORT"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/5647fc1154-w.png"tvg-chno=""group-title="Sports":http-referrer="",VARZESH SPORT
 https://cp11.adabmedia.com/hls2/varzeshtest.m3u8
-#EXTINF:-1 tvg-name="Alwan Sport 1"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-03-8dba706e-a572-4cd5-a5e9-f3da1b90b5b1.jpg"tvg-chno=""group-title="Sports":http-referrer="",Alwan Sport 1
-https://183.giatvcdn.com/giatv/giatv-avasporttestkrdtv4/avasporttestkrdtv4/playlist.m3u8
-#EXTINF:-1 tvg-name="Alwan Sport 3"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-03-8dba706e-a572-4cd5-a5e9-f3da1b90b5b1.jpg"tvg-chno=""group-title="Sports":http-referrer="",Alwan Sport 5
-https://andam.uk/ytlive/sport1you/index.m3u8
 #EXTINF:-1 tvg-name="DAZN 3"tvg-id=""tvg-logo="https://arya-image-vault.lovable.app/api/public/i/cc61328d-b73b-423f-8da2-8da308b199f8.jpg"tvg-chno=""group-title="Sports":http-referrer="",DAZN 3
 http://23.237.104.106:8080/DAZN_3/index.m3u8
 #EXTINF:-1 tvg-name="30A Golf Kingdom"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/Lv53nh4.png"tvg-chno=""group-title="Sports":http-referrer="",30A Golf Kingdom
