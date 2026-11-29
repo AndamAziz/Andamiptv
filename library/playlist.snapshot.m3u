@@ -26562,6 +26562,8 @@ https://eu1.tabii.com/apigateway/pbr/v1/media/709585/709583.m3u8
 https://eu1.tabii.com/apigateway/pbr/v1/media/711150/711148.m3u8
 #EXTINF:-1 tvg-name="Kod Adı: Kırlangıç {tmdb-238522} - S04E09"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/qNk2lzqCCjLr9PbRpED7n8fF9q0.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Kod Adı: Kırlangıç {tmdb-238522} - S04E09
 https://eu1.tabii.com/apigateway/pbr/v1/media/712386/712385.m3u8
+#EXTINF:-1 tvg-name="Kod Adı: Kırlangıç {tmdb-238522} - S04E10"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/qNk2lzqCCjLr9PbRpED7n8fF9q0.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Kod Adı: Kırlangıç {tmdb-238522} - S04E10
+https://eu1.tabii.com/apigateway/pbr/v1/media/714408/714407.m3u8
 #EXTINF:-1 tvg-name="Kudüs Fatihi: Selahaddin Eyyubi {tmdb-232132} - S01E06"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/5bljg22nvfS0eP320L5GFYJz3Zb.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Kudüs Fatihi: Selahaddin Eyyubi {tmdb-232132} - S01E06
 https://eu1.tabii.com/apigateway/pbr/v1/media/255466/255465.m3u8
 #EXTINF:-1 tvg-name="Kudüs Fatihi: Selahaddin Eyyubi {tmdb-232132} - S01E07"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/5bljg22nvfS0eP320L5GFYJz3Zb.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Kudüs Fatihi: Selahaddin Eyyubi {tmdb-232132} - S01E07
@@ -42520,3 +42522,5 @@ https://hlszone.com/cdn/hls/deea37746ab8b74f748af79d6e320733/master.txt
 https://hlszone.com/cdn/hls/f9cd8e38e37eaec554df4ff2d689caed/master.txt
 #EXTINF:-1 tvg-name="The Fixers {tmdb-312663} - S01E10"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mZ0rPTMe9XfrWRUAeoJzr62cyIa.jpg"tvg-chno=""tvg-type="series"group-title="Asian Drama":http-referrer="",The Fixers {tmdb-312663} - S01E10
 https://hlszone.com/cdn/hls/7da99ee47a705818ce8cd175a73b11f0/master.txt
+#EXTINF:-1 tvg-name="ABU DHABI SPORTS 1"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/hri4fiax.png"tvg-chno=""group-title="Sports":http-referrer="",ABU DHABI SPORTS 1
+http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/admn/abu_dhabi_sports_1_hd/tracks-v1a1/mono.ts.m3u8
