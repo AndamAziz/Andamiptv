@@ -19424,7 +19424,7 @@ https://amg00841-amg00841c10-samsung-gb-3033.playouts.now.amagi.tv/playlist/amg0
 https://d49k4i5y48mxv.cloudfront.net/SONO66.m3u8
 #EXTINF:-1 tvg-name="DEFA TV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/tvl-defa-tv-de.png"tvg-chno=""group-title="Free Streaming (FAST)":http-referrer="",DEFA TV
 https://wdrmediagroup-defatv-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Dennis and Gnasher"tvg-id=""tvg-logo=""tvg-chno=""group-title="Free Streaming (FAST)":http-referrer="",Dennis and Gnasher
+#EXTINF:-1 tvg-name="Dennis and Gnasher" tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/DennisandGnasher1996.jpg/1280px-DennisandGnasher1996.jpg" tvg-chno="" group-title="Free Streaming (FAST)" http-referrer="",Dennis and Gnasher
 https://d1upcw8nab85tc.cloudfront.net/dngn.m3u8
 #EXTINF:-1 tvg-name="Dhar Mann TV"tvg-id=""tvg-logo=""tvg-chno=""group-title="Free Streaming (FAST)":http-referrer="",Dhar Mann TV
 https://d3p03mkvhnk6ll.cloudfront.net/playlist.m3u8
