@@ -496,6 +496,8 @@ https://ssai.aniview.com/api/v1/mpd/stream.mpd?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]
 https://di4chcy8fb6ab.cloudfront.net/11002/88817993/hls/playlist.m3u8?ads.xumo_channelId=88817993&ads.csid=hisensechannels_us_lionsgate50centaction_ssai&ads.caid=Lionsgate50CentAction&ads.asnw=&ads._fw_content_language=en&ads._fw_content_category=IAB1-7&ads._fw_content_genre=television&ads._fw_coppa=0&ads.xumo_contentId=4256&ads.xumo_contentName=Lionsgate50CentAction&ads.xumo_providerId=4256&ads.xumo_providerName=Lionsgate50CentAction&ads._fw_content_rating=TV-14&ads.xumo_streamId=88817993&ads._fw_h_x_country=US&ads.platform=%5BPLATFORM%5D&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_ifa=%5BIFA%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_player_width=1920&ads._fw_player_height=1080&ads._fw_is_lat=%5BIS_LAT%5D&ads._fw_us_privacy=%5BUS_PRIVACY%5D&ads._fw_gdpr_consent=&ads._fw_gdpr=0&ads.gpp=%5BGPP%5D&ads.gpp_sid=%5BGPP_SID%5D&ads._fw_app_bundle=%5BAPP_BUNDLE%5D&ads.appVersion=%5BAPP_VERSION%5D&ads.appName=%5BAPP_NAME%5D&ads.vauth=%5BVAUTH%5D&ads._fw_app_store_url=%5BAPP_STORE_URL%5D&ads.vidaa_ads_param=1188362017&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=9587
 #EXTINF:-1 tvg-name="Urban Action Channel"tvg-id="LN_E1323824-8949-45C5-B8B9-DF36E8B84232"tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/E1323824-8949-45C5-B8B9-DF36E8B84232/3-1x1.png"tvg-chno=""group-title="BEIN MOVIES":http-referrer="",Urban Action Channel
 https://s2host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config2/d/PNYXCTA5SUANEQZBS1IR/hls3/now_-1m_15s/m.m3u8?ads.rating=TV14&ads.vast_id=SGL111&ads.channel_name=Urban%20Action%20Channel&ads.content_genre=Action%2CEntertainment%2CMovies&ads.content_series=Black%20Fist&ads.ic=IAB1-5&ads.provider=Global%20Media&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&width=1920&app_version=0.0.0&ccpa_us_privacy=1YNY&device_devicetype=desktop_web&height=1080&ip_addr=185.217.168.164&ads.cdnhost=s2host3.localnow.api.cms.amdvids.com&ads.playbackid=E1323824-8949-45C5-B8B9-DF36E8B84232&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=E1323824-8949-45C5-B8B9-DF36E8B84232&ads.n4=content_name&ads.v4=EPG%20%7C%20Urban%20Action%20Channel&ads.n21=content_custom_2_param&ads.v21=AMDB012650&ads.n22=gpp_sid&ads.v22=&ads.n23=channel_ext_id&ads.v23=61fd7d64e3997954db1a70b5&ads.n24=device_make&ads.v24=&ads.n25=content_type&ads.v25=channel&ads.n26=app_name&ads.v26=&ads.n27=gpp&ads.v27=&ads.n28=app_version&ads.v28=0.0.0&ads.n29=content_custom_1_param&ads.v29=E1323824-8949-45C5-B8B9-DF36E8B84232&ads.n30=content_livestream&ads.v30=1&ads.n31=ifa_type&ads.v31=&ads.n32=did&ads.v32=&ads.n33=us_privacy&ads.v33=1YNY&ads.n34=ua&ads.v34=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n35=pos&ads.v35=midroll&ads.n36=channel_id&ads.v36=E1323824-8949-45C5-B8B9-DF36E8B84232&ads.n37=content_provider&ads.v37=urban-action-channel&ads.n38=dnt&ads.v38=&ads.n39=channel_brand_id&ads.v39=AMDB012650&ads.n40=app_store_url&ads.v40=&ads.n41=channel_name&ads.v41=EPG%20%20Urban%20Action%20Channel&ads.n42=device_type&ads.v42=&ads.n43=url&ads.v43=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n44=channel_language&ads.v44=en&ads.n45=channel_rating&ads.v45=TV-PG&ads.n46=channel_corp&ads.v46=SotalCloud%20INC&ads.n47=channel_title&ads.v47=EPG%20%20Urban%20Action%20Channel&ads.n48=content_producer_name&ads.v48=SotalCloud%20INC&ads.n49=content_custom_3_param&ads.v49=channel&ads.n50=cust_devicename&ads.v50=desktop_web&ads.n51=app_bundle&ads.v51=&ads.n52=channel_genre&ads.v52=Action%2FAdventure&ads.n53=device_model&ads.v53=&ads.n54=network_name&ads.v54=urban-action-channel&ads.n55=ip&ads.v55=185.217.168.164&ads.n56=channel_company_id&ads.v56=AMDP500264&ads.n57=h&ads.v57=1080&ads.n58=w&ads.v58=1920
+#EXTINF:-1 tvg-name="ABU DHABI SPORTS 2"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/hri4fiax.png"tvg-chno=""group-title="Sports":http-referrer="",ABU DHABI SPORTS 2
+http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/admn/abu_dhabi_sports_2_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="THAMANYA 1"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/NFT59WZq.png"tvg-chno=""group-title="Sports":http-referrer="",THAMANYA 1
 http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/thamanya/thamanya_1hevc/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="THAMANYA 2"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/NFT59WZq.png"tvg-chno=""group-title="Sports":http-referrer="",THAMANYA 2
@@ -512,8 +514,12 @@ http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_1/tracks-v1a1/mo
 http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_2/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="ASO SPORT"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/aso-sport.jpg"tvg-chno=""group-title="Sports":http-referrer="",ASO SPORT
 http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/aso_sport/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="SOLO SPORTS"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/we8ooCbf.png"tvg-chno=""group-title="Sports":http-referrer="",SOLO SPORTS
-http://yusftsoreforver.ddns.net/live/ar/xx/solo/solo_1_hd/index.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 1"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-03-8dba706e-a572-4cd5-a5e9-f3da1b90b5b1.jpg"tvg-chno=""group-title="Sports":http-referrer="",Alwan Sport 1
+https://183.giatvcdn.com/giatv/giatv-avasporttestkrdtv4/avasporttestkrdtv4/playlist.m3u8
+#EXTINF:-1 tvg-name="Alwan Sport 3"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-03-8dba706e-a572-4cd5-a5e9-f3da1b90b5b1.jpg"tvg-chno=""group-title="Sports":http-referrer="",Alwan Sport 5
+https://andam.uk/ytlive/sport1you/index.m3u8
+#EXTINF:-1 tvg-name="ge TV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/ge-tv.png"tvg-chno=""group-title="Sports":http-referrer="",ge TV
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8
 #EXTINF:-1 tvg-name="NRT SPORT"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-79a2df00-ba4e-478e-8643-b88389879db9.jpg"tvg-chno=""group-title="Sports":http-referrer="",NRT SPORT
 https://andam.uk/ytlive/nrtsport/index.m3u8
 #EXTINF:-1 tvg-name="Hi SPORTS HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/gen-hi-sports.png"tvg-chno=""group-title="Sports":http-referrer="",Hi SPORTS HD
@@ -538,10 +544,6 @@ https://lbgo.bozztv.com/ssh101/live/biner-zaxo/chunks.m3u8
 https://cp11.adabmedia.com/hls2/tv3test.m3u8
 #EXTINF:-1 tvg-name="VARZESH SPORT"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/5647fc1154-w.png"tvg-chno=""group-title="Sports":http-referrer="",VARZESH SPORT
 https://cp11.adabmedia.com/hls2/varzeshtest.m3u8
-#EXTINF:-1 tvg-name="Alwan Sport 2"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-03-8dba706e-a572-4cd5-a5e9-f3da1b90b5b1.jpg"tvg-chno=""group-title="Sports":http-referrer="",Alwan Sport 4
-https://blcco.linkip.org/live/3460_.m3u8
-#EXTINF:-1 tvg-name="Alwan Sport 3"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-03-8dba706e-a572-4cd5-a5e9-f3da1b90b5b1.jpg"tvg-chno=""group-title="Sports":http-referrer="",Alwan Sport 5
-https://andam.uk/ytlive/sport1you/index.m3u8
 #EXTINF:-1 tvg-name="DAZN 3"tvg-id=""tvg-logo="https://arya-image-vault.lovable.app/api/public/i/cc61328d-b73b-423f-8da2-8da308b199f8.jpg"tvg-chno=""group-title="Sports":http-referrer="",DAZN 3
 http://23.237.104.106:8080/DAZN_3/index.m3u8
 #EXTINF:-1 tvg-name="30A Golf Kingdom"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/Lv53nh4.png"tvg-chno=""group-title="Sports":http-referrer="",30A Golf Kingdom
@@ -1113,7 +1115,7 @@ https://amg00886-uktvmedialimite-uktvplayfullthrottle-samsunguk-36uja.amagi.tv/p
 #EXTINF:-1 tvg-name="viju+ Sport"tvg-id="vijuPlusSport.ru@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/fXESG0l.png"tvg-chno=""group-title="Sports":http-referrer="",viju+ Sport
 http://stream.mcquack.net/333/index.m3u8
 #EXTINF:-1 tvg-name="Win Sports"tvg-id="WinSports.co@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/DuSSrHV.png"tvg-chno=""group-title="Sports":http-referrer="",Win Sports
-http://138.121.15.230:9002/WIN-SPORT/index.m3u8
+https://stream1.bitred.cl/nuestra-tele/index.m3u8
 #EXTINF:-1 tvg-name="World Poker Tour"tvg-id="WorldPokerTour.us@Poland"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/98kLMjj.png"tvg-chno=""group-title="Sports":http-referrer="",World Poker Tour
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102
 #EXTINF:-1 tvg-name="World Poker Tour"tvg-id="WorldPokerTour.us@UK"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/98kLMjj.png"tvg-chno=""group-title="Sports":http-referrer="",World Poker Tour
@@ -19424,7 +19426,7 @@ https://amg00841-amg00841c10-samsung-gb-3033.playouts.now.amagi.tv/playlist/amg0
 https://d49k4i5y48mxv.cloudfront.net/SONO66.m3u8
 #EXTINF:-1 tvg-name="DEFA TV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/tvl-defa-tv-de.png"tvg-chno=""group-title="Free Streaming (FAST)":http-referrer="",DEFA TV
 https://wdrmediagroup-defatv-1-eu.rakuten.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Dennis and Gnasher"tvg-id=""tvg-logo=""tvg-chno=""group-title="Free Streaming (FAST)":http-referrer="",Dennis and Gnasher
+#EXTINF:-1 tvg-name="Dennis and Gnasher" tvg-id="" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/DennisandGnasher1996.jpg/1280px-DennisandGnasher1996.jpg" tvg-chno="" group-title="Free Streaming (FAST)" http-referrer="",Dennis and Gnasher
 https://d1upcw8nab85tc.cloudfront.net/dngn.m3u8
 #EXTINF:-1 tvg-name="Dhar Mann TV"tvg-id=""tvg-logo=""tvg-chno=""group-title="Free Streaming (FAST)":http-referrer="",Dhar Mann TV
 https://d3p03mkvhnk6ll.cloudfront.net/playlist.m3u8
@@ -25344,6 +25346,8 @@ https://eu1.tabii.com/apigateway/pbr/v1/media/709597/709596.m3u8
 https://eu1.tabii.com/apigateway/pbr/v1/media/711166/711164.m3u8
 #EXTINF:-1 tvg-name="Teşkilat {tmdb-119806} - S07E10"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/d9deRu03wbPIokp4qveLzrlUTLW.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Teşkilat {tmdb-119806} - S07E10
 https://eu1.tabii.com/apigateway/pbr/v1/media/712397/712395.m3u8
+#EXTINF:-1 tvg-name="Teşkilat {tmdb-119806} - S07E11"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/d9deRu03wbPIokp4qveLzrlUTLW.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Teşkilat {tmdb-119806} - S07E11
+https://eu1.tabii.com/apigateway/pbr/v1/media/714424/714422.m3u8
 #EXTINF:-1 tvg-name="Tuzlu Kahve {tmdb-330784} - S01E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/AnjYaW4K3kPOP6p2XbkwC1vZBeC.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Tuzlu Kahve {tmdb-330784} - S01E01
 https://video.twimg.com/amplify_video/2094911022150664193/pl/012LzKpj_t_ctbyZ.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Tuzlu Kahve {tmdb-330784} - S01E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/AnjYaW4K3kPOP6p2XbkwC1vZBeC.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Tuzlu Kahve {tmdb-330784} - S01E02
@@ -26560,6 +26564,8 @@ https://eu1.tabii.com/apigateway/pbr/v1/media/709585/709583.m3u8
 https://eu1.tabii.com/apigateway/pbr/v1/media/711150/711148.m3u8
 #EXTINF:-1 tvg-name="Kod Adı: Kırlangıç {tmdb-238522} - S04E09"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/qNk2lzqCCjLr9PbRpED7n8fF9q0.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Kod Adı: Kırlangıç {tmdb-238522} - S04E09
 https://eu1.tabii.com/apigateway/pbr/v1/media/712386/712385.m3u8
+#EXTINF:-1 tvg-name="Kod Adı: Kırlangıç {tmdb-238522} - S04E10"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/qNk2lzqCCjLr9PbRpED7n8fF9q0.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Kod Adı: Kırlangıç {tmdb-238522} - S04E10
+https://eu1.tabii.com/apigateway/pbr/v1/media/714408/714407.m3u8
 #EXTINF:-1 tvg-name="Kudüs Fatihi: Selahaddin Eyyubi {tmdb-232132} - S01E06"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/5bljg22nvfS0eP320L5GFYJz3Zb.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Kudüs Fatihi: Selahaddin Eyyubi {tmdb-232132} - S01E06
 https://eu1.tabii.com/apigateway/pbr/v1/media/255466/255465.m3u8
 #EXTINF:-1 tvg-name="Kudüs Fatihi: Selahaddin Eyyubi {tmdb-232132} - S01E07"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/5bljg22nvfS0eP320L5GFYJz3Zb.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Kudüs Fatihi: Selahaddin Eyyubi {tmdb-232132} - S01E07
@@ -42518,3 +42524,5 @@ https://hlszone.com/cdn/hls/deea37746ab8b74f748af79d6e320733/master.txt
 https://hlszone.com/cdn/hls/f9cd8e38e37eaec554df4ff2d689caed/master.txt
 #EXTINF:-1 tvg-name="The Fixers {tmdb-312663} - S01E10"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mZ0rPTMe9XfrWRUAeoJzr62cyIa.jpg"tvg-chno=""tvg-type="series"group-title="Asian Drama":http-referrer="",The Fixers {tmdb-312663} - S01E10
 https://hlszone.com/cdn/hls/7da99ee47a705818ce8cd175a73b11f0/master.txt
+#EXTINF:-1 tvg-name="ABU DHABI SPORTS 1"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/hri4fiax.png"tvg-chno=""group-title="Sports":http-referrer="",ABU DHABI SPORTS 1
+http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/admn/abu_dhabi_sports_1_hd/tracks-v1a1/mono.ts.m3u8

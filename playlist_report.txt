@@ -1,8 +1,8 @@
-M3U Cleaner report - 2026-11-29 04:00:31
+M3U Cleaner report - 2026-11-30 04:34:18
 Source: playlist.m3u
 Output: playlist.m3u
 
-Total channels kept:  21258
+Total channels kept:  21262
 Blocked (blocklist):  0 (KEPT, needs your OK)
 Duplicate links:      0 (KEPT, needs your OK)
 Malformed links:      0 (KEPT, needs your OK)
@@ -10,7 +10,7 @@ Malformed links:      0 (KEPT, needs your OK)
   Kurdish Channels: 184
   BEIN SPORTS AR: 20
   BEIN MOVIES: 43
-  Sports: 445
+  Sports: 447
   National Geographic: 54
   SKY TV: 19
   Kids & Family: 324
@@ -81,7 +81,7 @@ Malformed links:      0 (KEPT, needs your OK)
   Western: 53
   Free Classics: 35
   Unnamed Films: 4
-  Turkish Drama: 5227
+  Turkish Drama: 5229
   Arabic Drama: 48
   Turkish TV Shows: 814
   Documentary Series: 78
