@@ -1388,6 +1388,8 @@ https://d1rqgw5gocwo9i.cloudfront.net/10009/99951459/hls/master.m3u8?ads.xumo_ch
 https://andam.uk/ytlive/riyadiyatv/index.m3u8
 #EXTINF:-1 tvg-name="Nova Sport 1"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/w8k0Lbg.png"tvg-chno=""group-title="Sports":http-referrer="",Nova Sport 1
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport1/live_fullhd
+#EXTINF:-1 tvg-name="ABU DHABI SPORTS 1"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/hri4fiax.png"tvg-chno=""group-title="Sports":http-referrer="",ABU DHABI SPORTS 1
+http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/admn/abu_dhabi_sports_1_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="NAT GEO"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/fc072bd9fa-w.png"tvg-chno=""group-title="National Geographic":http-referrer="",NAT GEO
 http://api.353505.xyz:80/live/123/123/528.ts
 #EXTINF:-1 tvg-name="NAT GEO HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/fc072bd9fa-w.png"tvg-chno=""group-title="National Geographic":http-referrer="",NAT GEO HD
@@ -34006,6 +34008,12 @@ https://eu1.tabii.com/apigateway/pbr/v1/media/709054/709053.m3u8
 https://eu1.tabii.com/apigateway/pbr/v1/media/709079/709078.m3u8
 #EXTINF:-1 tvg-name="İpek'çe Sohbetler - S01E30"tvg-id=""tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w600/q85/52018_0-0-2557-3840.png"tvg-chno=""tvg-type="series"group-title="Documentary Series":http-referrer="",İpek'çe Sohbetler - S01E30
 https://eu1.tabii.com/apigateway/pbr/v1/media/711002/711000.m3u8
+#EXTINF:-1 tvg-name="İpek'çe Sohbetler - S01E31"tvg-id=""tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w600/q85/52018_0-0-2557-3840.png"tvg-chno=""tvg-type="series"group-title="Documentary Series":http-referrer="",İpek'çe Sohbetler - S01E31
+https://eu1.tabii.com/apigateway/pbr/v1/media/713767/713766.m3u8
+#EXTINF:-1 tvg-name="İpek'çe Sohbetler - S01E32"tvg-id=""tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w600/q85/52018_0-0-2557-3840.png"tvg-chno=""tvg-type="series"group-title="Documentary Series":http-referrer="",İpek'çe Sohbetler - S01E32
+https://eu1.tabii.com/apigateway/pbr/v1/media/713929/713927.m3u8
+#EXTINF:-1 tvg-name="İpek'çe Sohbetler - S01E33"tvg-id=""tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w600/q85/52018_0-0-2557-3840.png"tvg-chno=""tvg-type="series"group-title="Documentary Series":http-referrer="",İpek'çe Sohbetler - S01E33
+https://eu1.tabii.com/apigateway/pbr/v1/media/713777/713775.m3u8
 #EXTINF:-1 tvg-name="Parola Vatan: Sıfır Terör - S01E01"tvg-id=""tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w600/q85/51505_0-0-2557-3840.png"tvg-chno=""tvg-type="series"group-title="Documentary Series":http-referrer="",Parola Vatan: Sıfır Terör - S01E01
 https://eu1.tabii.com/apigateway/pbr/v1/media/514040/514039.m3u8
 #EXTINF:-1 tvg-name="Parola Vatan: Sıfır Terör - S01E02"tvg-id=""tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w600/q85/51505_0-0-2557-3840.png"tvg-chno=""tvg-type="series"group-title="Documentary Series":http-referrer="",Parola Vatan: Sıfır Terör - S01E02
@@ -42524,5 +42532,3 @@ https://hlszone.com/cdn/hls/deea37746ab8b74f748af79d6e320733/master.txt
 https://hlszone.com/cdn/hls/f9cd8e38e37eaec554df4ff2d689caed/master.txt
 #EXTINF:-1 tvg-name="The Fixers {tmdb-312663} - S01E10"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mZ0rPTMe9XfrWRUAeoJzr62cyIa.jpg"tvg-chno=""tvg-type="series"group-title="Asian Drama":http-referrer="",The Fixers {tmdb-312663} - S01E10
 https://hlszone.com/cdn/hls/7da99ee47a705818ce8cd175a73b11f0/master.txt
-#EXTINF:-1 tvg-name="ABU DHABI SPORTS 1"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/hri4fiax.png"tvg-chno=""group-title="Sports":http-referrer="",ABU DHABI SPORTS 1
-http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/admn/abu_dhabi_sports_1_hd/tracks-v1a1/mono.ts.m3u8
