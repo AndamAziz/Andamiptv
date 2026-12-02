@@ -267,8 +267,6 @@ http://mmn.mypsx.net:1935/live/mmnhdsport/playlist.m3u8
 https://barham.short.gy/zvgsport.m3u8
 #EXTINF:-1,KU | DUHOK SPORT TV
 http://line.trxdnscloud.ru:80/live/1naebx0n1p/en1cy28eqj/987920.ts
-#EXTINF:-1,KU | AVA SPORT TV
-http://line.trxdnscloud.ru:80/live/1naebx0n1p/en1cy28eqj/1858987.ts
 #EXTINF:-1,KU | 4SPORT TV HD
 http://line.trxdnscloud.ru:80/live/1naebx0n1p/en1cy28eqj/1858986.ts
 #EXTINF:-1,KU | ALKASS TV HD
@@ -631,10 +629,6 @@ http://main.light-ott.net:80/play/live.php?mac=00:1B:79:00:01:02&stream=1667730&
 http://main.light-ott.net:80/play/live.php?mac=00:1B:79:00:01:02&stream=1667778&extension=ts
 #EXTINF:-1 group-title="┃KURD┃ KURDISH DVB-T",┃KURD DVB-T┃ ATV✦
 http://main.light-ott.net:80/play/live.php?mac=00:1B:79:00:01:02&stream=1667788&extension=ts
-#EXTINF:-1 group-title="┃KURD┃ KURDISH DVB-T",┃KURD DVB-T┃ AVA Sport fhd
-http://main.light-ott.net:80/play/live.php?mac=00:1B:79:00:01:02&stream=1667734&extension=ts
-#EXTINF:-1 group-title="┃KURD┃ KURDISH DVB-T",┃KURD DVB-T┃ AVA SPORT HD
-http://main.light-ott.net:80/play/live.php?mac=00:1B:79:00:01:02&stream=1667726&extension=ts
 #EXTINF:-1 group-title="┃KURD┃ KURDISH DVB-T",┃KURD DVB-T┃ AZADI HD
 http://main.light-ott.net:80/play/live.php?mac=00:1B:79:00:01:02&stream=1667797&extension=ts
 #EXTINF:-1 group-title="┃KURD┃ KURDISH DVB-T",┃KURD DVB-T┃ BABOLLY HD
