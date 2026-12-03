@@ -621,10 +621,6 @@ http://main.light-ott.net:80/play/live.php?mac=00:1B:79:00:01:02&stream=1667786&
 http://main.light-ott.net:80/play/live.php?mac=00:1B:79:00:01:02&stream=1667787&extension=ts
 #EXTINF:-1 group-title="┃KURD┃ KURDISH DVB-T",┃KURD DVB-T┃ ASMAN HD
 http://main.light-ott.net:80/play/live.php?mac=00:1B:79:00:01:02&stream=1667772&extension=ts
-#EXTINF:-1 group-title="┃KURD┃ KURDISH DVB-T",┃KURD DVB-T┃ ASO Sport fhd
-http://main.light-ott.net:80/play/live.php?mac=00:1B:79:00:01:02&stream=1667733&extension=ts
-#EXTINF:-1 group-title="┃KURD┃ KURDISH DVB-T",┃KURD DVB-T┃ ASO SPORT HD
-http://main.light-ott.net:80/play/live.php?mac=00:1B:79:00:01:02&stream=1667730&extension=ts
 #EXTINF:-1 group-title="┃KURD┃ KURDISH DVB-T",┃KURD DVB-T┃ ATV 2✦
 http://main.light-ott.net:80/play/live.php?mac=00:1B:79:00:01:02&stream=1667778&extension=ts
 #EXTINF:-1 group-title="┃KURD┃ KURDISH DVB-T",┃KURD DVB-T┃ ATV✦
