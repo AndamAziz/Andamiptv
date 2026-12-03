@@ -405,10 +405,6 @@ http://main.light-ott.net:80/play/live.php?mac=00:1B:79:00:01:02&stream=1667807&
 http://main.light-ott.net:80/play/live.php?mac=00:1B:79:00:01:02&stream=1667694&extension=ts
 #EXTINF:-1,KU | BEIN SPORT NEWS HD
 http://iptvhouse.pro:80/live/7598066813/503118f6f7/544476.m3u8
-#EXTINF:-1,KU | BEIN SPORT 1 8K SD
-http://iptvhouse.pro:80/live/7598066813/503118f6f7/544474.m3u8
-#EXTINF:-1,KU | BEIN SPORT 2 8K SD
-http://iptvhouse.pro:80/live/7598066813/503118f6f7/544473.m3u8
 #EXTINF:-1,KU | NETFLIX ACTION HD
 http://vip2.sharkhost.xyz:80/live/9143315182/7352465335/487989.m3u8
 #EXTINF:-1,KU | NETFLIX ACTION 2 HD
