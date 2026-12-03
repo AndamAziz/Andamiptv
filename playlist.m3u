@@ -5181,7 +5181,7 @@ https://cdn4.mjunoon.tv:8087/streamtest/146M/playlist.m3u8
 #EXTINF:-1 tvg-name="360 TV"tvg-id="360.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/agn47sQ.png"tvg-chno=""group-title="News":http-referrer="",360 TV
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 #EXTINF:-1 tvg-name="365 News"tvg-id="365News.pk@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/8I6PWof.png"tvg-chno=""group-title="News":http-referrer="",365 News
-https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8
+https://cdn4.mjunoon.tv:8087/streamtest/140M/playlist.m3u8
 #EXTINF:-1 tvg-name="Aaj Ki Khabar"tvg-id="AajKiKhabar.in@SD"tvg-logo="https://m.media-amazon.com/images/I/71q8sOMPwHL.png"tvg-chno=""group-title="News":http-referrer="",Aaj Ki Khabar
 https://stream.ottlive.co.in/aajkikhabar/index.m3u8
 #EXTINF:-1 tvg-name="ABC News Live"tvg-id="ABCNewsLive.us@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"tvg-chno=""group-title="News":http-referrer="",ABC News Live
