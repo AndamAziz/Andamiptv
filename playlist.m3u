@@ -52,7 +52,7 @@ https://cp11.adabmedia.com/hls2/tv3test.m3u8
 #EXTINF:-1 tvg-name="Gali Kurdistan+"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-04-350abf4b-821d-4044-9a91-89349cd36ca5.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Gali Kurdistan+
 http://live.host247.net/gk/gkplus/index.m3u8
 #EXTINF:-1 tvg-name="Kurdistan TV"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-04-dc501854-6da1-4406-918a-6925c48a2ac8.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Kurdistan TV
-https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
+https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-name="KHAK TV"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-04-dde6792e-a3e9-4a20-91f7-6784441da5ec.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",KHAK TV
 http://khakhd.ddns.net:1935/stream/khakhd/playlist.m3u8
 #EXTINF:-1 tvg-name="ZAGROZ KU"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-ecc5730c-a9b7-4496-9278-0bc562e77fd9.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",ZAGROZ KU
