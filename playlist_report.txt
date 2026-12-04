@@ -1,8 +1,8 @@
-M3U Cleaner report - 2026-12-03 22:21:42
+M3U Cleaner report - 2026-12-04 11:42:34
 Source: playlist.m3u
 Output: playlist.m3u
 
-Total channels kept:  21264
+Total channels kept:  21266
 Blocked (blocklist):  0 (KEPT, needs your OK)
 Duplicate links:      6 (KEPT, needs your OK)
 Malformed links:      0 (KEPT, needs your OK)
@@ -63,7 +63,7 @@ Malformed links:      0 (KEPT, needs your OK)
   Uncategorized: 75
   KURDISH-دۆبلاژ: 195
   KURDISH-ژێرنوس: 9
-  FARSI: 6
+  FARSI: 7
   Action: 75
   Adventure: 15
   Animation: 13
@@ -81,7 +81,7 @@ Malformed links:      0 (KEPT, needs your OK)
   Western: 53
   Free Classics: 35
   Unnamed Films: 4
-  Turkish Drama: 5231
+  Turkish Drama: 5232
   Arabic Drama: 48
   Turkish TV Shows: 814
   Documentary Series: 81

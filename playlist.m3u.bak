@@ -19804,6 +19804,8 @@ https://andam.uk/vod/video_d13a2a/index.m3u8
 https://vz-436f3b70-ee3.b-cdn.net/5d36e882-9d58-444e-b66a-e14ce1fcc27d/1920x1080/video.m3u8
 #EXTINF:-1 tvg-name="Hotel Rwanda _ هوتێڵ ڕواندا {tmdb-205}"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/p3pHw85UMZPegfMZBA6dZ06yarm.jpg"tvg-chno=""tvg-type="movie"group-title="KURDISH-ژێرنوس":http-referrer="",Hotel Rwanda _ هوتێڵ ڕواندا {tmdb-205}
 https://vz-436f3b70-ee3.b-cdn.net/097befda-d4e2-4dad-8aaf-59ffa2d779cc/1920x1080/video.m3u8
+#EXTINF:-1 tvg-name="The Anothr Self _ آن دیگری {tmdb-1601900}"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/soibPsirXDv9UGdBWu6XBxSIKoV.jpg"tvg-chno=""tvg-type="movie"group-title="FARSI":http-referrer="",The Anothr Self _ آن دیگری {tmdb-1601900}
+https://s1.sargarmi.af/drive4/Movie/F04/An.Digari.1080p-sargarmi.af.mp4
 #EXTINF:-1 tvg-name="The Lizard _ مارمێلکە {tmdb-75404}"tvg-id=""tvg-logo="https://m.media-amazon.com/images/M/MV5BZmY2NjRmNmItYWRhZC00OTgzLWIyYzEtMzhhZjZkYjQ3OWYxXkEyXkFqcGc@._V1_FMjpg_UX718_.jpg"tvg-chno=""tvg-type="movie"group-title="FARSI":http-referrer="",The Lizard _ مارمێلکە {tmdb-75404}
 https://streaming.imvbox.com/media/4052/1280x720/1280x720.m3u8
 #EXTINF:-1 tvg-name="Cease Fire _ ئاگربەست {tmdb-44074}"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-08-2e234d04-0342-4ac0-8fce-5c2213a8beb7.jpg"tvg-chno=""tvg-type="movie"group-title="FARSI":http-referrer="",Cease Fire _ ئاگربەست {tmdb-44074}
@@ -25966,6 +25968,8 @@ https://vmcdn.ciner.com.tr/ht/2026/11/12/41DEEABD9480EA5B566DCCBDDFAF8998_1920x1
 https://vmcdn.ciner.com.tr/ht/2026/11/19/DE72DCC9845FC4285714595CD1B1AE70_1920x1080.mp4
 #EXTINF:-1 tvg-name="Muhtemel Aşk {tmdb-322499} - S01E23"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/kGZ6DDHe7XrZiys3dwEAwSmHU7f.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Muhtemel Aşk {tmdb-322499} - S01E23
 https://vmcdn.ciner.com.tr/ht/2026/11/26/C2E9FB952A8BB233C52302F165E55639_1920x1080.mp4
+#EXTINF:-1 tvg-name="Muhtemel Aşk {tmdb-322499} - S01E24"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/kGZ6DDHe7XrZiys3dwEAwSmHU7f.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Muhtemel Aşk {tmdb-322499} - S01E24
+https://vmcdn.ciner.com.tr/ht/2026/12/03/8170A78A39626B37851A0232985DDAFD_1920x1080.mp4
 #EXTINF:-1 tvg-name="Password - S01E01"tvg-id=""tvg-logo=""tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Password - S01E01
 https://kanaldvod.duhnet.tv/hls/9/On/password1blm/password1blm_2400.mp4
 #EXTINF:-1 tvg-name="Password - S01E02"tvg-id=""tvg-logo=""tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Password - S01E02
