@@ -36,7 +36,7 @@ http://line.trxdnscloud.ru:80/live/1naebx0n1p/en1cy28eqj/818054.ts
 #EXTINF:-1 tvg-name="NRT SPORT"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-79a2df00-ba4e-478e-8643-b88389879db9.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT SPORT
 https://andam.uk/ytlive/nrtsport/index.m3u8
 #EXTINF:-1 tvg-name="AVA SPORT TV"tvg-id=""tvg-logo="https://cv19.panaccess.com/public/images/10187/ava_sport.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",AVA SPORT TV
-https://183.giatvcdn.com/giatv/giatv-yusfstoreavasport/yusfstoreavasport/playlist.m3u8
+https://andam.uk/ytlive/dang/index.m3u8
 #EXTINF:-1 tvg-name="Biner Sport"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-04-4d81d374-c026-49b3-bb7b-64c51b7e08b2.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Biner Sport
 https://lbgo.bozztv.com/ssh101/live/biner-zaxo/chunks.m3u8
 #EXTINF:-1 tvg-name="Gewher Sport"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-01-8d278736-be6b-4a95-8225-a8008307d382.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Gewher Sport
@@ -52,7 +52,7 @@ https://cp11.adabmedia.com/hls2/tv3test.m3u8
 #EXTINF:-1 tvg-name="Gali Kurdistan+"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-04-350abf4b-821d-4044-9a91-89349cd36ca5.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Gali Kurdistan+
 http://live.host247.net/gk/gkplus/index.m3u8
 #EXTINF:-1 tvg-name="Kurdistan TV"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-04-dc501854-6da1-4406-918a-6925c48a2ac8.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Kurdistan TV
-https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8
+https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8
 #EXTINF:-1 tvg-name="KHAK TV"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-04-dde6792e-a3e9-4a20-91f7-6784441da5ec.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",KHAK TV
 http://khakhd.ddns.net:1935/stream/khakhd/playlist.m3u8
 #EXTINF:-1 tvg-name="ZAGROZ KU"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-ecc5730c-a9b7-4496-9278-0bc562e77fd9.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",ZAGROZ KU
@@ -370,30 +370,28 @@ http://line.trxdnscloud.ru:80/live/1naebx0n1p/en1cy28eqj/324572.ts
 #EXTINF:-1 tvg-name="Kurdmax Sorani"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-09-26-1ade9d85-23c5-40ce-95c0-b179297dc072.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="https://www.kurdmax.tv/",Kurdmax Sorani
 #EXTVLCOPT:http-referrer=https://www.kurdmax.tv/
 https://stream.kurdmax.tv/app/kurdmax-sorani1/medialist_917977731947844006_hls.m3u8
-#EXTINF:-1 tvg-id="bein1" tvg-name="BEIN SPORTS HD 1 (Server 1)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-7d656c60-0416-4ecb-b01d-fdf9bb489b0d.png" group-title="BEIN SPORTS AR",BEIN SPORTS 1
+#EXTINF:-1 tvg-id="bein1" tvg-name="BEIN SPORTS HD 1 (Server 1)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-7d656c60-0416-4ecb-b01d-fdf9bb489b0d.png" group-title="BEIN SPORTS AR",beIN Sport 1
 https://balance.footballii.ir/hls2/bein1.m3u8
-#EXTINF:-1 tvg-id="bein1" tvg-name="BEIN SPORTS HD 1 (Server 2)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-7d656c60-0416-4ecb-b01d-fdf9bb489b0d.png" group-title="BEIN SPORTS AR",BEIN SPORTS 1
-http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_1_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="bein1" tvg-name="BEIN SPORTS HD 1 (Server 3)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-7d656c60-0416-4ecb-b01d-fdf9bb489b0d.png" group-title="BEIN SPORTS AR",BEIN SPORTS 1
-https://cp11.adabmedia.com/hls2/bein1.m3u8
-#EXTINF:-1 tvg-id="bein2" tvg-name="BEIN SPORTS HD 2 (Server 1)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-d83286ba-3e3a-457e-a86f-c934a8259528.png" group-title="BEIN SPORTS AR",BEIN SPORTS 2
-http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_2_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="bein2" tvg-name="BEIN SPORTS HD 2 (Server 2)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-d83286ba-3e3a-457e-a86f-c934a8259528.png" group-title="BEIN SPORTS AR",BEIN SPORTS 2
+#EXTINF:-1 tvg-id="bein1" tvg-name="BEIN SPORTS HD 1 (Server 2)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-7d656c60-0416-4ecb-b01d-fdf9bb489b0d.png" group-title="BEIN SPORTS AR",beIN Sport 1
+http://dzfwdsyttejhrryw4t.freedynamicdns.net/live/ar/qa/bein/bein_sport_1_hd/index.m3u8
+#EXTINF:-1 tvg-id="bein2" tvg-name="BEIN SPORTS HD 2 (Server 1)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-d83286ba-3e3a-457e-a86f-c934a8259528.png" group-title="BEIN SPORTS AR",beIN Sport 2
+http://dzfwdsyttejhrryw4t.freedynamicdns.net/live/ar/qa/bein/bein_sport_2_hd/index.m3u8
+#EXTINF:-1 tvg-id="bein2" tvg-name="BEIN SPORTS HD 2 (Server 2)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-d83286ba-3e3a-457e-a86f-c934a8259528.png" group-title="BEIN SPORTS AR",beIN Sport 2
 https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8
-#EXTINF:-1 tvg-id="bein3" tvg-name="BEIN SPORTS HD 3 (Server 1)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-23e3aa25-92ba-4493-98a5-c821a83cac64.png" group-title="BEIN SPORTS AR",BEIN SPORTS 3
-http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_3_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="BEIN SPORTS 4"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/io-bein-sports-4.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",BEIN SPORTS 4
-http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_4_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="BEIN SPORTS 5"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/io-bein-sports-5.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",BEIN SPORTS 5
-http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_5_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="BEIN SPORTS 6"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/io-bein-sports-6.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",BEIN SPORTS 6
-http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_6_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="BEIN SPORTS 7"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-7225fe18-08e4-41e0-907e-491103309baf.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",BEIN SPORTS 7
-http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_7_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="BEIN SPORTS 8"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/xoCWfJ2p.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",BEIN SPORTS 8
-http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_8_hd/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="BEIN SPORTS 9"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/tYxzMDEU.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",BEIN SPORTS 9
-http://fgadsfadsfadsfdsf.servequake.com/live/ar/qa/bein/bein_sport_9_hd/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="bein3" tvg-name="BEIN SPORTS HD 3 (Server 1)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-23e3aa25-92ba-4493-98a5-c821a83cac64.png" group-title="BEIN SPORTS AR",beIN Sport 3
+http://dzfwdsyttejhrryw4t.freedynamicdns.net/live/ar/qa/bein/bein_sport_3_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sport 4"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/io-bein-sports-4.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",beIN Sport 4
+http://dzfwdsyttejhrryw4t.freedynamicdns.net/live/ar/qa/bein/bein_sport_4_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sport 5"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/io-bein-sports-5.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",beIN Sport 5
+http://dzfwdsyttejhrryw4t.freedynamicdns.net/live/ar/qa/bein/bein_sport_5_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sport 6"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/io-bein-sports-6.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",beIN Sport 6
+http://dzfwdsyttejhrryw4t.freedynamicdns.net/live/ar/qa/bein/bein_sport_6_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sport 7"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-7225fe18-08e4-41e0-907e-491103309baf.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",beIN Sport 7
+http://dzfwdsyttejhrryw4t.freedynamicdns.net/live/ar/qa/bein/bein_sport_7_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sport 8"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/xoCWfJ2p.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",beIN Sport 8
+http://dzfwdsyttejhrryw4t.freedynamicdns.net/live/ar/qa/bein/bein_sport_8_hd/index.m3u8
+#EXTINF:-1 tvg-name="beIN Sport 9"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/tYxzMDEU.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",beIN Sport 9
+http://dzfwdsyttejhrryw4t.freedynamicdns.net/live/ar/qa/bein/bein_sport_9_hd/index.m3u8
 #EXTINF:-1 tvg-name="BEIN SPORT"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/RLrMBlm-w.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",BEIN SPORT
 https://tvsen6.aynaott.com/beinsports/index.m3u8
 #EXTINF:-1 tvg-name="beIN SPORTS XTRA"tvg-id=""tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",beIN SPORTS XTRA
@@ -431,7 +429,7 @@ https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-
 #EXTINF:-1 tvg-name="Action Movies 2"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/b44ca581ff.png"tvg-chno=""group-title="BEIN MOVIES":http-referrer="",Action Movies 2
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-name="Action Movies 3"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/b44ca581ff.png"tvg-chno=""group-title="BEIN MOVIES":http-referrer="",Action Movies 3
-https://lightning-actionhollywood-xiaomi.amagi.tv/playlist480p.m3u8
+https://lightning-actionhollywood-xiaomi.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Movie Hub Action"tvg-id="c5cbd4129753f5732d7160596440404f"tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/c5cbd4129753f5732d7160596440404f/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1741793611093_Movie_Hub_Action_260x147.png"tvg-chno="282"group-title="BEIN MOVIES":http-referrer="",Movie Hub Action
 https://jmp2.uk/rok-c5cbd4129753f5732d7160596440404f.m3u8
 #EXTINF:-1 tvg-name="Telecine Action"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/BHYWG0h.png"tvg-chno=""group-title="BEIN MOVIES":http-referrer="",Telecine Action
@@ -496,8 +494,6 @@ https://ssai.aniview.com/api/v1/mpd/stream.mpd?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]
 https://di4chcy8fb6ab.cloudfront.net/11002/88817993/hls/playlist.m3u8?ads.xumo_channelId=88817993&ads.csid=hisensechannels_us_lionsgate50centaction_ssai&ads.caid=Lionsgate50CentAction&ads.asnw=&ads._fw_content_language=en&ads._fw_content_category=IAB1-7&ads._fw_content_genre=television&ads._fw_coppa=0&ads.xumo_contentId=4256&ads.xumo_contentName=Lionsgate50CentAction&ads.xumo_providerId=4256&ads.xumo_providerName=Lionsgate50CentAction&ads._fw_content_rating=TV-14&ads.xumo_streamId=88817993&ads._fw_h_x_country=US&ads.platform=%5BPLATFORM%5D&ads.xumo_ifaType=%5BIFA_TYPE%5D&ads.xumo_ifa=%5BIFA%5D&ads._fw_devicetype=3-Connected_TV&ads._fw_device_model=%5BDEVICE_MODEL%5D&ads._fw_deviceMake=%5BDEVICE_MAKE%5D&ads._fw_player_width=1920&ads._fw_player_height=1080&ads._fw_is_lat=%5BIS_LAT%5D&ads._fw_us_privacy=%5BUS_PRIVACY%5D&ads._fw_gdpr_consent=&ads._fw_gdpr=0&ads.gpp=%5BGPP%5D&ads.gpp_sid=%5BGPP_SID%5D&ads._fw_app_bundle=%5BAPP_BUNDLE%5D&ads.appVersion=%5BAPP_VERSION%5D&ads.appName=%5BAPP_NAME%5D&ads.vauth=%5BVAUTH%5D&ads._fw_app_store_url=%5BAPP_STORE_URL%5D&ads.vidaa_ads_param=1188362017&ads.vidaa_ads_contentType=600007&ads.vidaa_ads_contentId=9587
 #EXTINF:-1 tvg-name="Urban Action Channel"tvg-id="LN_E1323824-8949-45C5-B8B9-DF36E8B84232"tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/E1323824-8949-45C5-B8B9-DF36E8B84232/3-1x1.png"tvg-chno=""group-title="BEIN MOVIES":http-referrer="",Urban Action Channel
 https://s2host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config2/d/PNYXCTA5SUANEQZBS1IR/hls3/now_-1m_15s/m.m3u8?ads.rating=TV14&ads.vast_id=SGL111&ads.channel_name=Urban%20Action%20Channel&ads.content_genre=Action%2CEntertainment%2CMovies&ads.content_series=Black%20Fist&ads.ic=IAB1-5&ads.provider=Global%20Media&page_url=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ua=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&width=1920&app_version=0.0.0&ccpa_us_privacy=1YNY&device_devicetype=desktop_web&height=1080&ip_addr=185.217.168.164&ads.cdnhost=s2host3.localnow.api.cms.amdvids.com&ads.playbackid=E1323824-8949-45C5-B8B9-DF36E8B84232&ads.n1=rule_id&ads.v1=E7BB7BA1-D932-4E65-BD9F-93731E6E87C5-1744054592&ads.n3=qp_content_id&ads.v3=E1323824-8949-45C5-B8B9-DF36E8B84232&ads.n4=content_name&ads.v4=EPG%20%7C%20Urban%20Action%20Channel&ads.n21=content_custom_2_param&ads.v21=AMDB012650&ads.n22=gpp_sid&ads.v22=&ads.n23=channel_ext_id&ads.v23=61fd7d64e3997954db1a70b5&ads.n24=device_make&ads.v24=&ads.n25=content_type&ads.v25=channel&ads.n26=app_name&ads.v26=&ads.n27=gpp&ads.v27=&ads.n28=app_version&ads.v28=0.0.0&ads.n29=content_custom_1_param&ads.v29=E1323824-8949-45C5-B8B9-DF36E8B84232&ads.n30=content_livestream&ads.v30=1&ads.n31=ifa_type&ads.v31=&ads.n32=did&ads.v32=&ads.n33=us_privacy&ads.v33=1YNY&ads.n34=ua&ads.v34=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n35=pos&ads.v35=midroll&ads.n36=channel_id&ads.v36=E1323824-8949-45C5-B8B9-DF36E8B84232&ads.n37=content_provider&ads.v37=urban-action-channel&ads.n38=dnt&ads.v38=&ads.n39=channel_brand_id&ads.v39=AMDB012650&ads.n40=app_store_url&ads.v40=&ads.n41=channel_name&ads.v41=EPG%20%20Urban%20Action%20Channel&ads.n42=device_type&ads.v42=&ads.n43=url&ads.v43=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n44=channel_language&ads.v44=en&ads.n45=channel_rating&ads.v45=TV-PG&ads.n46=channel_corp&ads.v46=SotalCloud%20INC&ads.n47=channel_title&ads.v47=EPG%20%20Urban%20Action%20Channel&ads.n48=content_producer_name&ads.v48=SotalCloud%20INC&ads.n49=content_custom_3_param&ads.v49=channel&ads.n50=cust_devicename&ads.v50=desktop_web&ads.n51=app_bundle&ads.v51=&ads.n52=channel_genre&ads.v52=Action%2FAdventure&ads.n53=device_model&ads.v53=&ads.n54=network_name&ads.v54=urban-action-channel&ads.n55=ip&ads.v55=185.217.168.164&ads.n56=channel_company_id&ads.v56=AMDP500264&ads.n57=h&ads.v57=1080&ads.n58=w&ads.v58=1920
-#EXTINF:-1 tvg-name="ABU DHABI SPORTS 2"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/hri4fiax.png"tvg-chno=""group-title="Sports":http-referrer="",ABU DHABI SPORTS 2
-http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/admn/abu_dhabi_sports_2_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="THAMANYA 1"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/NFT59WZq.png"tvg-chno=""group-title="Sports":http-referrer="",THAMANYA 1
 http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/thamanya/thamanya_1hevc/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="THAMANYA 2"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/NFT59WZq.png"tvg-chno=""group-title="Sports":http-referrer="",THAMANYA 2
@@ -513,7 +509,7 @@ http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_1/tracks-v1a1/mo
 #EXTINF:-1 tvg-name="FALCON 2"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/eatoqkLf.jpg"tvg-chno=""group-title="Sports":http-referrer="",FALCON 2
 http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/falcone_2/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="ASO SPORT"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/aso-sport.jpg"tvg-chno=""group-title="Sports":http-referrer="",ASO SPORT
-http://fgadsfadsfadsfdsf.servequake.com/live/ku/ku/unit/aso_sport/tracks-v1a1/mono.ts.m3u8
+http://dzfwdsyttejhrryw4t.freedynamicdns.net/live/ku/ku/unit/aso_sport/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Alwan Sport 1"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-03-8dba706e-a572-4cd5-a5e9-f3da1b90b5b1.jpg"tvg-chno=""group-title="Sports":http-referrer="",Alwan Sport 1
 https://183.giatvcdn.com/giatv/giatv-avasporttestkrdtv4/avasporttestkrdtv4/playlist.m3u8
 #EXTINF:-1 tvg-name="Alwan Sport 3"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-03-8dba706e-a572-4cd5-a5e9-f3da1b90b5b1.jpg"tvg-chno=""group-title="Sports":http-referrer="",Alwan Sport 5
@@ -1343,7 +1339,7 @@ http://315e5a5d.ottrast.com/iptv/8XFKA8883W9M5K/12077/index.m3u8
 #EXTINF:-1 tvg-name="Vinh Long TV 4"tvg-id="VinhLongTV4.vn@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/ARhIkvR.png"tvg-chno=""group-title="Sports":http-referrer="",Vinh Long TV 4
 https://dethich.pw/thvl4/index.m3u8
 #EXTINF:-1 tvg-name="Willow Sports"tvg-id="WillowSports.us@HD"tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png"tvg-chno=""group-title="Sports":http-referrer="",Willow Sports
-https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
+https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
 #EXTINF:-1 tvg-name="World of Freesports"tvg-id="WorldofFreesports.de@Poland"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/lta5Mog.png"tvg-chno=""group-title="Sports":http-referrer="",World of Freesports
 https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-mainstreammediafreesportsintl-rakuten/CDN/master.m3u8
 #EXTINF:-1 tvg-name="World of Freesports"tvg-id="WorldofFreesports.de@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/lta5Mog.png"tvg-chno=""group-title="Sports":http-referrer="",World of Freesports
@@ -1388,8 +1384,6 @@ https://d1rqgw5gocwo9i.cloudfront.net/10009/99951459/hls/master.m3u8?ads.xumo_ch
 https://andam.uk/ytlive/riyadiyatv/index.m3u8
 #EXTINF:-1 tvg-name="Nova Sport 1"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/w8k0Lbg.png"tvg-chno=""group-title="Sports":http-referrer="",Nova Sport 1
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport1/live_fullhd
-#EXTINF:-1 tvg-name="ABU DHABI SPORTS 1"tvg-id=""tvg-logo="https://wenevan.lovable.app/i/hri4fiax.png"tvg-chno=""group-title="Sports":http-referrer="",ABU DHABI SPORTS 1
-http://fgadsfadsfadsfdsf.servequake.com/live/ar/sa/admn/abu_dhabi_sports_1_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="NAT GEO"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/fc072bd9fa-w.png"tvg-chno=""group-title="National Geographic":http-referrer="",NAT GEO
 http://api.353505.xyz:80/live/123/123/528.ts
 #EXTINF:-1 tvg-name="NAT GEO HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/fc072bd9fa-w.png"tvg-chno=""group-title="National Geographic":http-referrer="",NAT GEO HD
@@ -2183,7 +2177,7 @@ https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
 #EXTINF:-1 tvg-name="Caillou"tvg-id="Caillou.fr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/RgKaoe4.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Caillou
 https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
 #EXTINF:-1 tvg-name="TRTcocuk"tvg-id=""tvg-logo="https://i.postimg.cc/j5HprcXp/TRT-Chuchak-200.png"tvg-chno=""group-title="Kids & Family":http-referrer="",TRTcocuk
-https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8
+https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="BET TV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/346b95dce1-w.png"tvg-chno=""group-title="Movies TV":http-referrer="",BET TV
 http://0v6ltnhf.virelloso.top/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/30018/index.m3u8
 #EXTINF:-1 tvg-name="Gravitas Movies"tvg-id="GravitasMovies.us@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/H2hD4vT.png"tvg-chno=""group-title="Movies TV":http-referrer="",Gravitas Movies
@@ -4435,7 +4429,7 @@ https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
 #EXTINF:-1 tvg-name="CityNews Calgary"tvg-id="CityNewsCalgary.ca@SD"tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png"tvg-chno=""group-title="News":http-referrer="",CityNews Calgary
 https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
 #EXTINF:-1 tvg-name="CityNews Edmonton"tvg-id="CityNewsEdmonton.ca@SD"tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png"tvg-chno=""group-title="News":http-referrer="",CityNews Edmonton
-https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2Mbps.m3u8
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
 #EXTINF:-1 tvg-name="CityNews Toronto"tvg-id="CityNewsToronto.ca@SD"tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png"tvg-chno=""group-title="News":http-referrer="",CityNews Toronto
 https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
 #EXTINF:-1 tvg-name="CityNews Vancouver"tvg-id="CityNewsVancouver.ca@SD"tvg-logo="https://m.media-amazon.com/images/I/51Icdznow+L.png"tvg-chno=""group-title="News":http-referrer="",CityNews Vancouver
@@ -5185,7 +5179,7 @@ https://cdn4.mjunoon.tv:8087/streamtest/146M/playlist.m3u8
 #EXTINF:-1 tvg-name="360 TV"tvg-id="360.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/agn47sQ.png"tvg-chno=""group-title="News":http-referrer="",360 TV
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 #EXTINF:-1 tvg-name="365 News"tvg-id="365News.pk@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/8I6PWof.png"tvg-chno=""group-title="News":http-referrer="",365 News
-https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8
+https://cdn4.mjunoon.tv:8087/streamtest/140M/playlist.m3u8
 #EXTINF:-1 tvg-name="Aaj Ki Khabar"tvg-id="AajKiKhabar.in@SD"tvg-logo="https://m.media-amazon.com/images/I/71q8sOMPwHL.png"tvg-chno=""group-title="News":http-referrer="",Aaj Ki Khabar
 https://stream.ottlive.co.in/aajkikhabar/index.m3u8
 #EXTINF:-1 tvg-name="ABC News Live"tvg-id="ABCNewsLive.us@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/ABC_News_Live_logo_2021.svg/960px-ABC_News_Live_logo_2021.svg.png"tvg-chno=""group-title="News":http-referrer="",ABC News Live
@@ -5201,7 +5195,7 @@ https://live.legitpro.co.in/cnnnews/index.m3u8
 #EXTINF:-1 tvg-name="AL24 News"tvg-id="AL24News.dz@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/vyVEXYL.png"tvg-chno=""group-title="News":http-referrer="",AL24 News
 https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/playlist.m3u8
 #EXTINF:-1 tvg-name="Al Alam Al Yawm"tvg-id="AlAlamAlYawm.sa@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/aAGjAoW.png"tvg-chno=""group-title="News":http-referrer="",Al Alam Al Yawm
-https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8
+https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Al Ekhbariya"tvg-id="AlEkhbariya.sa@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/WcRlHQm.png"tvg-chno=""group-title="News":http-referrer="",Al Ekhbariya
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8
 #EXTINF:-1 tvg-name="Al Ghad TV"tvg-id="AlGhadTV.eg@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/ga6NXb9.png"tvg-chno=""group-title="News":http-referrer="",Al Ghad TV
@@ -15013,7 +15007,7 @@ https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u
 #EXTINF:-1 tvg-name="NBC 4 Albuquerque NM"tvg-id="KOBDT1.us@SD"tvg-logo=""tvg-chno=""group-title="USA & Canada TV":http-referrer="",NBC 4 Albuquerque NM
 https://amg01942-amg01942c1-stirr-us-10167.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="NTV+"tvg-id="NTVPlus.ca@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/YEUhPBv.png"tvg-chno=""group-title="USA & Canada TV":http-referrer="",NTV+
-https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8
+https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
 #EXTINF:-1 tvg-name="PBS KET2"tvg-id="WKPCDT2.us@SD"tvg-logo=""tvg-chno=""group-title="USA & Canada TV":http-referrer="",PBS KET2
 https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1315484/playlist.m3u8
 #EXTINF:-1 tvg-name="Portlandia"tvg-id="Portlandia.us@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/I4KDvu9.png"tvg-chno=""group-title="USA & Canada TV":http-referrer="",Portlandia
@@ -17445,7 +17439,7 @@ https://video.uitzending.tv:19360/zo34/zo34.m3u8
 #EXTINF:-1 tvg-name="TRT 1"tvg-id="TRT1.tr@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png"tvg-chno=""group-title="Turkey":http-referrer="",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="ATV"tvg-id="ATV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/HyVUwFC.png"tvg-chno=""group-title="Turkey":http-referrer="",ATV
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 #EXTINF:-1 tvg-name="Kanal D"tvg-id="KanalD.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/9o1atM6.png"tvg-chno=""group-title="Turkey":http-referrer="",Kanal D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 #EXTINF:-1 tvg-name="Star TV"tvg-id="StarTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/9O3DHRB.png"tvg-chno=""group-title="Turkey":http-referrer="",Star TV
@@ -24852,6 +24846,8 @@ https://vmcdn.ciner.com.tr/ht/2026/11/12/213C417FCF012367239DC34D46CF4C9E_1920x1
 https://vmcdn.ciner.com.tr/ht/2026/11/18/E9ACA55E179F575E75C689D48E2E2DC8_1920x1080.mp4
 #EXTINF:-1 tvg-name="Sevdan Bir Ateş {tmdb-332679} - S01E12"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/pw5ygPQ3NBMbZoHA7bIl6ZOdvzZ.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Sevdan Bir Ateş {tmdb-332679} - S01E12
 https://vmcdn.ciner.com.tr/ht/2026/11/25/D7294A87CB48033107B076C4F89D194A_1920x1080.mp4
+#EXTINF:-1 tvg-name="Sevdan Bir Ateş {tmdb-332679} - S01E13"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/pw5ygPQ3NBMbZoHA7bIl6ZOdvzZ.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Sevdan Bir Ateş {tmdb-332679} - S01E13
+https://vmcdn.ciner.com.tr/ht/2026/12/02/58C30B176826857F42CBF4C9662954F8_1920x1080.mp4
 #EXTINF:-1 tvg-name="Sevdiğim Sensin {tmdb-306215} - S01E10"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/eVMb930nCNRYGhPlAVRI5hsMdAz.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Sevdiğim Sensin {tmdb-306215} - S01E10
 https://video.twimg.com/amplify_video/2047431294481514496/pl/7jg6Swvhl29bSg8F.m3u8
 #EXTINF:-1 tvg-name="Sevdiğim Sensin {tmdb-306215} - S01E11"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/eVMb930nCNRYGhPlAVRI5hsMdAz.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Sevdiğim Sensin {tmdb-306215} - S01E11

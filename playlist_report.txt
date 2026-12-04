@@ -1,16 +1,16 @@
-M3U Cleaner report - 2026-12-02 18:37:48
+M3U Cleaner report - 2026-12-03 22:21:42
 Source: playlist.m3u
 Output: playlist.m3u
 
-Total channels kept:  21266
+Total channels kept:  21264
 Blocked (blocklist):  0 (KEPT, needs your OK)
-Duplicate links:      0 (KEPT, needs your OK)
+Duplicate links:      6 (KEPT, needs your OK)
 Malformed links:      0 (KEPT, needs your OK)
 
   Kurdish Channels: 184
-  BEIN SPORTS AR: 20
+  BEIN SPORTS AR: 19
   BEIN MOVIES: 43
-  Sports: 447
+  Sports: 445
   National Geographic: 54
   SKY TV: 19
   Kids & Family: 324
@@ -81,7 +81,7 @@ Malformed links:      0 (KEPT, needs your OK)
   Western: 53
   Free Classics: 35
   Unnamed Films: 4
-  Turkish Drama: 5230
+  Turkish Drama: 5231
   Arabic Drama: 48
   Turkish TV Shows: 814
   Documentary Series: 81
@@ -91,3 +91,11 @@ Malformed links:      0 (KEPT, needs your OK)
   Foreign Series: 2367
   Korean Drama: 448
   Asian Drama: 68
+
+Entries that would be removed with --remove (nothing was removed without the owner's OK):
+  [duplicate link] Action Hollywood Movies | https://lightning-actionhollywood-xiaomi.amagi.tv/playlist.m3u8
+  [duplicate link] Willow Sports | https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
+  [duplicate link] TRTcocuk | https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+  [duplicate link] CityNews Edmonton | https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
+  [duplicate link] Mekameleen TV | https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
+  [duplicate link] NTV+ | https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
