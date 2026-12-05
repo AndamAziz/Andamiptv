@@ -1,8 +1,8 @@
-M3U Cleaner report - 2026-12-04 11:42:34
+M3U Cleaner report - 2026-12-05 01:59:32
 Source: playlist.m3u
 Output: playlist.m3u
 
-Total channels kept:  21266
+Total channels kept:  25161
 Blocked (blocklist):  0 (KEPT, needs your OK)
 Duplicate links:      6 (KEPT, needs your OK)
 Malformed links:      0 (KEPT, needs your OK)
@@ -10,7 +10,7 @@ Malformed links:      0 (KEPT, needs your OK)
   Kurdish Channels: 184
   BEIN SPORTS AR: 19
   BEIN MOVIES: 43
-  Sports: 445
+  Sports: 446
   National Geographic: 54
   SKY TV: 19
   Kids & Family: 324
@@ -24,7 +24,7 @@ Malformed links:      0 (KEPT, needs your OK)
   Quran: 512
   Comedy: 216
   Crime & Mystery: 151
-  Reality & Game Shows: 145
+  Reality & Game Shows: 269
   Sci-Fi & Horror: 57
   Classic & Western: 99
   Lifestyle & Travel: 291
@@ -38,7 +38,7 @@ Malformed links:      0 (KEPT, needs your OK)
   Local Channels: 13
   Smart TV Channels: 492
   General: 1
-  USA & Canada TV: 304
+  USA & Canada TV: 333
   Latin America & Spain: 681
   Russia & CIS: 216
   Italy: 87
@@ -60,7 +60,7 @@ Malformed links:      0 (KEPT, needs your OK)
   Israel: 7
   Nordic Countries: 16
   Free Streaming (FAST): 200
-  Uncategorized: 75
+  Uncategorized: 3816
   KURDISH-دۆبلاژ: 195
   KURDISH-ژێرنوس: 9
   FARSI: 7
