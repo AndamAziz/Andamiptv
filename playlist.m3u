@@ -5962,6 +5962,10 @@ https://s8host4.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b
 https://s9host3.localnow.api.cms.amdvids.com/v1/master/c189661feba961c19bc5fb60b57879ee9b84548a/config11/playlist.m3u8?ads.cdnhost=s9host3.localnow.api.cms.amdvids.com&ads.playbackid=F358A202-36D3-44EE-A4B8-E0D08CE958A7&ads.n1=rule_id&ads.v1=F0F2D67E-43F6-4794-9B68-414843159DD7-1747755763&ads.n3=qp_content_id&ads.v3=F358A202-36D3-44EE-A4B8-E0D08CE958A7&ads.n4=content_name&ads.v4=Noticias%20Telemundo%20Ahora&ads.n21=channel_id&ads.v21=F358A202-36D3-44EE-A4B8-E0D08CE958A7&ads.n22=w&ads.v22=1920&ads.n23=channel_ext_id&ads.v23=&ads.n24=app_bundle&ads.v24=&ads.n25=network_name&ads.v25=noticias-telemundo-ahora&ads.n26=gpp&ads.v26=&ads.n27=channel_rating&ads.v27=TV-14&ads.n28=device_type&ads.v28=&ads.n29=device_model&ads.v29=&ads.n30=channel_language&ads.v30=es&ads.n31=channel_name&ads.v31=Noticias%20Telemundo%20Ahora&ads.n32=channel_brand_id&ads.v32=AMDB013262&ads.n33=us_privacy&ads.v33=1YNY&ads.n34=ifa_type&ads.v34=&ads.n35=channel_company_id&ads.v35=AMDP500448&ads.n36=device_make&ads.v36=&ads.n37=cust_devicename&ads.v37=desktop_web&ads.n38=ip&ads.v38=185.217.168.164&ads.n39=content_provider&ads.v39=noticias-telemundo-ahora&ads.n40=pos&ads.v40=midroll&ads.n41=ua&ads.v41=Mozilla%2F5.0%20%28Windows%20NT%2010.0%3B%20Win64%3B%20x64%29%20AppleWebKit%2F537.36%20%28KHTML%2C%20like%20Gecko%29%20Chrome%2F122.0.0.0%20Safari%2F537.36&ads.n42=content_custom_2_param&ads.v42=AMDB013262&ads.n43=app_name&ads.v43=&ads.n44=channel_corp&ads.v44=NBCUniversal&ads.n45=content_type&ads.v45=channel&ads.n46=content_custom_3_param&ads.v46=channel&ads.n47=content_producer_name&ads.v47=NBCUniversal&ads.n48=channel_genre&ads.v48=News&ads.n49=did&ads.v49=&ads.n50=dnt&ads.v50=&ads.n51=content_custom_1_param&ads.v51=F358A202-36D3-44EE-A4B8-E0D08CE958A7&ads.n52=channel_title&ads.v52=Noticias%20Telemundo%20Ahora&ads.n53=gpp_sid&ads.v53=&ads.n54=h&ads.v54=1080&ads.n55=app_version&ads.v55=0.0.0&ads.n56=app_store_url&ads.v56=&ads.n57=url&ads.v57=https%25253A%25252F%25252Flocalnow.com%25252Fchannels%25252Fcbs-news-chicago-hyperlocal&ads.n58=content_livestream&ads.v58=1
 #EXTINF:-1 tvg-name="Onda Cádiz 24h"tvg-id="OndaCadiz.es@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/sOBMnby.png"tvg-chno=""group-title="News":http-referrer="",Onda Cádiz 24h
 https://ondacadiztv.es:30443/octv/24h/playlist.m3u8
+#EXTINF:-1 tvg-name="Ch4Teen"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/pHpFGeg.png"tvg-chno=""group-title="Entertainment":http-referrer="",Ch4Teen
+https://ch14.tv/live/ch4teenclip/playlist.m3u8
+#EXTINF:-1 tvg-name="Ch4Teen"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/pHpFGeg.png"tvg-chno=""group-title="Entertainment":http-referrer="",Ch4Teen
+https://ch14.tv/live/ch4teen1/playlist.m3u8
 #EXTINF:-1 tvg-name="America's Got Talent"tvg-id="3580b15015379c4256440b0e119d46ed"tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/3580b15015379c4256440b0e119d46ed/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1775265472400_AGT_HUD_260x147_CenterAligned.png"tvg-chno="629"group-title="Entertainment":http-referrer="",America's Got Talent
 https://jmp2.uk/rok-3580b15015379c4256440b0e119d46ed.m3u8
 #EXTINF:-1 tvg-name="American Ninja Warrior"tvg-id="eec9d131b4095083a23c485d804c8b2d"tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/eec9d131b4095083a23c485d804c8b2d/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1713548868549_ANW_260x147_2x1_logo_center_align_EFEFEF_transparent_bkgd_roku_PNG.png"tvg-chno="612"group-title="Entertainment":http-referrer="",American Ninja Warrior
@@ -15366,6 +15370,12 @@ https://eu1.tabii.com/apigateway/pbr/v1/media/332519/332518.m3u8
 https://eu1.tabii.com/apigateway/pbr/v1/media/328646/328645.m3u8
 #EXTINF:-1 group-title="USA & Canada TV",Kara Ağaç Destanı 1.Bölüm izle | canlidizi
 https://eu1.tabii.com/apigateway/pbr/v1/media/318674/318672.m3u8
+#EXTINF:-1 tvg-name="CooTel Nicaragua"tvg-id=""tvg-logo=""tvg-chno=""group-title="Latin America & Spain":http-referrer="",CooTel Nicaragua
+http://138.117.4.70:8075/channel9/playlist.m3u8
+#EXTINF:-1 tvg-name="Andorra TV"tvg-id="AndorraTV.ad@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/32/Logo_Andorra_Televisi%C3%B3.png"tvg-chno=""group-title="Latin America & Spain":http-referrer="",Andorra TV
+https://livesg1.rtva.hiway.media/11a6d6f4-ee13-47c7-9c27-7313cf5424e2/manifest.m3u8
+#EXTINF:-1 tvg-name="FTV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/YOr1Oac.png"tvg-chno=""group-title="Latin America & Spain":http-referrer="",FTV
+https://master.tucableip.com/ftvhd/index.m3u8
 #EXTINF:-1 tvg-name="Garage TV Latin America"tvg-id="GarageTVLatinAmerica.ar@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/FqFxog1.png"tvg-chno=""group-title="Latin America & Spain":http-referrer="",Garage TV Latin America
 https://stream1.sersat.com/hls/garagetv.m3u8
 #EXTINF:-1 tvg-name="Canal ViX"tvg-id="US2200005Y2"tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2200005Y2_20241112T001006SQUARE.png"tvg-chno="3920"group-title="Latin America & Spain":http-referrer="",Canal ViX
@@ -17160,6 +17170,8 @@ http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8
 http://stream0.tv41.ru/live.m3u8
 #EXTINF:-1 tvg-name="Югра"tvg-id="UgraTV.ru@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/561FRwI.png"tvg-chno=""group-title="Russia & CIS":http-referrer="",Югра
 https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8
+#EXTINF:-1 tvg-name="Super TV Brescia"tvg-id=""tvg-logo=""tvg-chno=""group-title="Italy":http-referrer="",Super TV Brescia
+http://wms.shared.streamshow.it:1935/supertv/supertv/live.m3u8
 #EXTINF:-1 tvg-name="50 Canale"tvg-id="50Canale.it@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/D3OTRzf.png"tvg-chno=""group-title="Italy":http-referrer="",50 Canale
 https://load-balancer.azotosolutions.com/cdnedge37/canale50/playlist.m3u8
 #EXTINF:-1 tvg-name="Azzurra TV"tvg-id="AzzurraTV.it@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/qWIZNEc.png"tvg-chno=""group-title="Italy":http-referrer="",Azzurra TV
@@ -17750,6 +17762,8 @@ https://tv-trt1.medya.trt.com.tr/master.m3u8
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 #EXTINF:-1 tvg-name="Kanal D"tvg-id="KanalD.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/9o1atM6.png"tvg-chno=""group-title="Turkey":http-referrer="",Kanal D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+#EXTINF:-1 tvg-name="Kanal D"tvg-id="KanalD.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/9o1atM6.png"tvg-chno=""group-title="Turkey":http-referrer="",Kanal D
+https://duhnet.hipodrom.com/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 #EXTINF:-1 tvg-name="Star TV"tvg-id="StarTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/9O3DHRB.png"tvg-chno=""group-title="Turkey":http-referrer="",Star TV
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
 #EXTINF:-1 tvg-name="NOW TV"tvg-id="NOWTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/5EYjWK7.png"tvg-chno=""group-title="Turkey":http-referrer="",NOW TV
@@ -19314,6 +19328,10 @@ https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/playlist.m3u8
 https://srs.u-channel.tv/live/uchannel-tv.m3u8
 #EXTINF:-1 tvg-name="UGTV"tvg-id="UGTV.id@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/iEKDH26.png"tvg-chno=""group-title="Indonesia & Malaysia":http-referrer="",UGTV
 https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8
+#EXTINF:-1 tvg-name="Gaki no Tsukai"tvg-id=""tvg-logo=""tvg-chno=""group-title="Asia":http-referrer="",Gaki no Tsukai
+https://hamada.gaki-no-tsukai.stream/hls/test.m3u8
+#EXTINF:-1 tvg-name="G-eye TV"tvg-id=""tvg-logo=""tvg-chno=""group-title="Asia":http-referrer="",G-eye TV
+https://online.geyetv.com/hls/stream.m3u8
 #EXTINF:-1 tvg-name="BRTV 北京卫视"tvg-id="BeijingSatelliteTV.cn@HD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/vsktAez.png"tvg-chno=""group-title="Asia":http-referrer="",BRTV 北京卫视
 http://go.bkpcp.top/mg/bjws
 #EXTINF:-1 tvg-name="Cần Thơ TV1"tvg-id="CanThoTV.vn@SD"tvg-logo="https://i.ibb.co/MDhNH26J/cantho1-2025.png"tvg-chno=""group-title="Asia":http-referrer="",Cần Thơ TV1
@@ -20896,8 +20914,6 @@ https://hlszone.com/cdn/hls/574d2a30a7f719bbf994db7148b078d7/master.txt
 https://hlszone.com/cdn/hls/12d353f0cae0d573b875a2b513eafc22/master.txt
 #EXTINF:-1 group-title="Uncategorized",The Kardashians 8.Sezon 6.Bölüm izle | canlidizi
 https://hlszone.com/cdn/hls/22ddff27cf82d03db5fe569bea4aa3f7/master.txt
-#EXTINF:-1 group-title="Uncategorized",War 1.Sezon 7.Bölüm izle | canlidizi
-https://hlszone.com/cdn/hls/a1bf6367377cd85ef968a30856994246/master.txt
 #EXTINF:-1 group-title="Uncategorized",The Kardashians 8.Sezon 7.Bölüm izle | canlidizi
 https://hlszone.com/cdn/hls/86ab1f49d4f5a1d8890c809922b9ff45/master.txt
 #EXTINF:-1 group-title="Uncategorized",Outlander: Blood of My Blood 2.Sezon 9.Bölüm izle | canlidizi
@@ -20930,8 +20946,6 @@ https://hlszone.com/cdn/hls/bd9c8ed1d7a7d971bd1c7095d2dae911/master.txt
 https://hlszone.com/cdn/hls/6ddecf9769ca56403b6bd95c1166a4cd/master.txt
 #EXTINF:-1 group-title="Uncategorized",Obsession izle | canlidizi
 https://hlszone.com/cdn/hls/e1fdf53ae583a63324e0160fed06af32/master.txt
-#EXTINF:-1 group-title="Uncategorized",Resident Evil izle | canlidizi
-https://hlszone.com/cdn/hls/b0cb11ee666eec67c430ef09e0248d98/master.txt
 #EXTINF:-1 group-title="Uncategorized",Heart of the Beast izle | canlidizi
 https://hlszone.com/cdn/hls/242b402b888f0549ec28c646e17d6ccf/master.txt
 #EXTINF:-1 group-title="Uncategorized",The Devil’s Plan 3.Sezon 2.Bölüm izle | canlidizi
@@ -20960,52 +20974,20 @@ https://hlszone.com/cdn/hls/ca95cc8665e58266ae3bf9fd0ca6ca64/master.txt
 https://hlszone.com/cdn/hls/de006ef8d95d7467d68d681836923a89/master.txt
 #EXTINF:-1 group-title="Uncategorized",The Devil’s Plan 3.Sezon 14.Bölüm izle | canlidizi
 https://hlszone.com/cdn/hls/c40f418abd0de712068b64d371e939b8/master.txt
-#EXTINF:-1 tvg-name="FTV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/YOr1Oac.png"tvg-chno=""group-title="Uncategorized":http-referrer="",FTV
-https://master.tucableip.com/ftvhd/index.m3u8
-#EXTINF:-1 tvg-name="Andorra TV"tvg-id="AndorraTV.ad@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/32/Logo_Andorra_Televisi%C3%B3.png"tvg-chno=""group-title="Uncategorized":http-referrer="",Andorra TV
-https://livesg1.rtva.hiway.media/11a6d6f4-ee13-47c7-9c27-7313cf5424e2/manifest.m3u8
-#EXTINF:-1 tvg-name="Ch4Teen"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/pHpFGeg.png"tvg-chno=""group-title="Uncategorized":http-referrer="",Ch4Teen
-https://ch14.tv/live/ch4teen1/playlist.m3u8
-#EXTINF:-1 tvg-name="Ch4Teen"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/pHpFGeg.png"tvg-chno=""group-title="Uncategorized":http-referrer="",Ch4Teen
-https://ch14.tv/live/ch4teenclip/playlist.m3u8
-#EXTINF:-1 tvg-name="CooTel Nicaragua"tvg-id=""tvg-logo=""tvg-chno=""group-title="Uncategorized":http-referrer="",CooTel Nicaragua
-http://138.117.4.70:8075/channel9/playlist.m3u8
-#EXTINF:-1 tvg-name="G-eye TV"tvg-id=""tvg-logo=""tvg-chno=""group-title="Uncategorized":http-referrer="",G-eye TV
-https://online.geyetv.com/hls/stream.m3u8
-#EXTINF:-1 tvg-name="Gaki no Tsukai"tvg-id=""tvg-logo=""tvg-chno=""group-title="Uncategorized":http-referrer="",Gaki no Tsukai
-https://hamada.gaki-no-tsukai.stream/hls/test.m3u8
-#EXTINF:-1 tvg-name="Super TV Brescia"tvg-id=""tvg-logo=""tvg-chno=""group-title="Uncategorized":http-referrer="",Super TV Brescia
-http://wms.shared.streamshow.it:1935/supertv/supertv/live.m3u8
-#EXTINF:-1 group-title="Uncategorized",Taşacak Bu Deniz 41.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2128923518788046848/pl/7CPNqbwaxBfvD-Z2.m3u8
 #EXTINF:-1 group-title="Uncategorized",Muhtemel Aşk 24.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2128619552485310464/pl/xRnlGMyTf-V2P98q.m3u8
-#EXTINF:-1 group-title="Uncategorized",Güneşin Doğduğu Yer 11.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2128609444841881600/pl/oVypu4vAMJ8lcM_5.m3u8
 #EXTINF:-1 group-title="Uncategorized",Kızılcık Şerbeti 149.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2128924042723721216/pl/TXf42RqW56EN2I1i.m3u8
-#EXTINF:-1 group-title="Uncategorized",Sevdiğim Sensin 27.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2128601450087337984/pl/AbWn9bG7Co02DHil.m3u8
-#EXTINF:-1 group-title="Uncategorized",Yeraltı 25.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2128233882168270849/pl/ULvhbI7OYpHUwd3H.m3u8
 #EXTINF:-1 group-title="Uncategorized",Sevdan Bir Ateş 13.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2128244913393307648/pl/itzVsng-dp9rRYvJ.m3u8
-#EXTINF:-1 group-title="Uncategorized",Haysiyet 12.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2128604784001228800/pl/myCpfk-V0IkDtsRw.m3u8
-#EXTINF:-1 group-title="Uncategorized",Tuzlu Kahve 13.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2127886283070443520/pl/6LEjPMXCXU6uOkj_.m3u8
 #EXTINF:-1 group-title="Uncategorized",Abi 22.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2105049963549876224/pl/Y2ro3w9btHeg5dfv.m3u8
 #EXTINF:-1 group-title="Uncategorized",Abi 23.Bölüm FINAL izle | canlidizi
 https://video.twimg.com/amplify_video/2107587825998737408/pl/76TDHN7NoRqSisnO.m3u8
-#EXTINF:-1 group-title="Uncategorized",Ömür Usta 9.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2124610592396759040/pl/Ze_7zjczk9UByFuH.m3u8
 #EXTINF:-1 group-title="Uncategorized",Ömür Usta 8.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2122082278520012800/pl/dpUTlpY_G4Y73v0Y.m3u8
 #EXTINF:-1 group-title="Uncategorized",Ömür Usta 6.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2116999101644505088/pl/9WH9whhrPWjd9gRJ.m3u8
-#EXTINF:-1 group-title="Uncategorized",Ömür Usta 10.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2127150402730606592/pl/iPI8tZHBAJLDyTP4.m3u8
 #EXTINF:-1 group-title="Uncategorized",Ömür Usta 7.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2119542402478157825/pl/0qw-vcznkJlFkVoL.m3u8
 #EXTINF:-1 group-title="Uncategorized",Ömür Usta 5.Bölüm izle | canlidizi
@@ -21024,10 +21006,6 @@ https://video.twimg.com/amplify_video/2105419826457894912/pl/aRS5xIgw3Tu3rLi4.m3
 https://video.twimg.com/amplify_video/2107957703238729728/pl/qP8t_GJpDLrEDfR3.m3u8
 #EXTINF:-1 group-title="Uncategorized",Çirkin 11.Bölüm FINAL izle | canlidizi
 https://video.twimg.com/amplify_video/2106859093612793856/pl/i-f3qEZW_CegRjsM.m3u8
-#EXTINF:-1 group-title="Uncategorized",Altı Üstü İstanbul 23.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2127522225880223744/pl/fUANiugNOScoGYO3.m3u8
-#EXTINF:-1 group-title="Uncategorized",Altı Üstü İstanbul 22.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2124977213627867136/pl/2zg06hjKMHhGXdzA.m3u8
 #EXTINF:-1 group-title="Uncategorized",Altı Üstü İstanbul 21.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2122441351702757376/pl/AaBohOJ8uLDteO_5.m3u8
 #EXTINF:-1 group-title="Uncategorized",Altı Üstü İstanbul 19.Bölüm izle | canlidizi
@@ -21048,10 +21026,6 @@ https://video.twimg.com/amplify_video/2097077933856718848/pl/ZrlrqwcreKwVjLyk.m3
 https://video.twimg.com/amplify_video/2099616894068084737/pl/u-Np1aehIMXoLAvI.m3u8
 #EXTINF:-1 group-title="Uncategorized",Altı Üstü İstanbul 12.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2094538629624348672/pl/h-Gszbhcsh2YN873.m3u8
-#EXTINF:-1 group-title="Uncategorized",Anne Yarısı 10.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2127872942084132864/pl/P4KC60yVcLCb7fio.m3u8
-#EXTINF:-1 group-title="Uncategorized",Anne Yarısı 9.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2125341177255702528/pl/MKnHv8aXALFQx8lc.m3u8
 #EXTINF:-1 group-title="Uncategorized",Anne Yarısı 7.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2120281089683972096/pl/JGwstgXEa60VYiRA.m3u8
 #EXTINF:-1 group-title="Uncategorized",Anne Yarısı 6.Bölüm izle | canlidizi
@@ -21066,8 +21040,6 @@ https://video.twimg.com/amplify_video/2107574313335365632/pl/vNAUGycska0w0mXn.m3
 https://video.twimg.com/amplify_video/2105038396284387328/pl/oFtdB_nobuPKwbK4.m3u8
 #EXTINF:-1 group-title="Uncategorized",Anne Yarısı 1.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2102483809807560704/pl/Lq6uRD0L696ImuKH.m3u8
-#EXTINF:-1 group-title="Uncategorized",Başkalarının Hayatı 9.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2126788032611147776/pl/A3_aA3H16jnqdqAB.m3u8
 #EXTINF:-1 group-title="Uncategorized",Başkalarının Hayatı 7.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2121718079868551170/pl/CkjSHdIi_dzuHCBa.m3u8
 #EXTINF:-1 group-title="Uncategorized",Başkalarının Hayatı 5.Bölüm izle | canlidizi
@@ -21080,18 +21052,8 @@ https://video.twimg.com/amplify_video/2106494560700452864/pl/IbaZECl104S9tFw7.m3
 https://video.twimg.com/amplify_video/2103958657842995201/pl/JbFsbL3JLkWL0_Pn.m3u8
 #EXTINF:-1 group-title="Uncategorized",Başkalarının Hayatı 3.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2109041879530508288/pl/rNCholsVRp1wJV3c.m3u8
-#EXTINF:-1 group-title="Uncategorized",Daha 17 27.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2127154770360025088/pl/42s2OVXV5pbVWcZP.m3u8
-#EXTINF:-1 group-title="Uncategorized",Daha 17 26.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2124608924682792961/pl/v8nJiMzw4NqPSXcE.m3u8
-#EXTINF:-1 group-title="Uncategorized",Evlilik Güzeldir 12.Bölüm izle | canlidizi
-https://eu1.tabii.com/apigateway/pbr/v1/media/714634/714633.m3u8
-#EXTINF:-1 group-title="Uncategorized",Evlilik Güzeldir 11.Bölüm izle | canlidizi
-https://eu1.tabii.com/apigateway/pbr/v1/media/712507/712506.m3u8
 #EXTINF:-1 group-title="Uncategorized",Daha 17 25.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2122056288213303296/pl/7c0J3vzFjYaoN_xo.m3u8
-#EXTINF:-1 group-title="Uncategorized",Haysiyet 11.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2125339800689401856/pl/JXYFEAqbGslTVnLE.m3u8
 #EXTINF:-1 group-title="Uncategorized",Haysiyet 10.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2122807372896694273/pl/S9BKWHQ70JTFInMa.m3u8
 #EXTINF:-1 group-title="Uncategorized",Haysiyet 9.Bölüm izle | canlidizi
@@ -21108,10 +21070,6 @@ https://video.twimg.com/amplify_video/2102502390024822784/pl/j2M2NnITsefZGmMS.m3
 https://video.twimg.com/amplify_video/2110109453072629760/pl/6wAd65A14nb2SZNU.m3u8
 #EXTINF:-1 group-title="Uncategorized",Haysiyet 4.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2105042685522231296/pl/584g31dlXMftNnH1.m3u8
-#EXTINF:-1 group-title="Uncategorized",Haysiyet 1.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2097425036684730368/pl/nC8eZZVGKDsWE0CR.m3u8
-#EXTINF:-1 group-title="Uncategorized",Güneşin Doğduğu Yer 10.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2126069487644377089/pl/FuKCtf5GbtcgRfdR.m3u8
 #EXTINF:-1 group-title="Uncategorized",Güneşin Doğduğu Yer 7.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2115922351850209281/pl/GqWs9h3Ux3qJDKen.m3u8
 #EXTINF:-1 group-title="Uncategorized",Güneşin Doğduğu Yer 6.Bölüm izle | canlidizi
@@ -21126,8 +21084,6 @@ https://video.twimg.com/amplify_video/2111565017413775361/pl/9LuTXGvShWfMyXfB.m3
 https://video.twimg.com/amplify_video/2105765907779760128/pl/bMdZ-V0ept-cEAV5.m3u8
 #EXTINF:-1 group-title="Uncategorized",Güneşin Doğduğu Yer 2.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2103243175254953984/pl/QmGzkr1iHMDxKA8i.m3u8
-#EXTINF:-1 group-title="Uncategorized",Güller ve Günahlar 43.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2126792399976386560/pl/OHZHCtfpN1kK6FNH.m3u8
 #EXTINF:-1 group-title="Uncategorized",Güneşin Doğduğu Yer 1.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2100816478819786752/pl/jShScqPcCi-FJAkv.m3u8
 #EXTINF:-1 group-title="Uncategorized",Kızılcık Şerbeti 147.Bölüm izle | canlidizi
@@ -21808,8 +21764,6 @@ https://vmcdn.ciner.com.tr/ht/2023/09/15/41703810B87539D95579F03CA5B033AD_1280x7
 https://video.twimg.com/amplify_video/2109039888804773888/pl/CU-yUweAsoX1xXn9.m3u8
 #EXTINF:-1 group-title="Uncategorized",Mercan Köşk 7.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2111577301435461632/pl/2Jkiru6QKHmxHrT8.m3u8
-#EXTINF:-1 group-title="Uncategorized",Mercan Köşk 5.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2106497960569655296/pl/sH3K5jOacefeMfdg.m3u8
 #EXTINF:-1 group-title="Uncategorized",Sevdan Bir Ateş 12.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2125700803696500738/pl/Lfk1I8Xm8JLEySk0.m3u8
 #EXTINF:-1 group-title="Uncategorized",Sevdan Bir Ateş 11.Bölüm izle | canlidizi
@@ -21834,8 +21788,6 @@ https://video.twimg.com/amplify_video/2107957281249763328/pl/zS8W0tSqyPqby6TN.m3
 https://video.twimg.com/amplify_video/2102874201304481793/pl/vo5rh7sQN3MJ8GBA.m3u8
 #EXTINF:-1 group-title="Uncategorized",Sevdan Bir Ateş 1.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2097807319610585088/pl/RWyxNXHYq4KhWz0U.m3u8
-#EXTINF:-1 group-title="Uncategorized",Sevdiğim Sensin 26.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2126063328396980224/pl/IHOIrh2F0ayIR7Qh.m3u8
 #EXTINF:-1 group-title="Uncategorized",Sevdiğim Sensin 24.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2120994045635796992/pl/a7j940k9lSALXG9h.m3u8
 #EXTINF:-1 group-title="Uncategorized",Sevdiğim Sensin 23.Bölüm izle | canlidizi
@@ -21856,10 +21808,6 @@ https://video.twimg.com/amplify_video/2100821111541833728/pl/iWvGE0drsQRblcpy.m3
 https://video.twimg.com/amplify_video/2098163717586214917/pl/oBt1dwJlz6VZpo8A.m3u8
 #EXTINF:-1 group-title="Uncategorized",Sevdiğim Sensin 15.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2062656548451516416/pl/xqNby5QheZnwbLpC.m3u8
-#EXTINF:-1 group-title="Uncategorized",Taşacak Bu Deniz 40.Bölüm izle | canlidizi
-https://eu1.tabii.com/apigateway/pbr/v1/media/714381/714380.m3u8
-#EXTINF:-1 group-title="Uncategorized",Tuzlu Kahve 12.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2125596396518535168/pl/o7zwf6jBuZ0RNZkN.m3u8
 #EXTINF:-1 group-title="Uncategorized",Tuzlu Kahve 10.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2120286410468986880/pl/1KW01gfhhJoyUKiq.m3u8
 #EXTINF:-1 group-title="Uncategorized",Tuzlu Kahve 9.Bölüm izle | canlidizi
@@ -21874,8 +21822,6 @@ https://video.twimg.com/amplify_video/2108215202458087424/pl/DAZnTgrqqWKgLiY5.m3
 https://video.twimg.com/amplify_video/2102907510516584448/pl/GPH9ObNyiXu3keJQ.m3u8
 #EXTINF:-1 group-title="Uncategorized",Tuzlu Kahve 2.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2097474232745631744/pl/eORdE3UhmlluvnKZ.m3u8
-#EXTINF:-1 group-title="Uncategorized",Tuzlu Kahve 3.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2100390459679834112/pl/QwP1lyfEk88POSqb.m3u8
 #EXTINF:-1 group-title="Uncategorized",Tuzlu Kahve 1.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2094911022150664193/pl/012LzKpj_t_ctbyZ.m3u8
 #EXTINF:-1 group-title="Uncategorized",Teşkilat 90.Bölüm izle Full Tek Parça | canlidizi
@@ -21922,8 +21868,6 @@ https://video.twimg.com/amplify_video/2128951657757126656/pl/lcRZft-hlryPegCd.m3
 https://kanaldvod.duhnet.tv/hls/4/CU/h_12blm/h_12blm_1400.mp4
 #EXTINF:-1 group-title="Uncategorized",Kızılcık Şerbeti 149.Bölüm izle | canlidizi - Sayfa 9
 https://video.twimg.com/amplify_video/2128954383647784960/pl/oq-NH9FRhE0W7xlD.m3u8
-#EXTINF:-1 group-title="Uncategorized",Quwet El Hob 1.Sezon 59.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2128621195419402240/pl/hnsKCVgx8IuCpM2Q.m3u8
 #EXTINF:-1 group-title="Uncategorized",Sevdan Bir Ateş 13.Bölüm izle | canlidizi - Sayfa 2
 https://vmcdn.ciner.com.tr/ht/2026/12/02/58C30B176826857F42CBF4C9662954F8_854x480.mp4
 #EXTINF:-1 group-title="Uncategorized",Sevdan Bir Ateş 13.Bölüm izle | canlidizi - Sayfa 2
@@ -21932,26 +21876,6 @@ https://vmcdn.ciner.com.tr/ht/2026/12/02/58C30B176826857F42CBF4C9662954F8_1280x7
 https://vmcdn.ciner.com.tr/ht/2026/12/02/58C30B176826857F42CBF4C9662954F8_640x360.mp4
 #EXTINF:-1 group-title="Uncategorized",Sevdan Bir Ateş 13.Bölüm izle | canlidizi - Sayfa 2
 https://vmcdn.ciner.com.tr/ht/2026/12/02/58C30B176826857F42CBF4C9662954F8_426x240.mp4
-#EXTINF:-1 group-title="Uncategorized",Quwet El Hob 1.Sezon 58.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2128271878137479168/pl/aOExXNaxI7HU05ef.m3u8
-#EXTINF:-1 group-title="Uncategorized",Quwet El Hob 1.Sezon 55.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2127168598384816128/pl/m8klhxqATUi24E-y.m3u8
-#EXTINF:-1 group-title="Uncategorized",Quwet El Hob 1.Sezon 56.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2127535074778169344/pl/guosNHATiyRL3lRd.m3u8
-#EXTINF:-1 group-title="Uncategorized",Quwet El Hob 1.Sezon 57.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2127911495073759232/pl/CaXz_RiQyPEeUc15.m3u8
-#EXTINF:-1 group-title="Uncategorized",Quwet El Hob 1.Sezon 52.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2125709104177946624/pl/cl-DFTkcvx8VJuHh.m3u8
-#EXTINF:-1 group-title="Uncategorized",Quwet El Hob 1.Sezon 53.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2126379122414751744/pl/WOzNbGh1qbMaRGKu.m3u8
-#EXTINF:-1 group-title="Uncategorized",Quwet El Hob 1.Sezon 54.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2126470503657254912/pl/1Cah-RWDU2o0DLv6.m3u8
-#EXTINF:-1 group-title="Uncategorized",Quwet El Hob 1.Sezon 49.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2124679108403556353/pl/auKWtDfziwiWJGaR.m3u8
-#EXTINF:-1 group-title="Uncategorized",Quwet El Hob 1.Sezon 51.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2125353458261786625/pl/O1Dn8z6z1RHjDKd8.m3u8
-#EXTINF:-1 group-title="Uncategorized",Quwet El Hob 1.Sezon 50.Bölüm izle | canlidizi
-https://video.twimg.com/amplify_video/2124983887180726272/pl/SH79Z84ozwwWQbXz.m3u8
 #EXTINF:-1 group-title="Uncategorized",Quwet El Hob 1.Sezon 47.Bölüm izle | canlidizi
 https://video.twimg.com/amplify_video/2123543579721121792/pl/jpv_0guYsWaAwAoM.m3u8
 #EXTINF:-1 group-title="Uncategorized",Quwet El Hob 1.Sezon 46.Bölüm izle | canlidizi
@@ -23988,8 +23912,6 @@ https://vmcdn.ciner.com.tr/ht/2025/10/04/16C78EB3BFA72FB75DF037F9AE966A72_854x48
 https://vmcdn.ciner.com.tr/ht/2025/10/04/16C78EB3BFA72FB75DF037F9AE966A72_640x360.mp4
 #EXTINF:-1 group-title="Uncategorized",Veliaht 4.Bölüm izle | canlidizi
 https://vmcdn.ciner.com.tr/ht/2025/10/04/16C78EB3BFA72FB75DF037F9AE966A72_426x240.mp4
-#EXTINF:-1 group-title="Uncategorized",Seksenler 23.Bölüm izle | canlidizi
-https://eu1.tabii.com/apigateway/pbr/v1/media/546189/546187.m3u8
 #EXTINF:-1 group-title="Uncategorized",Çukur 131.Bölüm 4.Sezon 39.Bölüm FINAL izle | canlidizi
 https://vmcdn.ciner.com.tr/ht/2021/06/15/01AF8FAE48C770E0F28B6928378CD5FC_640x360.mp4
 #EXTINF:-1 group-title="Uncategorized",Çukur 131.Bölüm 4.Sezon 39.Bölüm FINAL izle | canlidizi
@@ -26819,8 +26741,6 @@ https://vmcdn.ciner.com.tr/ht/2022/05/10/E41147A17FF1923B19C1FF510021C483_640x36
 #EXTINF:-1 group-title="Uncategorized",Baba 12.Bölüm izle | canlidizi
 https://vmcdn.ciner.com.tr/ht/2022/05/10/E41147A17FF1923B19C1FF510021C483_426x240.mp4
 #EXTINF:-1 group-title="Uncategorized",Baba 15.Bölüm izle | canlidizi
-https://vmcdn.ciner.com.tr/ht/2022/05/31/9CE8604579AFEE25FA58236E9F19AA2F_1920x1080.mp4
-#EXTINF:-1 group-title="Uncategorized",Baba 15.Bölüm izle | canlidizi
 https://vmcdn.ciner.com.tr/ht/2022/05/31/9CE8604579AFEE25FA58236E9F19AA2F_1280x720.mp4
 #EXTINF:-1 group-title="Uncategorized",Baba 15.Bölüm izle | canlidizi
 https://vmcdn.ciner.com.tr/ht/2022/05/31/9CE8604579AFEE25FA58236E9F19AA2F_854x480.mp4
@@ -28452,8 +28372,6 @@ https://vmcdn.ciner.com.tr/ht/2023/12/12/0AA720B1A5C8136153E1C845D062B1F8_426x24
 https://vmcdn.ciner.com.tr/ht/2023/12/12/0AA720B1A5C8136153E1C845D062B1F8_640x360.mp4
 #EXTINF:-1 group-title="Uncategorized",Şarkılar Bizi Söyler Yılbaşı Özel izle | canlidizi
 https://kanaldvod.duhnet.tv/hls/S/i0/sbs_82_bolum_2024/sbs_82_bolum_2024_2400.mp4
-#EXTINF:-1 group-title="Uncategorized",Kanal D Canlı Yayını izle | canlidizi
-https://duhnet.hipodrom.com/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 #EXTINF:-1 group-title="Uncategorized",Şarkılar Bizi Söyler Yılbaşı Özel izle 2024 | canlidizi
 https://kanaldvod.duhnet.tv/hls/m/Eb/sbs_81_revize/sbs_81_revize_2400.mp4
 #EXTINF:-1 group-title="Uncategorized",Şarkılar Bizi Söyler Yılbaşı Özel izle 2021 | canlidizi
@@ -29389,7 +29307,7 @@ https://vod.andam.uk/vod/Watch-Backrooms-2026-.mp4
 #EXTINF:-1 tvg-name="Obsession {tmdb-1339713}"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg"tvg-chno=""tvg-type="movie"group-title="Horror":http-referrer="",Obsession {tmdb-1339713}
 https://vod.andam.uk/vod/myfile.mp4
 #EXTINF:-1 tvg-name="Resident Evil {tmdb-1423191}"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/i7UyjfPio0VFHB9rBUZSFyhOoM8.jpg"tvg-chno=""tvg-type="movie"group-title="Horror":http-referrer="",Resident Evil {tmdb-1423191}
-https://super-reseller.lovable.app/api/public/v/v-f502b3413028.mp4
+https://hlszone.com/cdn/hls/b0cb11ee666eec67c430ef09e0248d98/master.txt
 #EXTINF:-1 tvg-name="House on Haunted Hill {tmdb-15856}"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/g5kdFt3piV3w1pG65W9sSToJ7HB.jpg"tvg-chno=""tvg-type="movie"group-title="Horror":http-referrer="",House on Haunted Hill {tmdb-15856}
 https://archive.org/download/house_on_haunted_hill_ipod/house_on_haunted_hill_512kb.mp4
 #EXTINF:-1 tvg-name="Bloody Pit of Horror {tmdb-22758}"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/xCBV9KEvgGx5CseJAaPt0r7zX9c.jpg"tvg-chno=""tvg-type="movie"group-title="Horror":http-referrer="",Bloody Pit of Horror {tmdb-22758}
@@ -32410,6 +32328,10 @@ https://video.twimg.com/amplify_video/2117374758882836480/pl/iLEWq1feJVzZerAF.m3
 https://video.twimg.com/amplify_video/2119907213397344256/pl/DMD7D30-Bt-pYrsB.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Altı Üstü İstanbul {tmdb-321928} - S01E21"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/8GzocJ1oEslGCO2uPlQzW6kH5NG.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Altı Üstü İstanbul {tmdb-321928} - S01E21
 https://video.twimg.com/amplify_video/2122441351702757376/pl/AaBohOJ8uLDteO_5.m3u8?tag=29&variant_version=1
+#EXTINF:-1 tvg-name="Altı Üstü İstanbul {tmdb-321928} - S01E22"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/8GzocJ1oEslGCO2uPlQzW6kH5NG.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Altı Üstü İstanbul {tmdb-321928} - S01E22
+https://video.twimg.com/amplify_video/2124977213627867136/pl/2zg06hjKMHhGXdzA.m3u8
+#EXTINF:-1 tvg-name="Altı Üstü İstanbul {tmdb-321928} - S01E23"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/8GzocJ1oEslGCO2uPlQzW6kH5NG.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Altı Üstü İstanbul {tmdb-321928} - S01E23
+https://video.twimg.com/amplify_video/2127522225880223744/pl/fUANiugNOScoGYO3.m3u8
 #EXTINF:-1 tvg-name="Anne Yarısı {tmdb-333821} - S01E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/iMKB5gIUumT6V1GvJd3HbIB0XjI.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Anne Yarısı {tmdb-333821} - S01E01
 https://video.twimg.com/amplify_video/2102483809807560704/pl/Lq6uRD0L696ImuKH.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Anne Yarısı {tmdb-333821} - S01E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/iMKB5gIUumT6V1GvJd3HbIB0XjI.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Anne Yarısı {tmdb-333821} - S01E02
@@ -32426,6 +32348,10 @@ https://video.twimg.com/amplify_video/2115185912938196992/pl/7_S05AkOHq1V8D3C.m3
 https://video.twimg.com/amplify_video/2120281089683972096/pl/JGwstgXEa60VYiRA.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Anne Yarısı {tmdb-333821} - S01E08"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/iMKB5gIUumT6V1GvJd3HbIB0XjI.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Anne Yarısı {tmdb-333821} - S01E08
 https://video.twimg.com/amplify_video/2122800407000850432/pl/6shzFrhkJtYs3Or5.m3u8
+#EXTINF:-1 tvg-name="Anne Yarısı {tmdb-333821} - S01E09"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/iMKB5gIUumT6V1GvJd3HbIB0XjI.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Anne Yarısı {tmdb-333821} - S01E09
+https://video.twimg.com/amplify_video/2125341177255702528/pl/MKnHv8aXALFQx8lc.m3u8
+#EXTINF:-1 tvg-name="Anne Yarısı {tmdb-333821} - S01E10"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/iMKB5gIUumT6V1GvJd3HbIB0XjI.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Anne Yarısı {tmdb-333821} - S01E10
+https://video.twimg.com/amplify_video/2127872942084132864/pl/P4KC60yVcLCb7fio.m3u8
 #EXTINF:-1 tvg-name="Aşk ve Taht {tmdb-333894} - S01E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/7ffVYsJZKXTRE3CSdu53PnHOhat.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Aşk ve Taht {tmdb-333894} - S01E01
 https://video.twimg.com/amplify_video/2097809920595042304/pl/S46P260tshx8wtoD.m3u8
 #EXTINF:-1 tvg-name="Aşk ve Taht {tmdb-333894} - S01E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/7ffVYsJZKXTRE3CSdu53PnHOhat.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Aşk ve Taht {tmdb-333894} - S01E02
@@ -32452,6 +32378,8 @@ https://video.twimg.com/amplify_video/2119182615844368384/pl/6lzDKyKot8lLfzCc.m3
 https://video.twimg.com/amplify_video/2121718079868551170/pl/CkjSHdIi_dzuHCBa.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Başkalarının Hayatı {tmdb-320296} - S01E08"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mMxPp5A2kM5qU1ogNlRWs5NH6HF.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Başkalarının Hayatı {tmdb-320296} - S01E08
 https://video.twimg.com/amplify_video/2124252993335787521/pl/WZe1vwJrBb8Kd7SP.m3u8
+#EXTINF:-1 tvg-name="Başkalarının Hayatı {tmdb-320296} - S01E09"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mMxPp5A2kM5qU1ogNlRWs5NH6HF.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Başkalarının Hayatı {tmdb-320296} - S01E09
+https://video.twimg.com/amplify_video/2126788032611147776/pl/A3_aA3H16jnqdqAB.m3u8
 #EXTINF:-1 tvg-name="Çirkin {tmdb-315179} - S01E05"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/qnJBSjN2IVKV4KSnlgb5UI0Bl8w.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Çirkin {tmdb-315179} - S01E05
 https://video.twimg.com/amplify_video/2048512370373222400/pl/W-52pRV459qz8z3X.m3u8
 #EXTINF:-1 tvg-name="Çirkin {tmdb-315179} - S01E06"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/qnJBSjN2IVKV4KSnlgb5UI0Bl8w.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Çirkin {tmdb-315179} - S01E06
@@ -32470,6 +32398,10 @@ https://video.twimg.com/amplify_video/2106859093612793856/pl/i-f3qEZW_CegRjsM.m3
 https://video.twimg.com/amplify_video/2119535152539824128/pl/zvttxWwMWMd86mXc.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Daha 17 {tmdb-317883} - S01E25"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/erd75Gon5bXL38kngnH6DCrOUj2.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Daha 17 {tmdb-317883} - S01E25
 https://video.twimg.com/amplify_video/2122056288213303296/pl/7c0J3vzFjYaoN_xo.m3u8?tag=29&variant_version=1
+#EXTINF:-1 tvg-name="Daha 17 {tmdb-317883} - S01E26"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/erd75Gon5bXL38kngnH6DCrOUj2.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Daha 17 {tmdb-317883} - S01E26
+https://video.twimg.com/amplify_video/2124608924682792961/pl/v8nJiMzw4NqPSXcE.m3u8
+#EXTINF:-1 tvg-name="Daha 17 {tmdb-317883} - S01E27"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/erd75Gon5bXL38kngnH6DCrOUj2.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Daha 17 {tmdb-317883} - S01E27
+https://video.twimg.com/amplify_video/2127154770360025088/pl/42s2OVXV5pbVWcZP.m3u8
 #EXTINF:-1 tvg-name="Evlilik Güzeldir {tmdb-329662} - S01E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/koUw3UXTZqlgNSTnVdtUy5amMD7.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Evlilik Güzeldir {tmdb-329662} - S01E01
 https://eu1.tabii.com/apigateway/pbr/v1/media/687674/687673.m3u8
 #EXTINF:-1 tvg-name="Evlilik Güzeldir {tmdb-329662} - S01E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/koUw3UXTZqlgNSTnVdtUy5amMD7.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Evlilik Güzeldir {tmdb-329662} - S01E02
@@ -32490,6 +32422,10 @@ https://eu1.tabii.com/apigateway/pbr/v1/media/705825/705824.m3u8
 https://eu1.tabii.com/apigateway/pbr/v1/media/707780/707779.m3u8
 #EXTINF:-1 tvg-name="Evlilik Güzeldir {tmdb-329662} - S01E10"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/koUw3UXTZqlgNSTnVdtUy5amMD7.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Evlilik Güzeldir {tmdb-329662} - S01E10
 https://eu1.tabii.com/apigateway/pbr/v1/media/710211/710210.m3u8
+#EXTINF:-1 tvg-name="Evlilik Güzeldir {tmdb-329662} - S01E11"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/koUw3UXTZqlgNSTnVdtUy5amMD7.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Evlilik Güzeldir {tmdb-329662} - S01E11
+https://eu1.tabii.com/apigateway/pbr/v1/media/712507/712506.m3u8
+#EXTINF:-1 tvg-name="Evlilik Güzeldir {tmdb-329662} - S01E12"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/koUw3UXTZqlgNSTnVdtUy5amMD7.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Evlilik Güzeldir {tmdb-329662} - S01E12
+https://eu1.tabii.com/apigateway/pbr/v1/media/714634/714633.m3u8
 #EXTINF:-1 tvg-name="Gönül Dağı {tmdb-111685} - S01E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/1Q8V3po1nSVaZ3XvktdHOGOZ2ms.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Gönül Dağı {tmdb-111685} - S01E01
 https://eu1.tabii.com/apigateway/pbr/v1/media/87433/87432.m3u8
 #EXTINF:-1 tvg-name="Gönül Dağı {tmdb-111685} - S01E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/1Q8V3po1nSVaZ3XvktdHOGOZ2ms.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Gönül Dağı {tmdb-111685} - S01E02
@@ -32964,6 +32900,8 @@ https://video.twimg.com/amplify_video/2119191102330716160/pl/PkSPztinFnYjbwGZ.m3
 https://video.twimg.com/amplify_video/2121721909955948544/pl/Pr1M4LoVMCLD2Y5V.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Güller ve Günahlar {tmdb-300388} - S02E10"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/ksEsR8aSPahJ0kvLS0nUBqwpEFa.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Güller ve Günahlar {tmdb-300388} - S02E10
 https://video.twimg.com/amplify_video/2124254500621795328/pl/GOmcW-IKd5vaqmFI.m3u8
+#EXTINF:-1 tvg-name="Güller ve Günahlar {tmdb-300388} - S02E11"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/ksEsR8aSPahJ0kvLS0nUBqwpEFa.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Güller ve Günahlar {tmdb-300388} - S02E11
+https://video.twimg.com/amplify_video/2126792399976386560/pl/OHZHCtfpN1kK6FNH.m3u8
 #EXTINF:-1 tvg-name="Güneşin Doğduğu Yer {tmdb-333438} - S01E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/tSBcbpyddNu2e0coIEuzd3f4Uzw.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Güneşin Doğduğu Yer {tmdb-333438} - S01E01
 https://video.twimg.com/amplify_video/2100816478819786752/pl/jShScqPcCi-FJAkv.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Güneşin Doğduğu Yer {tmdb-333438} - S01E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/tSBcbpyddNu2e0coIEuzd3f4Uzw.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Güneşin Doğduğu Yer {tmdb-333438} - S01E02
@@ -32982,8 +32920,12 @@ https://video.twimg.com/amplify_video/2115922351850209281/pl/GqWs9h3Ux3qJDKen.m3
 https://video.twimg.com/amplify_video/2118461211226284032/pl/mhwRBpwgF9A8F2ut.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Güneşin Doğduğu Yer {tmdb-333438} - S01E09"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/tSBcbpyddNu2e0coIEuzd3f4Uzw.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Güneşin Doğduğu Yer {tmdb-333438} - S01E09
 https://video.twimg.com/amplify_video/2123527149789257728/pl/ADk5W_TRRKmTwDeA.m3u8
+#EXTINF:-1 tvg-name="Güneşin Doğduğu Yer {tmdb-333438} - S01E10"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/tSBcbpyddNu2e0coIEuzd3f4Uzw.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Güneşin Doğduğu Yer {tmdb-333438} - S01E10
+https://video.twimg.com/amplify_video/2126069487644377089/pl/FuKCtf5GbtcgRfdR.m3u8
+#EXTINF:-1 tvg-name="Güneşin Doğduğu Yer {tmdb-333438} - S01E11"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/tSBcbpyddNu2e0coIEuzd3f4Uzw.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Güneşin Doğduğu Yer {tmdb-333438} - S01E11
+https://video.twimg.com/amplify_video/2128609444841881600/pl/oVypu4vAMJ8lcM_5.m3u8
 #EXTINF:-1 tvg-name="Haysiyet {tmdb-332614} - S01E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/M2SyVGiOZdShxIJ9K5PjFo5HDY.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Haysiyet {tmdb-332614} - S01E01
-https://video.twimg.com/amplify_video/2097425036684730368/pl/nC8eZZVGKDsWE0CR.m3u8?tag=29&variant_version=1
+https://video.twimg.com/amplify_video/2097425036684730368/pl/nC8eZZVGKDsWE0CR.m3u8
 #EXTINF:-1 tvg-name="Haysiyet {tmdb-332614} - S01E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/M2SyVGiOZdShxIJ9K5PjFo5HDY.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Haysiyet {tmdb-332614} - S01E02
 https://video.twimg.com/amplify_video/2099963400293851136/pl/B4GOE7SJ4a4gi5sS.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Haysiyet {tmdb-332614} - S01E03"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/M2SyVGiOZdShxIJ9K5PjFo5HDY.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Haysiyet {tmdb-332614} - S01E03
@@ -33002,6 +32944,10 @@ https://video.twimg.com/amplify_video/2115192242042236928/pl/Tsohav1QYQXhoFpK.m3
 https://video.twimg.com/amplify_video/2120267453666099201/pl/DzVpNZVsMswPnV1t.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Haysiyet {tmdb-332614} - S01E10"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/M2SyVGiOZdShxIJ9K5PjFo5HDY.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Haysiyet {tmdb-332614} - S01E10
 https://video.twimg.com/amplify_video/2122807372896694273/pl/S9BKWHQ70JTFInMa.m3u8?tag=29&variant_version=1
+#EXTINF:-1 tvg-name="Haysiyet {tmdb-332614} - S01E11"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/M2SyVGiOZdShxIJ9K5PjFo5HDY.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Haysiyet {tmdb-332614} - S01E11
+https://video.twimg.com/amplify_video/2125339800689401856/pl/JXYFEAqbGslTVnLE.m3u8
+#EXTINF:-1 tvg-name="Haysiyet {tmdb-332614} - S01E12"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/M2SyVGiOZdShxIJ9K5PjFo5HDY.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Haysiyet {tmdb-332614} - S01E12
+https://video.twimg.com/amplify_video/2128604784001228800/pl/myCpfk-V0IkDtsRw.m3u8
 #EXTINF:-1 tvg-name="Kızılcık Şerbeti {tmdb-213194} - S01E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/lSywl799a9yLED1tPJCjobckjxQ.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Kızılcık Şerbeti {tmdb-213194} - S01E01
 https://vmcdn.ciner.com.tr/ht/2022/11/07/10C8DE08AD6EF6CA9605F2062F7CBDDD_1920x1080.mp4
 #EXTINF:-1 tvg-name="Kızılcık Şerbeti {tmdb-213194} - S01E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/lSywl799a9yLED1tPJCjobckjxQ.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Kızılcık Şerbeti {tmdb-213194} - S01E02
@@ -33493,7 +33439,7 @@ https://video.twimg.com/amplify_video/2101411758489440256/pl/LkU4Ur9xQ6GxLejv.m3
 #EXTINF:-1 tvg-name="Mercan Köşk {tmdb-320916} - S01E04"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/gkV3yy3SyDJEdythQaysWeIazYH.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Mercan Köşk {tmdb-320916} - S01E04
 https://video.twimg.com/amplify_video/2103960237749276672/pl/bpKcaLm-Ha5PYuIz.m3u8
 #EXTINF:-1 tvg-name="Mercan Köşk {tmdb-320916} - S01E05"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/gkV3yy3SyDJEdythQaysWeIazYH.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Mercan Köşk {tmdb-320916} - S01E05
-https://video.twimg.com/amplify_video/2106497960569655296/pl/sH3K5jOacefeMfdg.m3u8?tag=29&variant_version=1
+https://video.twimg.com/amplify_video/2106497960569655296/pl/sH3K5jOacefeMfdg.m3u8
 #EXTINF:-1 tvg-name="Mercan Köşk {tmdb-320916} - S01E06"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/gkV3yy3SyDJEdythQaysWeIazYH.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Mercan Köşk {tmdb-320916} - S01E06
 https://video.twimg.com/amplify_video/2109039888804773888/pl/CU-yUweAsoX1xXn9.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Mercan Köşk {tmdb-320916} - S01E07"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/gkV3yy3SyDJEdythQaysWeIazYH.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Mercan Köşk {tmdb-320916} - S01E07
@@ -33514,6 +33460,10 @@ https://video.twimg.com/amplify_video/2116999101644505088/pl/9WH9whhrPWjd9gRJ.m3
 https://video.twimg.com/amplify_video/2119542402478157825/pl/0qw-vcznkJlFkVoL.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Ömür Usta {tmdb-322280} - S01E08"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Ömür Usta {tmdb-322280} - S01E08
 https://video.twimg.com/amplify_video/2122082278520012800/pl/dpUTlpY_G4Y73v0Y.m3u8?tag=29&variant_version=1
+#EXTINF:-1 tvg-name="Ömür Usta {tmdb-322280} - S01E09"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Ömür Usta {tmdb-322280} - S01E09
+https://video.twimg.com/amplify_video/2124610592396759040/pl/Ze_7zjczk9UByFuH.m3u8
+#EXTINF:-1 tvg-name="Ömür Usta {tmdb-322280} - S01E10"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/tNU9FZWQ9vtobH6G4HS9USVGEP4.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Ömür Usta {tmdb-322280} - S01E10
+https://video.twimg.com/amplify_video/2127150402730606592/pl/iPI8tZHBAJLDyTP4.m3u8
 #EXTINF:-1 tvg-name="Sevdan Bir Ateş {tmdb-332679} - S01E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/pw5ygPQ3NBMbZoHA7bIl6ZOdvzZ.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Sevdan Bir Ateş {tmdb-332679} - S01E01
 https://vmcdn.ciner.com.tr/ht/2026/09/10/0871ED094D1733AB93679DA472CBB1C1_1920x1080.mp4
 #EXTINF:-1 tvg-name="Sevdan Bir Ateş {tmdb-332679} - S01E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/pw5ygPQ3NBMbZoHA7bIl6ZOdvzZ.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Sevdan Bir Ateş {tmdb-332679} - S01E02
@@ -33572,6 +33522,10 @@ https://video.twimg.com/amplify_video/2118462329767559168/pl/KhaYeZrGqFB5vvWB.m3
 https://video.twimg.com/amplify_video/2120994045635796992/pl/a7j940k9lSALXG9h.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Sevdiğim Sensin {tmdb-306215} - S02E10"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/eVMb930nCNRYGhPlAVRI5hsMdAz.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Sevdiğim Sensin {tmdb-306215} - S02E10
 https://video.twimg.com/amplify_video/2123531739687514112/pl/jUnba_-V7ijIhv4u.m3u8
+#EXTINF:-1 tvg-name="Sevdiğim Sensin {tmdb-306215} - S02E11"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/eVMb930nCNRYGhPlAVRI5hsMdAz.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Sevdiğim Sensin {tmdb-306215} - S02E11
+https://video.twimg.com/amplify_video/2126063328396980224/pl/IHOIrh2F0ayIR7Qh.m3u8
+#EXTINF:-1 tvg-name="Sevdiğim Sensin {tmdb-306215} - S02E12"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/eVMb930nCNRYGhPlAVRI5hsMdAz.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Sevdiğim Sensin {tmdb-306215} - S02E12
+https://video.twimg.com/amplify_video/2128601450087337984/pl/AbWn9bG7Co02DHil.m3u8
 #EXTINF:-1 tvg-name="Taşacak Bu Deniz {tmdb-302063} - S01E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/uHIOTJXN9nNTc51WyunL43Fvge3.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Taşacak Bu Deniz {tmdb-302063} - S01E01
 https://eu1.tabii.com/apigateway/pbr/v1/media/566773/566772.m3u8
 #EXTINF:-1 tvg-name="Taşacak Bu Deniz {tmdb-302063} - S01E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/uHIOTJXN9nNTc51WyunL43Fvge3.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Taşacak Bu Deniz {tmdb-302063} - S01E02
@@ -33650,6 +33604,10 @@ https://eu1.tabii.com/apigateway/pbr/v1/media/709574/709572.m3u8
 https://eu1.tabii.com/apigateway/pbr/v1/media/711134/711133.m3u8
 #EXTINF:-1 tvg-name="Taşacak Bu Deniz {tmdb-302063} - S02E08"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/uHIOTJXN9nNTc51WyunL43Fvge3.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Taşacak Bu Deniz {tmdb-302063} - S02E08
 https://eu1.tabii.com/apigateway/pbr/v1/media/712369/712368.m3u8
+#EXTINF:-1 tvg-name="Taşacak Bu Deniz {tmdb-302063} - S02E09"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/uHIOTJXN9nNTc51WyunL43Fvge3.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Taşacak Bu Deniz {tmdb-302063} - S02E09
+https://eu1.tabii.com/apigateway/pbr/v1/media/714381/714380.m3u8
+#EXTINF:-1 tvg-name="Taşacak Bu Deniz {tmdb-302063} - S02E10"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/uHIOTJXN9nNTc51WyunL43Fvge3.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Taşacak Bu Deniz {tmdb-302063} - S02E10
+https://video.twimg.com/amplify_video/2128923518788046848/pl/7CPNqbwaxBfvD-Z2.m3u8
 #EXTINF:-1 tvg-name="Teşkilat {tmdb-119806} - S01E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/d9deRu03wbPIokp4qveLzrlUTLW.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Teşkilat {tmdb-119806} - S01E01
 https://eu1.tabii.com/apigateway/pbr/v1/media/82000/81998.m3u8
 #EXTINF:-1 tvg-name="Teşkilat {tmdb-119806} - S01E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/d9deRu03wbPIokp4qveLzrlUTLW.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Teşkilat {tmdb-119806} - S01E02
@@ -34045,7 +34003,7 @@ https://video.twimg.com/amplify_video/2094911022150664193/pl/012LzKpj_t_ctbyZ.m3
 #EXTINF:-1 tvg-name="Tuzlu Kahve {tmdb-330784} - S01E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/AnjYaW4K3kPOP6p2XbkwC1vZBeC.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Tuzlu Kahve {tmdb-330784} - S01E02
 https://video.twimg.com/amplify_video/2097474232745631744/pl/eORdE3UhmlluvnKZ.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Tuzlu Kahve {tmdb-330784} - S01E03"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/AnjYaW4K3kPOP6p2XbkwC1vZBeC.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Tuzlu Kahve {tmdb-330784} - S01E03
-https://video.twimg.com/amplify_video/2100390459679834112/pl/QwP1lyfEk88POSqb.m3u8?tag=29&variant_version=1
+https://video.twimg.com/amplify_video/2100390459679834112/pl/QwP1lyfEk88POSqb.m3u8
 #EXTINF:-1 tvg-name="Tuzlu Kahve {tmdb-330784} - S01E04"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/AnjYaW4K3kPOP6p2XbkwC1vZBeC.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Tuzlu Kahve {tmdb-330784} - S01E04
 https://video.twimg.com/amplify_video/2102907510516584448/pl/GPH9ObNyiXu3keJQ.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Tuzlu Kahve {tmdb-330784} - S01E05"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/AnjYaW4K3kPOP6p2XbkwC1vZBeC.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Tuzlu Kahve {tmdb-330784} - S01E05
@@ -34062,6 +34020,10 @@ https://video.twimg.com/amplify_video/2115209757514489856/pl/8ExXBu_zT_FmNDo9.m3
 https://video.twimg.com/amplify_video/2120286410468986880/pl/1KW01gfhhJoyUKiq.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Tuzlu Kahve {tmdb-330784} - S01E11"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/AnjYaW4K3kPOP6p2XbkwC1vZBeC.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Tuzlu Kahve {tmdb-330784} - S01E11
 https://video.twimg.com/amplify_video/2122818579607203840/pl/krNiGzNfdTefinyx.m3u8
+#EXTINF:-1 tvg-name="Tuzlu Kahve {tmdb-330784} - S01E12"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/AnjYaW4K3kPOP6p2XbkwC1vZBeC.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Tuzlu Kahve {tmdb-330784} - S01E12
+https://video.twimg.com/amplify_video/2125596396518535168/pl/o7zwf6jBuZ0RNZkN.m3u8
+#EXTINF:-1 tvg-name="Tuzlu Kahve {tmdb-330784} - S01E13"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/AnjYaW4K3kPOP6p2XbkwC1vZBeC.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Tuzlu Kahve {tmdb-330784} - S01E13
+https://video.twimg.com/amplify_video/2127886283070443520/pl/6LEjPMXCXU6uOkj_.m3u8
 #EXTINF:-1 tvg-name="Afili Aşk {tmdb-89671} - S01E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/1aGSlExg4jnB6YQPUvGgk5Wm6kn.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Afili Aşk {tmdb-89671} - S01E01
 https://kanaldvod.duhnet.tv/S11/MP4/KANALD/HDP1A_-250415_31f5-_1500.mp4
 #EXTINF:-1 tvg-name="Afili Aşk {tmdb-89671} - S01E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/1aGSlExg4jnB6YQPUvGgk5Wm6kn.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Afili Aşk {tmdb-89671} - S01E02
@@ -34724,6 +34686,8 @@ https://kanaldvod.duhnet.tv/hls/V/ML/yargi_mirriad/yargi_mirriad_2400.mp4
 https://video.twimg.com/amplify_video/2123166933923041280/pl/1Jw577-JhZVjVPL8.m3u8
 #EXTINF:-1 tvg-name="Yeraltı {tmdb-309328} - S02E08"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/dYdNTb7rfRJty4OPj9Oy1hyLq9V.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Yeraltı {tmdb-309328} - S02E08
 https://video.twimg.com/amplify_video/2125698299189432320/pl/o_ad2cgDo1dxK9Ca.m3u8?tag=29&variant_version=1
+#EXTINF:-1 tvg-name="Yeraltı {tmdb-309328} - S02E09"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/dYdNTb7rfRJty4OPj9Oy1hyLq9V.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Yeraltı {tmdb-309328} - S02E09
+https://video.twimg.com/amplify_video/2128233882168270849/pl/ULvhbI7OYpHUwd3H.m3u8
 #EXTINF:-1 tvg-name="Zemheri {tmdb-97296} - S01E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/koZdwkUOQy8JsuGcrUdtQZAhakS.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Zemheri {tmdb-97296} - S01E01
 https://vmcdn.ciner.com.tr/ht/2020/01/23/AA15E1F27C6126DA7B7EED7473455703_1920x1080.mp4
 #EXTINF:-1 tvg-name="Zemheri {tmdb-97296} - S01E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/koZdwkUOQy8JsuGcrUdtQZAhakS.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Zemheri {tmdb-97296} - S01E02
@@ -36216,6 +36180,8 @@ https://eu1.tabii.com/apigateway/pbr/v1/media/544299/544297.m3u8
 https://eu1.tabii.com/apigateway/pbr/v1/media/546177/546176.m3u8
 #EXTINF:-1 tvg-name="Seksenler {tmdb-50666} - S02E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/lRFRmCUmD8UzLhG4MnbJptX8FTL.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Seksenler {tmdb-50666} - S02E01
 https://eu1.tabii.com/apigateway/pbr/v1/media/546108/546107.m3u8
+#EXTINF:-1 tvg-name="Seksenler {tmdb-50666} - S02E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/lRFRmCUmD8UzLhG4MnbJptX8FTL.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Seksenler {tmdb-50666} - S02E02
+https://eu1.tabii.com/apigateway/pbr/v1/media/546189/546187.m3u8
 #EXTINF:-1 tvg-name="Seksenler {tmdb-50666} - S02E03"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/lRFRmCUmD8UzLhG4MnbJptX8FTL.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Seksenler {tmdb-50666} - S02E03
 https://eu1.tabii.com/apigateway/pbr/v1/media/546182/546180.m3u8
 #EXTINF:-1 tvg-name="Seksenler {tmdb-50666} - S02E04"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/lRFRmCUmD8UzLhG4MnbJptX8FTL.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Seksenler {tmdb-50666} - S02E04
@@ -39896,6 +39862,8 @@ https://vmcdn.ciner.com.tr/ht/2022/05/10/E41147A17FF1923B19C1FF510021C483_1920x1
 https://vmcdn.ciner.com.tr/ht/2022/05/17/7618A63FD618CFC98506A2F0AF9332A6_1920x1080.mp4
 #EXTINF:-1 tvg-name="Baba {tmdb-154610} - S01E14"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/7zfzSH5PN3rREc71Twk2qDBsD9n.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Baba {tmdb-154610} - S01E14
 https://vmcdn.ciner.com.tr/ht/2022/05/24/DF0361AB1F2B3B7C4B773B4A50049AA0_1920x1080.mp4
+#EXTINF:-1 tvg-name="Baba {tmdb-154610} - S01E15"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/7zfzSH5PN3rREc71Twk2qDBsD9n.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Baba {tmdb-154610} - S01E15
+https://vmcdn.ciner.com.tr/ht/2022/05/31/9CE8604579AFEE25FA58236E9F19AA2F_1920x1080.mp4
 #EXTINF:-1 tvg-name="Baba {tmdb-154610} - S02E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/7zfzSH5PN3rREc71Twk2qDBsD9n.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Baba {tmdb-154610} - S02E01
 https://vmcdn.ciner.com.tr/ht/2022/09/17/534493CF3A2C882542FFEA6979BA195C_1920x1080.mp4
 #EXTINF:-1 tvg-name="Baba {tmdb-154610} - S02E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/7zfzSH5PN3rREc71Twk2qDBsD9n.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Baba {tmdb-154610} - S02E02
@@ -40930,6 +40898,28 @@ https://video.twimg.com/amplify_video/2123194127437180928/pl/HZTadyJJjAfm-OyX.m3
 https://video.twimg.com/amplify_video/2123543579721121792/pl/jpv_0guYsWaAwAoM.m3u8?tag=29&variant_version=1
 #EXTINF:-1 tvg-name="Quwet El Hob {tmdb-336742} - S01E48"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/sIPLKfKkJ68WSElT8hWXphsAS67.jpg"tvg-chno=""tvg-type="series"group-title="Arabic Drama":http-referrer="",Quwet El Hob {tmdb-336742} - S01E48
 https://video.twimg.com/amplify_video/2123930763951308800/pl/QM7G8tPT8TfnvbIc.m3u8
+#EXTINF:-1 tvg-name="Quwet El Hob {tmdb-336742} - S01E49"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/sIPLKfKkJ68WSElT8hWXphsAS67.jpg"tvg-chno=""tvg-type="series"group-title="Arabic Drama":http-referrer="",Quwet El Hob {tmdb-336742} - S01E49
+https://video.twimg.com/amplify_video/2124679108403556353/pl/auKWtDfziwiWJGaR.m3u8
+#EXTINF:-1 tvg-name="Quwet El Hob {tmdb-336742} - S01E50"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/sIPLKfKkJ68WSElT8hWXphsAS67.jpg"tvg-chno=""tvg-type="series"group-title="Arabic Drama":http-referrer="",Quwet El Hob {tmdb-336742} - S01E50
+https://video.twimg.com/amplify_video/2124983887180726272/pl/SH79Z84ozwwWQbXz.m3u8
+#EXTINF:-1 tvg-name="Quwet El Hob {tmdb-336742} - S01E51"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/sIPLKfKkJ68WSElT8hWXphsAS67.jpg"tvg-chno=""tvg-type="series"group-title="Arabic Drama":http-referrer="",Quwet El Hob {tmdb-336742} - S01E51
+https://video.twimg.com/amplify_video/2125353458261786625/pl/O1Dn8z6z1RHjDKd8.m3u8
+#EXTINF:-1 tvg-name="Quwet El Hob {tmdb-336742} - S01E52"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/sIPLKfKkJ68WSElT8hWXphsAS67.jpg"tvg-chno=""tvg-type="series"group-title="Arabic Drama":http-referrer="",Quwet El Hob {tmdb-336742} - S01E52
+https://video.twimg.com/amplify_video/2125709104177946624/pl/cl-DFTkcvx8VJuHh.m3u8
+#EXTINF:-1 tvg-name="Quwet El Hob {tmdb-336742} - S01E53"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/sIPLKfKkJ68WSElT8hWXphsAS67.jpg"tvg-chno=""tvg-type="series"group-title="Arabic Drama":http-referrer="",Quwet El Hob {tmdb-336742} - S01E53
+https://video.twimg.com/amplify_video/2126379122414751744/pl/WOzNbGh1qbMaRGKu.m3u8
+#EXTINF:-1 tvg-name="Quwet El Hob {tmdb-336742} - S01E54"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/sIPLKfKkJ68WSElT8hWXphsAS67.jpg"tvg-chno=""tvg-type="series"group-title="Arabic Drama":http-referrer="",Quwet El Hob {tmdb-336742} - S01E54
+https://video.twimg.com/amplify_video/2126470503657254912/pl/1Cah-RWDU2o0DLv6.m3u8
+#EXTINF:-1 tvg-name="Quwet El Hob {tmdb-336742} - S01E55"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/sIPLKfKkJ68WSElT8hWXphsAS67.jpg"tvg-chno=""tvg-type="series"group-title="Arabic Drama":http-referrer="",Quwet El Hob {tmdb-336742} - S01E55
+https://video.twimg.com/amplify_video/2127168598384816128/pl/m8klhxqATUi24E-y.m3u8
+#EXTINF:-1 tvg-name="Quwet El Hob {tmdb-336742} - S01E56"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/sIPLKfKkJ68WSElT8hWXphsAS67.jpg"tvg-chno=""tvg-type="series"group-title="Arabic Drama":http-referrer="",Quwet El Hob {tmdb-336742} - S01E56
+https://video.twimg.com/amplify_video/2127535074778169344/pl/guosNHATiyRL3lRd.m3u8
+#EXTINF:-1 tvg-name="Quwet El Hob {tmdb-336742} - S01E57"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/sIPLKfKkJ68WSElT8hWXphsAS67.jpg"tvg-chno=""tvg-type="series"group-title="Arabic Drama":http-referrer="",Quwet El Hob {tmdb-336742} - S01E57
+https://video.twimg.com/amplify_video/2127911495073759232/pl/CaXz_RiQyPEeUc15.m3u8
+#EXTINF:-1 tvg-name="Quwet El Hob {tmdb-336742} - S01E58"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/sIPLKfKkJ68WSElT8hWXphsAS67.jpg"tvg-chno=""tvg-type="series"group-title="Arabic Drama":http-referrer="",Quwet El Hob {tmdb-336742} - S01E58
+https://video.twimg.com/amplify_video/2128271878137479168/pl/aOExXNaxI7HU05ef.m3u8
+#EXTINF:-1 tvg-name="Quwet El Hob {tmdb-336742} - S01E59"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/sIPLKfKkJ68WSElT8hWXphsAS67.jpg"tvg-chno=""tvg-type="series"group-title="Arabic Drama":http-referrer="",Quwet El Hob {tmdb-336742} - S01E59
+https://video.twimg.com/amplify_video/2128621195419402240/pl/hnsKCVgx8IuCpM2Q.m3u8
 #EXTINF:-1 tvg-name="Beyaz Show {tmdb-20516} - S01E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/jQUezFWCY4CfdI72Whv17RoFMYF.jpg"tvg-chno=""tvg-type="series"group-title="Turkish TV Shows":http-referrer="",Beyaz Show {tmdb-20516} - S01E01
 https://kanaldvod.duhnet.tv/S10/MP4/KANALD/HDP1A_-155369_5bb4-_1500.mp4
 #EXTINF:-1 tvg-name="Beyaz Show {tmdb-20516} - S01E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/jQUezFWCY4CfdI72Whv17RoFMYF.jpg"tvg-chno=""tvg-type="series"group-title="Turkish TV Shows":http-referrer="",Beyaz Show {tmdb-20516} - S01E02
@@ -49995,7 +49985,7 @@ https://hlszone.com/cdn/hls/1c647741a86854ef19579f73b6ff0ef8/master.txt
 #EXTINF:-1 tvg-name="War {tmdb-298852} - S01E06"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/AtCR5LMuvwepTi1kipKq878Rbuq.jpg"tvg-chno=""tvg-type="series"group-title="Foreign Series":http-referrer="",War {tmdb-298852} - S01E06
 https://hlszone.com/cdn/hls/bb36727187f910247d45403f9260bd49/master.txt
 #EXTINF:-1 tvg-name="War {tmdb-298852} - S01E07"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/AtCR5LMuvwepTi1kipKq878Rbuq.jpg"tvg-chno=""tvg-type="series"group-title="Foreign Series":http-referrer="",War {tmdb-298852} - S01E07
-https://hlszone.com/cdn/hls/e773cad390d456346e5922d137e0a6ef/master.txt
+https://hlszone.com/cdn/hls/a1bf6367377cd85ef968a30856994246/master.txt
 #EXTINF:-1 tvg-name="War {tmdb-298852} - S01E08"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/AtCR5LMuvwepTi1kipKq878Rbuq.jpg"tvg-chno=""tvg-type="series"group-title="Foreign Series":http-referrer="",War {tmdb-298852} - S01E08
 https://hlszone.com/cdn/hls/a4055e1392d1a9ad5880bf44dabe7237/master.txt
 #EXTINF:-1 tvg-name="Where's Wanda? {tmdb-234310} - S02E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/e31KF5NW91PA5ktaxqGMmx6myea.jpg"tvg-chno=""tvg-type="series"group-title="Foreign Series":http-referrer="",Where's Wanda? {tmdb-234310} - S02E01
