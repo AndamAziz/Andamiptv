@@ -18272,13 +18272,13 @@ https://qatartv.akamaized.net/hls/live/20000611/qtv2/master.m3u8
 https://5d94523502c2d.streamlock.net/home/mystream/playlist.m3u8
 #EXTINF:-1 tvg-name="MBC Iraq"tvg-id=""tvg-logo="https://kurdtvs.net/uploads/files/28-03-2019-26b94a89-mbc-iraq-kurdtvs-live_.png"tvg-chno=""group-title="Arabic TV":http-referrer="",MBC Iraq
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/manifest/video/720p1750kbps/video.m3u8
-#EXTINF:-1 tvg-name="France 24 HD (in English)"tvg-id=""tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/France%2024.png"tvg-chno=""group-title="Arabic TV":http-referrer="",France 24 HD (in English)
+#EXTINF:-1 tvg-name="France 24 HD (in English)"tvg-id=""tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/France%2024.png"tvg-chno=""group-title="Arabic TV":http-referrer="",France 24 HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/3?Billybob.rulez!
 #EXTINF:-1 tvg-name="RT Arabic HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/G8vGrn1.png"tvg-chno=""group-title="Arabic TV":http-referrer="",RT Arabic HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/5?Billybob.rulez!
 #EXTINF:-1 tvg-name="Sky News Arabia HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/SvjU4h6.png"tvg-chno=""group-title="Arabic TV":http-referrer="",Sky News Arabia HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/6?Billybob.rulez!
-#EXTINF:-1 tvg-name="France 24 (En Francais)"tvg-id=""tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/France%2024.png"tvg-chno=""group-title="Arabic TV":http-referrer="",France 24 (En Francais)
+#EXTINF:-1 tvg-name="France 24 (En Francais)"tvg-id=""tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/France%2024.png"tvg-chno=""group-title="Arabic TV":http-referrer="",France 24
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/12?Billybob.rulez!
 #EXTINF:-1 tvg-name="CNBC Arabiya"tvg-id=""tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/CNBC_Arabia_2025.svg/960px-CNBC_Arabia_2025.svg.png"tvg-chno=""group-title="Arabic TV":http-referrer="",CNBC Arabiya
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/13?Billybob.rulez!
