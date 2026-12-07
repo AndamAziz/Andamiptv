@@ -56,5 +56,29 @@ class CopyKeepsItsOwnGroup(unittest.TestCase):
         self.assertEqual(len(urls), 2)   # and a second nightly run changes nothing
 
 
+class OwnersGroupIsKept(unittest.TestCase):
+    def test_channel_in_a_real_group_is_not_moved_by_keywords(self):
+        # "MBC1 HD" matches no Arabic keyword, "Sport 24 News" has "news"/"sport" words: both stay where the owner put them
+        urls = build([ext('MBC1 HD', 'Arabic TV'), 'https://s.example/mbc1.m3u8',
+                      ext('Sport 24 News', 'Arabic TV'), 'https://s.example/s24.m3u8',
+                      ext('FTV', 'Latin America & Spain'), 'https://s.example/ftv.m3u8'])
+        self.assertEqual(len(urls), 3)
+        d = tempfile.mkdtemp()
+        src, dst = os.path.join(d, 'in.m3u'), os.path.join(d, 'out.m3u')
+        open(src, 'w', encoding='utf-8').write('#EXTM3U\n' + '\n'.join([
+            ext('MBC1 HD', 'Arabic TV'), 'https://s.example/mbc1.m3u8',
+            ext('Sport 24 News', 'Arabic TV'), 'https://s.example/s24.m3u8',
+            ext('FTV', 'Latin America & Spain'), 'https://s.example/ftv.m3u8',
+            ext('Al Jazeera News', 'Uncategorized'), 'https://s.example/aj.m3u8',
+            ext('Some Sport HD', 'My Own Weird Group'), 'https://s.example/x.m3u8']) + '\n')
+        subprocess.run([sys.executable, os.path.join(ROOT, 'build_playlist.py'), '-i', src, '-o', dst], check=True, capture_output=True, cwd=ROOT)
+        g = {l.rsplit(',', 1)[-1].strip(): l.split('group-title="')[1].split('"')[0] for l in open(dst, encoding='utf-8') if l.startswith('#EXTINF')}
+        self.assertEqual(g['MBC1 HD'], 'Arabic TV')
+        self.assertEqual(g['Sport 24 News'], 'Arabic TV')
+        self.assertEqual(g['FTV'], 'Latin America & Spain')
+        self.assertNotEqual(g['Al Jazeera News'], 'Uncategorized')      # Uncategorized still gets a group by keywords
+        self.assertNotEqual(g['Some Sport HD'], 'My Own Weird Group')   # an unknown group is still re-categorized
+
+
 if __name__ == '__main__':
     unittest.main()

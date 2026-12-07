@@ -335,7 +335,12 @@ def process_playlist(input_file: str, output_file: str, blocklist_file: str, cat
             category = get_group_title(extinf_line)
         else:
             written = get_group_title(extinf_line)
-            if same_stream_key(clean_url) in copies_on_purpose and (written in categories or written in fallback):
+            if written and written not in (UNCATEGORIZED_LABEL, UNCATEGORIZED_KEY, REGROUP_KEY) \
+                    and (written in categories or written in fallback):
+                # the owner put this channel in a real group (by hand, web form, upload): keep it there.
+                # Keyword rules only place channels with no group, an unknown group, Uncategorized or General.
+                category = written
+            elif same_stream_key(clean_url) in copies_on_purpose and (written in categories or written in fallback):
                 category = written
             else:
                 category = categorize_channel(extinf_line, categories, url_line)
