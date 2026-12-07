@@ -1,66 +1,66 @@
-M3U Cleaner report - 2026-12-06 04:21:26
+M3U Cleaner report - 2026-12-07 04:43:26
 Source: playlist.m3u
 Output: playlist.m3u
 
-Total channels kept:  25163
+Total channels kept:  22005
 Blocked (blocklist):  0 (KEPT, needs your OK)
 Duplicate links:      6 (KEPT, needs your OK)
 Malformed links:      0 (KEPT, needs your OK)
 
-  Kurdish Channels: 184
+  Kurdish Channels: 190
   BEIN SPORTS AR: 19
   BEIN MOVIES: 43
-  Sports: 446
-  National Geographic: 54
-  SKY TV: 19
-  Kids & Family: 324
-  Movies TV: 444
-  Series & Drama: 236
-  Documentary: 263
-  News: 990
-  Entertainment: 524
-  Music: 760
-  Religious: 596
+  Sports: 471
+  National Geographic: 57
+  SKY TV: 20
+  Kids & Family: 331
+  Movies TV: 455
+  Series & Drama: 250
+  Documentary: 266
+  News: 1012
+  Entertainment: 527
+  Music: 767
+  Religious: 606
   Quran: 512
-  Comedy: 216
+  Comedy: 217
   Crime & Mystery: 151
   Reality & Game Shows: 269
   Sci-Fi & Horror: 57
-  Classic & Western: 99
-  Lifestyle & Travel: 291
-  Culture: 107
+  Classic & Western: 100
+  Lifestyle & Travel: 292
+  Culture: 109
   Education: 113
-  Business: 49
+  Business: 51
   Shopping: 65
   Weather: 10
   Legislative & Public: 160
   Anime & Gaming: 9
   Local Channels: 13
   Smart TV Channels: 492
-  General: 1
-  USA & Canada TV: 333
-  Latin America & Spain: 681
+  General: 2
+  USA & Canada TV: 337
+  Latin America & Spain: 685
   Russia & CIS: 216
   Italy: 87
   Germany - Austria - Switzerland: 89
   France & Belgium: 37
   Netherlands: 79
-  Turkey: 70
+  Turkey: 71
   Iran: 53
   India & Pakistan: 71
-  Arabic TV: 63
+  Arabic TV: 64
   Indonesia & Malaysia: 80
   Asia: 116
   Eastern Europe & Balkans: 203
   Portugal & Brazil: 71
   UK - Ireland - Australia - NZ: 40
   Greece & Cyprus: 32
-  Africa: 54
+  Africa: 55
   Caribbean & Pacific: 17
   Israel: 7
   Nordic Countries: 16
   Free Streaming (FAST): 200
-  Uncategorized: 3816
+  Uncategorized: 489
   KURDISH-دۆبلاژ: 195
   KURDISH-ژێرنوس: 9
   FARSI: 7
@@ -81,8 +81,8 @@ Malformed links:      0 (KEPT, needs your OK)
   Western: 53
   Free Classics: 35
   Unnamed Films: 4
-  Turkish Drama: 5234
-  Arabic Drama: 48
+  Turkish Drama: 5261
+  Arabic Drama: 59
   Turkish TV Shows: 814
   Documentary Series: 81
   Classic Cartoons: 49
