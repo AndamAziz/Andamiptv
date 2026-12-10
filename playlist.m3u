@@ -17761,15 +17761,13 @@ https://video.uitzending.tv:19360/zo34/zo34.m3u8
 #EXTINF:-1 tvg-name="TRT 1"tvg-id="TRT1.tr@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png"tvg-chno=""group-title="Turkey":http-referrer="",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="ATV"tvg-id="ATV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/HyVUwFC.png"tvg-chno=""group-title="Turkey":http-referrer="",ATV
-https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
+http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
 #EXTINF:-1 tvg-name="Kanal D"tvg-id="KanalD.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/9o1atM6.png"tvg-chno=""group-title="Turkey":http-referrer="",Kanal D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
-#EXTINF:-1 tvg-name="Kanal D"tvg-id="KanalD.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/9o1atM6.png"tvg-chno=""group-title="Turkey":http-referrer="",Kanal D
-https://duhnet.hipodrom.com/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 #EXTINF:-1 tvg-name="Star TV"tvg-id="StarTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/9O3DHRB.png"tvg-chno=""group-title="Turkey":http-referrer="",Star TV
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
 #EXTINF:-1 tvg-name="NOW TV"tvg-id="NOWTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/5EYjWK7.png"tvg-chno=""group-title="Turkey":http-referrer="",NOW TV
-https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 #EXTINF:-1 tvg-name="teve2"tvg-id="teve2.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/tvl-teve2-tr.png"tvg-chno=""group-title="Turkey":http-referrer="",teve2
 https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd
 #EXTINF:-1 tvg-name="360 TV"tvg-id="360.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/agn47sQ.png"tvg-chno=""group-title="Turkey":http-referrer="",360 TV
@@ -17792,6 +17790,8 @@ https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="TRT Avaz"tvg-id="TRTAvaz.tr@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png"tvg-chno=""group-title="Turkey":http-referrer="",TRT Avaz
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="Kanal D"tvg-id="KanalD.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/9o1atM6.png"tvg-chno=""group-title="Turkey":http-referrer="",Kanal D
+https://duhnet.hipodrom.com/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 #EXTINF:-1 tvg-name="Afroturk TV"tvg-id="AfroturkTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/fWlLvRA.png"tvg-chno=""group-title="Turkey":http-referrer="",Afroturk TV
 https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-name="Altas TV"tvg-id="AltasTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/XaJ7fp6.png"tvg-chno=""group-title="Turkey":http-referrer="",Altas TV
