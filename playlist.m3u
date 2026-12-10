@@ -380,6 +380,8 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_hd/index.m3u8
 https://df11.mp4.ir/video/2026/11/321750-569311593/m3u8/360p/out.m3u8
 #EXTINF:-1 tvg-id="bein3" tvg-name="BEIN SPORTS HD 3 (Server 1)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-23e3aa25-92ba-4493-98a5-c821a83cac64.png" group-title="BEIN SPORTS AR",beIN Sport 3
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/index.m3u8
+#EXTINF:-1 tvg-id="bein3" tvg-name="BEIN SPORTS HD 3 (Server 2)" tvg-logo="https://cdn.phototourl.com/member/2026-10-31-23e3aa25-92ba-4493-98a5-c821a83cac64.png" group-title="BEIN SPORTS AR",beIN Sport 3
+https://late-dawn-78ab.aryaaziz51.workers.dev/bein3.m3u8
 #EXTINF:-1 tvg-name="beIN Sport 4"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/io-bein-sports-4.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",beIN Sport 4
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/index.m3u8
 #EXTINF:-1 tvg-name="beIN Sport 5"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/io-bein-sports-5.png"tvg-chno=""group-title="BEIN SPORTS AR":http-referrer="",beIN Sport 5
