@@ -229,9 +229,9 @@ http://mmn.mypsx.net:1935/live/mmnhdsport/playlist.m3u8
 https://barham.short.gy/zvgsport.m3u8
 #EXTINF:-1 tvg-name="BARIN MOVIES TV" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/barin-movies.png" tvg-chno="" group-title="Kurdish Channels" http-referrer="",BARIN MOVIES TV
 https://cdn.karwan.tv/barin-movies/index.m3u8
-#EXTINF:-1 tvg-name="NETFLIX DRAMA 1"tvg-id=""tvg-logo=""tvg-chno=""group-title="Kurdish Channels":http-referrer="",NETFLIX DRAMA 1
+#EXTINF:-1 tvg-name="NETFLIX DRAMA 1"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/netflix-drama-1.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NETFLIX DRAMA 1
 http://vip2.sharkhost.xyz:80/live/9143315182/7352465335/487994.m3u8
-#EXTINF:-1 tvg-name="NETFLIX DRAMA 2"tvg-id=""tvg-logo=""tvg-chno=""group-title="Kurdish Channels":http-referrer="",NETFLIX DRAMA 2
+#EXTINF:-1 tvg-name="NETFLIX DRAMA 2"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/netflix-drama-2.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NETFLIX DRAMA 2
 http://vip2.sharkhost.xyz:80/live/9143315182/7352465335/487993.m3u8
 #EXTINF:-1 tvg-name="MMN DOCUMENTARY TV" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/yt5X9zZ.png" tvg-chno="" group-title="Kurdish Channels" http-referrer="",MMN DOCUMENTARY TV
 http://mmn.mypsx.net:1935/live/mmnhddocumentary/playlist.m3u8
@@ -241,9 +241,9 @@ http://mmn.mypsx.net:1935/live/mmnhdnews/playlist.m3u8
 http://baskhd.ddns.net:40/live/BarinfamilyHD/mono.m3u8
 #EXTINF:-1 tvg-name="NEW FAMILY TV" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/zNBfxOc.png" tvg-chno="" group-title="Kurdish Channels" http-referrer="",NEW FAMILY TV
 https://cdn.karwan.tv/bnar-family/index.m3u8
-#EXTINF:-1 tvg-name="NETFLIX COMEDY"tvg-id=""tvg-logo=""tvg-chno=""group-title="Kurdish Channels":http-referrer="",NETFLIX COMEDY
+#EXTINF:-1 tvg-name="NETFLIX COMEDY"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/netflix-comedy.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NETFLIX COMEDY
 http://vip2.sharkhost.xyz:80/live/9143315182/7352465335/487974.m3u8
-#EXTINF:-1 tvg-name="NETFLIX ANIME"tvg-id=""tvg-logo=""tvg-chno=""group-title="Kurdish Channels":http-referrer="",NETFLIX ANIME
+#EXTINF:-1 tvg-name="NETFLIX ANIME"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/netflix-anime.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NETFLIX ANIME
 http://vip2.sharkhost.xyz:80/live/9143315182/7352465335/488002.m3u8
 #EXTINF:-1 tvg-name="NUÇÊ TV"tvg-id=""tvg-logo=""tvg-chno=""group-title="Kurdish Channels":http-referrer="",NUÇÊ TV
 https://hlspackager.akamaized.net/live/DB/NU_TV/HLS/NU_TV.m3u8
@@ -287,11 +287,11 @@ https://parwarda.unitedmixmedia.tv/Parwarda/index.m3u8
 https://parwarda.unitedmixmedia.tv/Parwardayi_Duhok/index.m3u8
 #EXTINF:-1 tvg-name="PARWARDAYI HEWLER TV"tvg-id=""tvg-logo=""tvg-chno=""group-title="Kurdish Channels":http-referrer="",PARWARDAYI HEWLER TV
 https://parwarda.unitedmixmedia.tv/Parwardayi_Hawler/index.m3u8
-#EXTINF:-1 tvg-name="NETFLIX ACTION"tvg-id=""tvg-logo=""tvg-chno=""group-title="Kurdish Channels":http-referrer="",NETFLIX ACTION
+#EXTINF:-1 tvg-name="NETFLIX ACTION"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/netflix-action.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NETFLIX ACTION
 http://vip2.sharkhost.xyz:80/live/9143315182/7352465335/487989.m3u8
-#EXTINF:-1 tvg-name="NETFLIX ACTION 2"tvg-id=""tvg-logo=""tvg-chno=""group-title="Kurdish Channels":http-referrer="",NETFLIX ACTION 2
+#EXTINF:-1 tvg-name="NETFLIX ACTION 2"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/netflix-action-2.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NETFLIX ACTION 2
 http://vip2.sharkhost.xyz:80/live/9143315182/7352465335/487986.m3u8
-#EXTINF:-1 tvg-name="NETFLIX ACTION 3"tvg-id=""tvg-logo=""tvg-chno=""group-title="Kurdish Channels":http-referrer="",NETFLIX ACTION 3
+#EXTINF:-1 tvg-name="NETFLIX ACTION 3"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/netflix-action-3.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NETFLIX ACTION 3
 http://vip2.sharkhost.xyz:80/live/9143315182/7352465335/487985.m3u8
 #EXTINF:-1 tvg-name="BASK TV" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/bGf3CHA.png" tvg-chno="" group-title="Kurdish Channels" http-referrer="",BASK TV
 http://baskhd.ddns.net:40/live/baskhd/playlist.m3u8
