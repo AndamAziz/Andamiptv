@@ -8,7 +8,7 @@ https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8
 #EXTINF:-1 tvg-name="Kurdmax Sorani"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-09-26-1ade9d85-23c5-40ce-95c0-b179297dc072.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="https://www.kurdmax.tv/",Kurdmax Sorani
 #EXTVLCOPT:http-referrer=https://www.kurdmax.tv/
 https://stream.kurdmax.tv/app/kurdmax-sorani1/ts:playlist.m3u8
-#EXTINF:-1 tvg-name="Kurdmax Sorani (Server 2)"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-09-26-1ade9d85-23c5-40ce-95c0-b179297dc072.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Kurdmax Sorani (Server 2)
+#EXTINF:-1 tvg-name="Kurdmax Sorani (Server 2)"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-09-26-1ade9d85-23c5-40ce-95c0-b179297dc072.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Kurdmax Sorani
 http://edge01.cdn.omxx.net/live/ku/ku/unit/kurdmax/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Kurdmax Kurmanji"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-09-26-1ade9d85-23c5-40ce-95c0-b179297dc072.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="https://stream.kurdmax.tv/",Kurdmax Kurmanji
 #EXTVLCOPT:http-referrer=https://stream.kurdmax.tv/
@@ -51,13 +51,13 @@ https://stream8.cinerama.uz/1042/index.m3u8
 https://live20.bozztv.com/giatv/giatv-halabja88garyan/halabja88garyan/chunks.m3u8
 #EXTINF:-1 tvg-name="NRT"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-1bd8d9e6-6d4e-4406-9926-af6911b27521.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT
 http://api.353505.xyz:80/live/123/123/2897.ts
-#EXTINF:-1 tvg-name="NRT (Server 2)"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-1bd8d9e6-6d4e-4406-9926-af6911b27521.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT (Server 2)
+#EXTINF:-1 tvg-name="NRT (Server 2)"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-1bd8d9e6-6d4e-4406-9926-af6911b27521.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT
 http://edge01.cdn.omxx.net/live/ku/ku/unit/nrt/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="NRT HD"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-1bd8d9e6-6d4e-4406-9926-af6911b27521.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT HD
 http://line.trxdnscloud.ru:80/live/1naebx0n1p/en1cy28eqj/818054.ts
 #EXTINF:-1 tvg-name="NRT SPORT"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-79a2df00-ba4e-478e-8643-b88389879db9.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT SPORT
 https://andam.uk/ytlive/nrtsport/index.m3u8
-#EXTINF:-1 tvg-name="NRT SPORT (Server 2)"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-79a2df00-ba4e-478e-8643-b88389879db9.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT SPORT (Server 2)
+#EXTINF:-1 tvg-name="NRT SPORT (Server 2)"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-79a2df00-ba4e-478e-8643-b88389879db9.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT SPORT
 http://edge01.cdn.omxx.net/live/ku/ku/unit/nrt_sport/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="NRT 4"tvg-id="NRT4.iq"tvg-logo="https://cdn.phototourl.com/member/2026-10-31-1bd8d9e6-6d4e-4406-9926-af6911b27521.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT 4
 http://edge01.cdn.omxx.net/live/ku/ku/unit/nrt4/tracks-v1a1/mono.ts.m3u8
@@ -167,7 +167,7 @@ http://api.353505.xyz:80/live/123/123/160.ts
 http://api.353505.xyz:80/live/123/123/158.ts
 #EXTINF:-1 tvg-name="Eman TV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/ugn0DWe.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Eman TV
 http://api.353505.xyz:80/live/123/123/560.ts
-#EXTINF:-1 tvg-name="Eman TV (Server 2)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/ugn0DWe.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Eman TV (Server 2)
+#EXTINF:-1 tvg-name="Eman TV (Server 2)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/ugn0DWe.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Eman TV
 http://avrstream.com:1935/live/emantv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.phototourl.com/member/2026-10-31-0e17b016-93db-42e0-adfa-a83f22de30e7.jpg" tvg-name="Radio Nawa Kurdi"tvg-id=""tvg-logo=""tvg-chno=""group-title="Kurdish Channels":http-referrer="",Radio Nawa Kurdi
 http://api.353505.xyz:80/live/123/123/162.ts
@@ -1416,23 +1416,23 @@ http://api.353505.xyz:80/live/123/123/528.ts
 http://190.64.129.98:8080/NATGEO/index.m3u8
 #EXTINF:-1 tvg-name="Nat Geo Wild"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/HoeaQJC.png"tvg-chno=""group-title="National Geographic":http-referrer="",Nat Geo Wild
 http://e9f411eb.ottolok.net/iptv/YDFRWUQHUKMN2V/133/index.m3u8
-#EXTINF:-1 tvg-name="ch321"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",ch321
+#EXTINF:-1 tvg-name="ch321"tvg-id=""tvg-logo="https://cdn.phototourl.com/free/2026-09-16-ff800a85-594e-4c63-ba94-b9fa13f9a853.webp"tvg-chno=""group-title="National Geographic":http-referrer="",ch321
 http://iptv.prosto.tv:7000/ch321/video.m3u8?secret=pafoa7eu
-#EXTINF:-1 tvg-name="ch325"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",ch325
+#EXTINF:-1 tvg-name="ch325"tvg-id=""tvg-logo="https://cdn.phototourl.com/free/2026-09-16-ff800a85-594e-4c63-ba94-b9fa13f9a853.webp"tvg-chno=""group-title="National Geographic":http-referrer="",ch325
 http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=pafoa7eu
-#EXTINF:-1 tvg-name="ch327"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",ch327
+#EXTINF:-1 tvg-name="ch327"tvg-id=""tvg-logo="https://cdn.phototourl.com/free/2026-09-16-ff800a85-594e-4c63-ba94-b9fa13f9a853.webp"tvg-chno=""group-title="National Geographic":http-referrer="",ch327
 http://iptv.prosto.tv:7000/ch327/video.m3u8?secret=pafoa7eu
-#EXTINF:-1 tvg-name="ch328"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",ch328
+#EXTINF:-1 tvg-name="ch328"tvg-id=""tvg-logo="https://cdn.phototourl.com/free/2026-09-16-ff800a85-594e-4c63-ba94-b9fa13f9a853.webp"tvg-chno=""group-title="National Geographic":http-referrer="",ch328
 http://iptv.prosto.tv:7000/ch328/video.m3u8?secret=pafoa7eu
-#EXTINF:-1 tvg-name="ch330"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",ch330
+#EXTINF:-1 tvg-name="ch330"tvg-id=""tvg-logo="https://cdn.phototourl.com/free/2026-09-16-ff800a85-594e-4c63-ba94-b9fa13f9a853.webp"tvg-chno=""group-title="National Geographic":http-referrer="",ch330
 http://iptv.prosto.tv:7000/ch330/video.m3u8?secret=pafoa7eu
-#EXTINF:-1 tvg-name="ch341"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",ch341
+#EXTINF:-1 tvg-name="ch341"tvg-id=""tvg-logo="https://cdn.phototourl.com/free/2026-09-16-ff800a85-594e-4c63-ba94-b9fa13f9a853.webp"tvg-chno=""group-title="National Geographic":http-referrer="",ch341
 http://iptv.prosto.tv:7000/ch341/video.m3u8?secret=pafoa7eu
-#EXTINF:-1 tvg-name="ch344"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",ch344
+#EXTINF:-1 tvg-name="ch344"tvg-id=""tvg-logo="https://cdn.phototourl.com/free/2026-09-16-ff800a85-594e-4c63-ba94-b9fa13f9a853.webp"tvg-chno=""group-title="National Geographic":http-referrer="",ch344
 http://iptv.prosto.tv:7000/ch344/video.m3u8?secret=pafoa7eu
-#EXTINF:-1 tvg-name="Animal"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",Animal
+#EXTINF:-1 tvg-name="Animal"tvg-id=""tvg-logo="https://cdn.phototourl.com/free/2026-09-16-ff800a85-594e-4c63-ba94-b9fa13f9a853.webp"tvg-chno=""group-title="National Geographic":http-referrer="",Animal
 http://49.0.64.96:8007/Animal
-#EXTINF:-1 tvg-name="linear-80.frequency.stream"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",linear-80.frequency.stream
+#EXTINF:-1 tvg-name="linear-80.frequency.stream"tvg-id=""tvg-logo="https://cdn.phototourl.com/free/2026-09-16-ff800a85-594e-4c63-ba94-b9fa13f9a853.webp"tvg-chno=""group-title="National Geographic":http-referrer="",linear-80.frequency.stream
 https://linear-80.frequency.stream/dist/localnow/80/hls/master/playlist_1280x720.m3u8
 #EXTINF:-1 tvg-name="PBS Nature"tvg-id="PBSNature.us@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/Brry7cZ.png"tvg-chno=""group-title="National Geographic":http-referrer="",PBS Nature
 https://d3mr43kyql7wgk.cloudfront.net/PBS_Nature.m3u8
@@ -1580,7 +1580,7 @@ https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m
 https://183.giatvcdn.com/giatv/giatv-onekids/onekids/playlist.m3u8
 #EXTINF:-1 tvg-name="Zarok TV"tvg-id=""tvg-logo="https://kurdtvs.net/uploads/zaroktv.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Zarok TV
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
-#EXTINF:-1 tvg-name="Zarok TV (Server 2)"tvg-id=""tvg-logo="https://kurdtvs.net/uploads/zaroktv.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Zarok TV (Server 2)
+#EXTINF:-1 tvg-name="Zarok TV (Server 2)"tvg-id=""tvg-logo="https://kurdtvs.net/uploads/zaroktv.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Zarok TV
 http://edge01.cdn.omxx.net/live/ku/ku/unit/zarok_tv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Afarin Baxcha"tvg-id=""tvg-logo="https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Afarin Baxcha
 https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
@@ -1600,9 +1600,9 @@ https://zindisorani.zaroktv.com.tr/hls/0/stream.m3u8
 http://avrstream.com:1935/live/kidcohd/playlist.m3u8
 #EXTINF:-1 tvg-name="Afarin tv"tvg-id=""tvg-logo="https://i.postimg.cc/QCRGLPBS/Afarin-Kids-200.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Afarin tv
 https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-name="Afarin tv (Server 2)"tvg-id=""tvg-logo="https://i.postimg.cc/QCRGLPBS/Afarin-Kids-200.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Afarin tv (Server 2)
+#EXTINF:-1 tvg-name="Afarin tv (Server 2)"tvg-id=""tvg-logo="https://i.postimg.cc/QCRGLPBS/Afarin-Kids-200.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Afarin tv
 http://afarintv.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8
-#EXTINF:-1 tvg-name="Afarin tv (Server 3)"tvg-id=""tvg-logo="https://i.postimg.cc/QCRGLPBS/Afarin-Kids-200.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Afarin tv (Server 3)
+#EXTINF:-1 tvg-name="Afarin tv (Server 3)"tvg-id=""tvg-logo="https://i.postimg.cc/QCRGLPBS/Afarin-Kids-200.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Afarin tv
 http://afarintv2.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="Zarok Sorani"tvg-id=""tvg-logo="https://i.postimg.cc/g0fvZH6Q/Zarok-200.jpg"tvg-chno=""group-title="Kids & Family":http-referrer="",Zarok Sorani
 https://zindisorani.zaroktv.com.tr/hls/stream.m3u8
@@ -17820,7 +17820,7 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
 #EXTINF:-1 tvg-name="NOW TV"tvg-id="NOWTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/5EYjWK7.png"tvg-chno=""group-title="Turkey":http-referrer="",NOW TV
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
-#EXTINF:-1 tvg-name="NOW TV (Server 2)"tvg-id="NOWTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/5EYjWK7.png"tvg-chno=""group-title="Turkey":http-referrer="",NOW TV (Server 2)
+#EXTINF:-1 tvg-name="NOW TV (Server 2)"tvg-id="NOWTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/5EYjWK7.png"tvg-chno=""group-title="Turkey":http-referrer="",NOW TV
 http://edge01.cdn.omxx.net/live/tr/tr/unit/now_tv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Show TV"tvg-id="ShowTV.tr"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/1l7SCCu.png"tvg-chno=""group-title="Turkey":http-referrer="",Show TV
 http://edge01.cdn.omxx.net/live/tr/tr/unit/show_tv/tracks-v1a1/mono.ts.m3u8
