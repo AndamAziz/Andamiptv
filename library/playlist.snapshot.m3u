@@ -15,7 +15,7 @@ http://edge01.cdn.omxx.net/live/ku/ku/unit/kurdmax/tracks-v1a1/mono.ts.m3u8
 https://stream.kurdmax.tv/app/kurdmax-kurmanji2/medialist_917977731947844006_hls.m3u8
 #EXTINF:-1 tvg-name="Kurdmax Music"tvg-id="KurdMaxMusic.iq"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/io-kurdmax-music.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Kurdmax Music
 http://edge01.cdn.omxx.net/live/ku/ku/unit/kurdmax_music/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="Kurdmax Show"tvg-id="KurdMaxShow.iq"tvg-logo="https://i.imgur.com/XTmyGmL.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Kurdmax Show
+#EXTINF:-1 tvg-name="Kurdmax Show"tvg-id="KurdMaxShow.iq"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/XTmyGmL.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Kurdmax Show
 http://edge01.cdn.omxx.net/live/ku/ku/unit/kurdmax_show/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Channel 8 KU" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png" tvg-chno="" group-title="Kurdish Channels" http-referrer="",Channel 8 KU
 https://live.channel8.com/Channel8-Kurdish/index.m3u8
@@ -61,7 +61,7 @@ https://andam.uk/ytlive/nrtsport/index.m3u8
 http://edge01.cdn.omxx.net/live/ku/ku/unit/nrt_sport/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="NRT 4"tvg-id="NRT4.iq"tvg-logo="https://cdn.phototourl.com/member/2026-10-31-1bd8d9e6-6d4e-4406-9926-af6911b27521.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT 4
 http://edge01.cdn.omxx.net/live/ku/ku/unit/nrt4/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="UTV"tvg-id="UTV.iq"tvg-logo="https://i.imgur.com/9qFHjnu.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",UTV
+#EXTINF:-1 tvg-name="UTV"tvg-id="UTV.iq"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/9qFHjnu.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",UTV
 http://edge01.cdn.omxx.net/live/ku/ku/unit/utv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="WAR TV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/war-tv.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",WAR TV
 http://edge01.cdn.omxx.net/live/ku/ku/unit/war/tracks-v1a1/mono.ts.m3u8
@@ -17632,7 +17632,7 @@ http://54.37.19.157/TV5MONDE/index.m3u8
 https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8
 #EXTINF:-1 tvg-name="Vosges Télévision"tvg-id="VosgesTV.fr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/7y7ancc.png"tvg-chno=""group-title="France & Belgium":http-referrer="",Vosges Télévision
 https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
-#EXTINF:-1 tvg-name="Alpe d'Huez TV"tvg-id="AlpedHuezTV.fr"tvg-logo="https://i.imgur.com/090tCQ5.png"tvg-chno=""group-title="France & Belgium":http-referrer="",Alpe d'Huez TV
+#EXTINF:-1 tvg-name="Alpe d'Huez TV"tvg-id="AlpedHuezTV.fr"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/090tCQ5.png"tvg-chno=""group-title="France & Belgium":http-referrer="",Alpe d'Huez TV
 https://edge13.vedge.infomaniak.com:443/livecast/adhtv/halabja88.m3u8
 #EXTINF:-1 tvg-name="Assen TV"tvg-id="AssenTV.nl@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/upik15D.png"tvg-chno=""group-title="Netherlands":http-referrer="",Assen TV
 https://takeoff.jetstre.am/?account=OmroepAssen&file=OmroepAssenTV/playlist.m3u8&output=playlist.m3u8&protocol=https&service=webdav&type=live
@@ -17804,9 +17804,9 @@ https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 #EXTINF:-1 tvg-name="NOW TV (Server 2)"tvg-id="NOWTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/5EYjWK7.png"tvg-chno=""group-title="Turkey":http-referrer="",NOW TV (Server 2)
 http://edge01.cdn.omxx.net/live/tr/tr/unit/now_tv/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="Show TV"tvg-id="ShowTV.tr"tvg-logo="https://i.imgur.com/1l7SCCu.png"tvg-chno=""group-title="Turkey":http-referrer="",Show TV
+#EXTINF:-1 tvg-name="Show TV"tvg-id="ShowTV.tr"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/1l7SCCu.png"tvg-chno=""group-title="Turkey":http-referrer="",Show TV
 http://edge01.cdn.omxx.net/live/tr/tr/unit/show_tv/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="Beyaz TV HD"tvg-id="BeyazTV.tr"tvg-logo="https://i.imgur.com/uykIdML.png"tvg-chno=""group-title="Turkey":http-referrer="",Beyaz TV HD
+#EXTINF:-1 tvg-name="Beyaz TV HD"tvg-id="BeyazTV.tr"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/uykIdML.png"tvg-chno=""group-title="Turkey":http-referrer="",Beyaz TV HD
 http://edge01.cdn.omxx.net/live/tr/tr/unit/beyaz_tv_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="teve2"tvg-id="teve2.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/tvl-teve2-tr.png"tvg-chno=""group-title="Turkey":http-referrer="",teve2
 https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd
