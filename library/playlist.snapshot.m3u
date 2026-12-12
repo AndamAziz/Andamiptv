@@ -8,9 +8,15 @@ https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8
 #EXTINF:-1 tvg-name="Kurdmax Sorani"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-09-26-1ade9d85-23c5-40ce-95c0-b179297dc072.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="https://www.kurdmax.tv/",Kurdmax Sorani
 #EXTVLCOPT:http-referrer=https://www.kurdmax.tv/
 https://stream.kurdmax.tv/app/kurdmax-sorani1/ts:playlist.m3u8
+#EXTINF:-1 tvg-name="Kurdmax Sorani (Server 2)"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-09-26-1ade9d85-23c5-40ce-95c0-b179297dc072.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Kurdmax Sorani (Server 2)
+http://edge01.cdn.omxx.net/live/ku/ku/unit/kurdmax/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Kurdmax Kurmanji"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-09-26-1ade9d85-23c5-40ce-95c0-b179297dc072.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="https://stream.kurdmax.tv/",Kurdmax Kurmanji
 #EXTVLCOPT:http-referrer=https://stream.kurdmax.tv/
 https://stream.kurdmax.tv/app/kurdmax-kurmanji2/medialist_917977731947844006_hls.m3u8
+#EXTINF:-1 tvg-name="Kurdmax Music"tvg-id="KurdMaxMusic.iq"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/io-kurdmax-music.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Kurdmax Music
+http://edge01.cdn.omxx.net/live/ku/ku/unit/kurdmax_music/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="Kurdmax Show"tvg-id="KurdMaxShow.iq"tvg-logo="https://i.imgur.com/XTmyGmL.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Kurdmax Show
+http://edge01.cdn.omxx.net/live/ku/ku/unit/kurdmax_show/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Channel 8 KU" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png" tvg-chno="" group-title="Kurdish Channels" http-referrer="",Channel 8 KU
 https://live.channel8.com/Channel8-Kurdish/index.m3u8
 #EXTINF:-1 tvg-name="K 24"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-f52cf35b-7fce-41ef-8a34-33a24d1bd326.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",K 24
@@ -45,10 +51,20 @@ https://stream8.cinerama.uz/1042/index.m3u8
 https://live20.bozztv.com/giatv/giatv-halabja88garyan/halabja88garyan/chunks.m3u8
 #EXTINF:-1 tvg-name="NRT"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-1bd8d9e6-6d4e-4406-9926-af6911b27521.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT
 http://api.353505.xyz:80/live/123/123/2897.ts
+#EXTINF:-1 tvg-name="NRT (Server 2)"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-1bd8d9e6-6d4e-4406-9926-af6911b27521.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT (Server 2)
+http://edge01.cdn.omxx.net/live/ku/ku/unit/nrt/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="NRT HD"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-1bd8d9e6-6d4e-4406-9926-af6911b27521.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT HD
 http://line.trxdnscloud.ru:80/live/1naebx0n1p/en1cy28eqj/818054.ts
 #EXTINF:-1 tvg-name="NRT SPORT"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-79a2df00-ba4e-478e-8643-b88389879db9.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT SPORT
 https://andam.uk/ytlive/nrtsport/index.m3u8
+#EXTINF:-1 tvg-name="NRT SPORT (Server 2)"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-79a2df00-ba4e-478e-8643-b88389879db9.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT SPORT (Server 2)
+http://edge01.cdn.omxx.net/live/ku/ku/unit/nrt_sport/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="NRT 4"tvg-id="NRT4.iq"tvg-logo="https://cdn.phototourl.com/member/2026-10-31-1bd8d9e6-6d4e-4406-9926-af6911b27521.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT 4
+http://edge01.cdn.omxx.net/live/ku/ku/unit/nrt4/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="UTV"tvg-id="UTV.iq"tvg-logo="https://i.imgur.com/9qFHjnu.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",UTV
+http://edge01.cdn.omxx.net/live/ku/ku/unit/utv/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="WAR TV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/war-tv.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",WAR TV
+http://edge01.cdn.omxx.net/live/ku/ku/unit/war/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="AVA SPORT TV"tvg-id=""tvg-logo="https://cv19.panaccess.com/public/images/10187/ava_sport.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",AVA SPORT TV
 https://andam.uk/ytlive/dang/index.m3u8
 #EXTINF:-1 tvg-name="NEW MOVIES"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/bnar-movies.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NEW MOVIES
@@ -149,6 +165,8 @@ http://api.353505.xyz:80/live/123/123/160.ts
 http://api.353505.xyz:80/live/123/123/158.ts
 #EXTINF:-1 tvg-name="Eman TV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/ugn0DWe.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Eman TV
 http://api.353505.xyz:80/live/123/123/560.ts
+#EXTINF:-1 tvg-name="Eman TV (Server 2)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/ugn0DWe.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Eman TV (Server 2)
+http://avrstream.com:1935/live/emantv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.phototourl.com/member/2026-10-31-0e17b016-93db-42e0-adfa-a83f22de30e7.jpg" tvg-name="Radio Nawa Kurdi"tvg-id=""tvg-logo=""tvg-chno=""group-title="Kurdish Channels":http-referrer="",Radio Nawa Kurdi
 http://api.353505.xyz:80/live/123/123/162.ts
 #EXTINF:-1 tvg-name="ESRA 2"tvg-id=""tvg-logo=""tvg-chno=""group-title="Kurdish Channels":http-referrer="",ESRA 2
@@ -516,6 +534,8 @@ http://dzfwdsyttejhrryw4t.freedynamicdns.net/live/ku/ku/unit/falcone_1/tracks-v1
 http://dzfwdsyttejhrryw4t.freedynamicdns.net/live/ku/ku/unit/falcone_2/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="ASO SPORT"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/aso-sport.jpg"tvg-chno=""group-title="Sports":http-referrer="",ASO SPORT
 http://dzfwdsyttejhrryw4t.freedynamicdns.net/live/ku/ku/unit/aso_sport/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="ASO SPORT (Server 2)"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/aso-sport.jpg"tvg-chno=""group-title="Sports":http-referrer="",ASO SPORT (Server 2)
+http://edge01.cdn.omxx.net/live/ku/ku/unit/aso_sport/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Alwan Sport 1"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-03-8dba706e-a572-4cd5-a5e9-f3da1b90b5b1.jpg"tvg-chno=""group-title="Sports":http-referrer="",Alwan Sport 1
 https://183.giatvcdn.com/giatv/giatv-avasporttestkrdtv4/avasporttestkrdtv4/playlist.m3u8
 #EXTINF:-1 tvg-name="Alwan Sport 3"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-03-8dba706e-a572-4cd5-a5e9-f3da1b90b5b1.jpg"tvg-chno=""group-title="Sports":http-referrer="",Alwan Sport 5
@@ -1540,6 +1560,8 @@ https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m
 https://183.giatvcdn.com/giatv/giatv-onekids/onekids/playlist.m3u8
 #EXTINF:-1 tvg-name="Zarok TV"tvg-id=""tvg-logo="https://kurdtvs.net/uploads/zaroktv.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Zarok TV
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
+#EXTINF:-1 tvg-name="Zarok TV (Server 2)"tvg-id=""tvg-logo="https://kurdtvs.net/uploads/zaroktv.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Zarok TV (Server 2)
+http://edge01.cdn.omxx.net/live/ku/ku/unit/zarok_tv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Afarin Baxcha"tvg-id=""tvg-logo="https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Afarin Baxcha
 https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="ZNAR KIDS"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/OkPqFNY.png"tvg-chno=""group-title="Kids & Family":http-referrer="",ZNAR KIDS
@@ -1558,6 +1580,10 @@ https://zindisorani.zaroktv.com.tr/hls/0/stream.m3u8
 http://avrstream.com:1935/live/kidcohd/playlist.m3u8
 #EXTINF:-1 tvg-name="Afarin tv"tvg-id=""tvg-logo="https://i.postimg.cc/QCRGLPBS/Afarin-Kids-200.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Afarin tv
 https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Afarin tv (Server 2)"tvg-id=""tvg-logo="https://i.postimg.cc/QCRGLPBS/Afarin-Kids-200.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Afarin tv (Server 2)
+http://afarintv.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="Afarin tv (Server 3)"tvg-id=""tvg-logo="https://i.postimg.cc/QCRGLPBS/Afarin-Kids-200.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Afarin tv (Server 3)
+http://afarintv2.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="Zarok Sorani"tvg-id=""tvg-logo="https://i.postimg.cc/g0fvZH6Q/Zarok-200.jpg"tvg-chno=""group-title="Kids & Family":http-referrer="",Zarok Sorani
 https://zindisorani.zaroktv.com.tr/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Zarok Kurmanji"tvg-id=""tvg-logo="https://i.postimg.cc/g0fvZH6Q/Zarok-200.jpg"tvg-chno=""group-title="Kids & Family":http-referrer="",Zarok Kurmanji
@@ -3698,6 +3724,8 @@ https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg
 https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8
 #EXTINF:-1 tvg-name="WildEarth"tvg-id="WildEarth.za@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/Vhv5gjN.png"tvg-chno=""group-title="Documentary":http-referrer="",WildEarth
 https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
+#EXTINF:-1 tvg-name="Nat Geo Wild"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/HoeaQJC.png"tvg-chno=""group-title="Documentary":http-referrer="",Nat Geo Wild
+http://e9f411eb.ottolok.net/iptv/YDFRWUQHUKMN2V/133/index.m3u8
 #EXTINF:-1 tvg-name="Zylo Into Crime"tvg-id="IntoCrime.fr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/43at4M2.png"tvg-chno=""group-title="Documentary":http-referrer="",Zylo Into Crime
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Нано ТВ"tvg-id="Nano.ru@HD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/dYj3XDa.png"tvg-chno=""group-title="Documentary":http-referrer="",Нано ТВ
@@ -12090,6 +12118,8 @@ https://jmp2.uk/plu-5e8df4bc16e34700077e77d3.m3u8
 https://d1n314cytqn9r3.cloudfront.net/XITE_80s_Flashback.m3u8
 #EXTINF:-1 tvg-name="Travelxp"tvg-id="travelxp-fr"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/HUWEnc5.png"tvg-chno=""group-title="Lifestyle & Travel":http-referrer="",Travelxp
 https://8f2e9d0b11c24eafb34c1e151467b631.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-fr_TravelXPFR/playlist.m3u8
+#EXTINF:-1 tvg-name="4K Travel TV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/4k-travel-tv.png"tvg-chno=""group-title="Lifestyle & Travel":http-referrer="",4K Travel TV
+https://streams2.sofast.tv/sofast2/v1/01977dd01f661ebd47042b72b0c07c/01977dd12cc51ebd416a3eb5c6c77f/4k_travel_tv_3500k.m3u8
 #EXTINF:-1 tvg-name=""tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-02-3029981f-f43e-49d5-b0f3-55156ab12e12.webp"tvg-chno=""group-title="Lifestyle & Travel":http-referrer="",Outdoor TV
 https://amg00718-outdoorchannela-outdoortvnz-samsungnz-lylq4.amagi.tv/playlist/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-name="4UV"tvg-id="USBD70000412"tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD70000412_20250520T211332SQUARE.png"tvg-chno="2954"group-title="Lifestyle & Travel":http-referrer="",4UV
@@ -17602,6 +17632,8 @@ http://54.37.19.157/TV5MONDE/index.m3u8
 https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/playlist.m3u8
 #EXTINF:-1 tvg-name="Vosges Télévision"tvg-id="VosgesTV.fr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/7y7ancc.png"tvg-chno=""group-title="France & Belgium":http-referrer="",Vosges Télévision
 https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8
+#EXTINF:-1 tvg-name="Alpe d'Huez TV"tvg-id="AlpedHuezTV.fr"tvg-logo="https://i.imgur.com/090tCQ5.png"tvg-chno=""group-title="France & Belgium":http-referrer="",Alpe d'Huez TV
+https://edge13.vedge.infomaniak.com:443/livecast/adhtv/halabja88.m3u8
 #EXTINF:-1 tvg-name="Assen TV"tvg-id="AssenTV.nl@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/upik15D.png"tvg-chno=""group-title="Netherlands":http-referrer="",Assen TV
 https://takeoff.jetstre.am/?account=OmroepAssen&file=OmroepAssenTV/playlist.m3u8&output=playlist.m3u8&protocol=https&service=webdav&type=live
 #EXTINF:-1 tvg-name="AT5"tvg-id="AT5.nl@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/iAiSlEL.png"tvg-chno=""group-title="Netherlands":http-referrer="",AT5
@@ -17770,6 +17802,12 @@ https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
 #EXTINF:-1 tvg-name="NOW TV"tvg-id="NOWTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/5EYjWK7.png"tvg-chno=""group-title="Turkey":http-referrer="",NOW TV
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
+#EXTINF:-1 tvg-name="NOW TV (Server 2)"tvg-id="NOWTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/5EYjWK7.png"tvg-chno=""group-title="Turkey":http-referrer="",NOW TV (Server 2)
+http://edge01.cdn.omxx.net/live/tr/tr/unit/now_tv/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="Show TV"tvg-id="ShowTV.tr"tvg-logo="https://i.imgur.com/1l7SCCu.png"tvg-chno=""group-title="Turkey":http-referrer="",Show TV
+http://edge01.cdn.omxx.net/live/tr/tr/unit/show_tv/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="Beyaz TV HD"tvg-id="BeyazTV.tr"tvg-logo="https://i.imgur.com/uykIdML.png"tvg-chno=""group-title="Turkey":http-referrer="",Beyaz TV HD
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beyaz_tv_hd/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="teve2"tvg-id="teve2.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/tvl-teve2-tr.png"tvg-chno=""group-title="Turkey":http-referrer="",teve2
 https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd
 #EXTINF:-1 tvg-name="360 TV"tvg-id="360.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/agn47sQ.png"tvg-chno=""group-title="Turkey":http-referrer="",360 TV
