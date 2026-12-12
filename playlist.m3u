@@ -1414,6 +1414,26 @@ http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-nova-sport1/live_fullhd
 http://api.353505.xyz:80/live/123/123/528.ts
 #EXTINF:-1 tvg-name="NAT GEO HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/fc072bd9fa-w.png"tvg-chno=""group-title="National Geographic":http-referrer="",NAT GEO HD
 http://190.64.129.98:8080/NATGEO/index.m3u8
+#EXTINF:-1 tvg-name="Nat Geo Wild"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/HoeaQJC.png"tvg-chno=""group-title="National Geographic":http-referrer="",Nat Geo Wild
+http://e9f411eb.ottolok.net/iptv/YDFRWUQHUKMN2V/133/index.m3u8
+#EXTINF:-1 tvg-name="ch321"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",ch321
+http://iptv.prosto.tv:7000/ch321/video.m3u8?secret=pafoa7eu
+#EXTINF:-1 tvg-name="ch325"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",ch325
+http://iptv.prosto.tv:7000/ch325/video.m3u8?secret=pafoa7eu
+#EXTINF:-1 tvg-name="ch327"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",ch327
+http://iptv.prosto.tv:7000/ch327/video.m3u8?secret=pafoa7eu
+#EXTINF:-1 tvg-name="ch328"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",ch328
+http://iptv.prosto.tv:7000/ch328/video.m3u8?secret=pafoa7eu
+#EXTINF:-1 tvg-name="ch330"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",ch330
+http://iptv.prosto.tv:7000/ch330/video.m3u8?secret=pafoa7eu
+#EXTINF:-1 tvg-name="ch341"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",ch341
+http://iptv.prosto.tv:7000/ch341/video.m3u8?secret=pafoa7eu
+#EXTINF:-1 tvg-name="ch344"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",ch344
+http://iptv.prosto.tv:7000/ch344/video.m3u8?secret=pafoa7eu
+#EXTINF:-1 tvg-name="Animal"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",Animal
+http://49.0.64.96:8007/Animal
+#EXTINF:-1 tvg-name="linear-80.frequency.stream"tvg-id=""tvg-logo=""tvg-chno=""group-title="National Geographic":http-referrer="",linear-80.frequency.stream
+https://linear-80.frequency.stream/dist/localnow/80/hls/master/playlist_1280x720.m3u8
 #EXTINF:-1 tvg-name="PBS Nature"tvg-id="PBSNature.us@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/Brry7cZ.png"tvg-chno=""group-title="National Geographic":http-referrer="",PBS Nature
 https://d3mr43kyql7wgk.cloudfront.net/PBS_Nature.m3u8
 #EXTINF:-1 tvg-name="Love Nature"tvg-id="700418"tvg-logo="https://canvas-lb.tubitv.com/opts/0iGeAKWjBWGBjg==/1c502e7b-e295-4f49-a248-cbe59b17d0f1/CHgQeDoFMS4xLjlAAQ=="tvg-chno=""group-title="National Geographic":http-referrer="",Love Nature
@@ -3724,8 +3744,6 @@ https://amg01415-waterbearnetwor-waterbear-samsunguk-1h0y8.amagi.tv/playlist/amg
 https://amg00735-videosolutionsa-wedobigdocs-ono-0urlz.amagi.tv/playlist/amg00735-videosolutionsa-wedobigdocs-ono/playlist.m3u8
 #EXTINF:-1 tvg-name="WildEarth"tvg-id="WildEarth.za@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/Vhv5gjN.png"tvg-chno=""group-title="Documentary":http-referrer="",WildEarth
 https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
-#EXTINF:-1 tvg-name="Nat Geo Wild"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/HoeaQJC.png"tvg-chno=""group-title="Documentary":http-referrer="",Nat Geo Wild
-http://e9f411eb.ottolok.net/iptv/YDFRWUQHUKMN2V/133/index.m3u8
 #EXTINF:-1 tvg-name="Zylo Into Crime"tvg-id="IntoCrime.fr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/43at4M2.png"tvg-chno=""group-title="Documentary":http-referrer="",Zylo Into Crime
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Нано ТВ"tvg-id="Nano.ru@HD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/dYj3XDa.png"tvg-chno=""group-title="Documentary":http-referrer="",Нано ТВ
