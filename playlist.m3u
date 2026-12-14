@@ -59,7 +59,7 @@ http://line.trxdnscloud.ru:80/live/1naebx0n1p/en1cy28eqj/818054.ts
 https://andam.uk/ytlive/nrtsport/index.m3u8
 #EXTINF:-1 tvg-name="NRT SPORT (Server 2)"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-79a2df00-ba4e-478e-8643-b88389879db9.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT SPORT
 http://edge01.cdn.omxx.net/live/ku/ku/unit/nrt_sport/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="NRT 4"tvg-id="NRT4.iq"tvg-logo="https://cdn.phototourl.com/member/2026-10-31-1bd8d9e6-6d4e-4406-9926-af6911b27521.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT 4
+#EXTINF:-1 tvg-name="NRT 4"tvg-id="NRT4.iq"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/nrt4.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT 4
 http://edge01.cdn.omxx.net/live/ku/ku/unit/nrt4/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="UTV"tvg-id="UTV.iq"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/9qFHjnu.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",UTV
 http://edge01.cdn.omxx.net/live/ku/ku/unit/utv/tracks-v1a1/mono.ts.m3u8
