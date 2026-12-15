@@ -9,14 +9,14 @@ https://hlspackager.akamaized.net/live/DB/RUDAW/HLS/RUDAW.m3u8
 #EXTVLCOPT:http-referrer=https://www.kurdmax.tv/
 https://stream.kurdmax.tv/app/kurdmax-sorani1/ts:playlist.m3u8
 #EXTINF:-1 tvg-name="Kurdmax Sorani (Server 2)"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-09-26-1ade9d85-23c5-40ce-95c0-b179297dc072.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Kurdmax Sorani
-http://edge01.cdn.omxx.net/live/ku/ku/unit/kurdmax/tracks-v1a1/mono.ts.m3u8
+http://edge01.cdn.omxx.net/live/ku/ku/unit/kurdmax/index.m3u8
 #EXTINF:-1 tvg-name="Kurdmax Kurmanji"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-09-26-1ade9d85-23c5-40ce-95c0-b179297dc072.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="https://stream.kurdmax.tv/",Kurdmax Kurmanji
 #EXTVLCOPT:http-referrer=https://stream.kurdmax.tv/
 https://stream.kurdmax.tv/app/kurdmax-kurmanji2/medialist_917977731947844006_hls.m3u8
 #EXTINF:-1 tvg-name="Kurdmax Music"tvg-id="KurdMaxMusic.iq"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/io-kurdmax-music.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Kurdmax Music
 http://edge01.cdn.omxx.net/live/ku/ku/unit/kurdmax_music/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Kurdmax Show"tvg-id="KurdMaxShow.iq"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/XTmyGmL.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Kurdmax Show
-http://edge01.cdn.omxx.net/live/ku/ku/unit/kurdmax_show/tracks-v1a1/mono.ts.m3u8
+http://edge01.cdn.omxx.net/live/ku/ku/unit/kurdmax_show/index.m3u8
 #EXTINF:-1 tvg-name="Channel 8 KU" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Channel8corp.png/960px-Channel8corp.png" tvg-chno="" group-title="Kurdish Channels" http-referrer="",Channel 8 KU
 https://live.channel8.com/Channel8-Kurdish/index.m3u8
 #EXTINF:-1 tvg-name="K 24"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-f52cf35b-7fce-41ef-8a34-33a24d1bd326.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",K 24
@@ -52,31 +52,31 @@ https://live20.bozztv.com/giatv/giatv-halabja88garyan/halabja88garyan/chunks.m3u
 #EXTINF:-1 tvg-name="NRT"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-1bd8d9e6-6d4e-4406-9926-af6911b27521.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT
 http://api.353505.xyz:80/live/123/123/2897.ts
 #EXTINF:-1 tvg-name="NRT (Server 2)"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-1bd8d9e6-6d4e-4406-9926-af6911b27521.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT
-http://edge01.cdn.omxx.net/live/ku/ku/unit/nrt/tracks-v1a1/mono.ts.m3u8
+http://edge01.cdn.omxx.net/live/ku/ku/unit/nrt/index.m3u8
 #EXTINF:-1 tvg-name="NRT HD"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-1bd8d9e6-6d4e-4406-9926-af6911b27521.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT HD
 http://line.trxdnscloud.ru:80/live/1naebx0n1p/en1cy28eqj/818054.ts
 #EXTINF:-1 tvg-name="NRT SPORT"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-79a2df00-ba4e-478e-8643-b88389879db9.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT SPORT
 https://andam.uk/ytlive/nrtsport/index.m3u8
 #EXTINF:-1 tvg-name="NRT SPORT (Server 2)"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-31-79a2df00-ba4e-478e-8643-b88389879db9.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT SPORT
 http://edge01.cdn.omxx.net/live/ku/ku/unit/nrt_sport/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-name="NRT 4"tvg-id="NRT4.iq"tvg-logo="https://cdn.phototourl.com/member/2026-10-31-1bd8d9e6-6d4e-4406-9926-af6911b27521.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT 4
+#EXTINF:-1 tvg-name="NRT 4"tvg-id="NRT4.iq"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/nrt4.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NRT 4
 http://edge01.cdn.omxx.net/live/ku/ku/unit/nrt4/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="UTV"tvg-id="UTV.iq"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/9qFHjnu.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",UTV
-http://edge01.cdn.omxx.net/live/ku/ku/unit/utv/tracks-v1a1/mono.ts.m3u8
+http://edge01.cdn.omxx.net/live/ku/ku/unit/utv/index.m3u8
 #EXTINF:-1 tvg-name="WAR TV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/war-tv.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",WAR TV
-http://edge01.cdn.omxx.net/live/ku/ku/unit/war/tracks-v1a1/mono.ts.m3u8
+http://edge01.cdn.omxx.net/live/ku/ku/unit/war/index.m3u8
 #EXTINF:-1 tvg-name="AVA SPORT TV"tvg-id=""tvg-logo="https://cv19.panaccess.com/public/images/10187/ava_sport.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",AVA SPORT TV
 https://andam.uk/ytlive/dang/index.m3u8
 #EXTINF:-1 tvg-name="AVA SPORT 2"tvg-id=""tvg-logo="https://cv19.panaccess.com/public/images/10187/ava_sport.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",AVA SPORT 2
 http://edge01.cdn.omxx.net/live/ku/ku/unit/Ava_Sport/index.m3u8
 #EXTINF:-1 tvg-name="NEW MOVIES"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/bnar-movies.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NEW MOVIES
 https://cdn.karwan.tv/bnar-movies/index.m3u8
+#EXTINF:-1 tvg-name="NEW ACTION"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/bnar-movies.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",NEW ACTION
+https://cdn.karwan.tv/bnar-action/index.m3u8
 #EXTINF:-1 tvg-name="Biner Sport"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-04-4d81d374-c026-49b3-bb7b-64c51b7e08b2.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Biner Sport
 https://lbgo.bozztv.com/ssh101/live/biner-zaxo/chunks.m3u8
 #EXTINF:-1 tvg-name="Gewher Sport"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-01-8d278736-be6b-4a95-8225-a8008307d382.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Gewher Sport
 https://cdn.karwan.tv/gewher-sport/index.m3u8
-#EXTINF:-1 tvg-name="BARIN Movies"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/barin-movies.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",BARIN Movies
-https://cdn.karwan.tv/barin-movies/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Gali Kurdistan"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-04-886726ad-84bc-42ff-a04e-6650e01c32dc.jpg"tvg-chno=""group-title="Kurdish Channels":http-referrer="",Gali Kurdistan
 https://live.host247.net/gk/gksat/playlist.m3u8
 #EXTINF:-1 tvg-name="VARZESH SPORT"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/5647fc1154-w.png"tvg-chno=""group-title="Kurdish Channels":http-referrer="",VARZESH SPORT
@@ -1433,7 +1433,7 @@ http://iptv.prosto.tv:7000/ch344/video.m3u8?secret=pafoa7eu
 #EXTINF:-1 tvg-name="Animal"tvg-id=""tvg-logo="https://cdn.phototourl.com/free/2026-09-16-ff800a85-594e-4c63-ba94-b9fa13f9a853.webp"tvg-chno=""group-title="National Geographic":http-referrer="",Animal
 http://49.0.64.96:8007/Animal
 #EXTINF:-1 tvg-name="linear-80.frequency.stream"tvg-id=""tvg-logo="https://cdn.phototourl.com/free/2026-09-16-ff800a85-594e-4c63-ba94-b9fa13f9a853.webp"tvg-chno=""group-title="National Geographic":http-referrer="",linear-80.frequency.stream
-https://linear-80.frequency.stream/dist/localnow/80/hls/master/playlist_1280x720.m3u8
+https://linear-80.frequency.stream/dist/localnow/80/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-name="PBS Nature"tvg-id="PBSNature.us@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/Brry7cZ.png"tvg-chno=""group-title="National Geographic":http-referrer="",PBS Nature
 https://d3mr43kyql7wgk.cloudfront.net/PBS_Nature.m3u8
 #EXTINF:-1 tvg-name="Love Nature"tvg-id="700418"tvg-logo="https://canvas-lb.tubitv.com/opts/0iGeAKWjBWGBjg==/1c502e7b-e295-4f49-a248-cbe59b17d0f1/CHgQeDoFMS4xLjlAAQ=="tvg-chno=""group-title="National Geographic":http-referrer="",Love Nature
@@ -1581,7 +1581,7 @@ https://183.giatvcdn.com/giatv/giatv-onekids/onekids/playlist.m3u8
 #EXTINF:-1 tvg-name="Zarok TV"tvg-id=""tvg-logo="https://kurdtvs.net/uploads/zaroktv.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Zarok TV
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Zarok TV (Server 2)"tvg-id=""tvg-logo="https://kurdtvs.net/uploads/zaroktv.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Zarok TV
-http://edge01.cdn.omxx.net/live/ku/ku/unit/zarok_tv/tracks-v1a1/mono.ts.m3u8
+http://edge01.cdn.omxx.net/live/ku/ku/unit/zarok_tv/index.m3u8
 #EXTINF:-1 tvg-name="Afarin Baxcha"tvg-id=""tvg-logo="https://i.postimg.cc/4xRkBDRx/Afarin-Baxcha-200.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Afarin Baxcha
 https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
 #EXTINF:-1 tvg-name="ZNAR KIDS"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/OkPqFNY.png"tvg-chno=""group-title="Kids & Family":http-referrer="",ZNAR KIDS
@@ -8582,10 +8582,6 @@ https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admi
 https://win.holol.com/live/sunnah/playlist.m3u8
 #EXTINF:-1 tvg-name="SAUDI QURAN TV"tvg-id=""tvg-logo=""tvg-chno=""group-title="Religious":http-referrer="",SAUDI QURAN TV
 https://win.holol.com/live/quran/playlist.m3u8
-#EXTINF:-1 tvg-name="AL QURAN KAREEM"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-30-80ea6605-ad84-4433-a54c-a2c61f5c3c94.jpg"tvg-chno=""group-title="Religious":http-referrer="",AL QURAN KAREEM
-https://win.holol.com/live/quran/chunklist_w1967448292.m3u8
-#EXTINF:-1 tvg-name="AL SUNNAH"tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-30-8c488311-bed6-4d84-b974-5efef4c21764.jpg"tvg-chno=""group-title="Religious":http-referrer="",AL SUNNAH
-https://win.holol.com/live/sunnah/chunklist_w812271973.m3u8
 #EXTINF:-1 tvg-name="Sikh Ratnavali" tvg-id="" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/9b43911f42d41a830545872837ac58a2.png" tvg-chno="" group-title="Religious" http-referrer="",Sikh Ratnavali
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?cb=[CACHEBUSTER]&AV_WIDTH=[ADS.W]&AV_HEIGHT=[ADS.H]&AV_APPNAME=[ADS.APP_NAME]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_CCPA=[ADS.US_PRIVACY]&AV_GDPR=[ADS.GDPR]&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_URL=&AV_CONTENT_TITLE=&AV_CONTENT_EPISODE=&AV_CONTENT_SERIES=&AV_CONTENT_SEASON=&AV_CONTENT_KEYWORDS=&AV_CONTENT_NETWORK=&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_LENGTH=&AV_VAUTH=[ADS.VAUTH]&AV_DNT=[ADS.DNT]&Content_Id=[ADS.ADS_CONTENTID]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_OSVERS=[ADS.DEVICE_OSV]&AVS_SSAIID=689c3bde5f1792f0bd0480eb&AV_CONTENT_LANGUAGE=pa&AV_CONTENT_GENRE=Music&AV_CONTENT_CAT=IAB1-6&AV_CONTENT_RATING=TV-PG&AV_CLIENT_SECTION=SevenColorsBroadcasting_SikhRatnavali&content_channel_name=Sikh%20Ratnavali&content_livestream=1&AV_CONTENT_PROVIDER=Seven%20Colors%20Broadcasting%20Pvt%20Ltd&ads.vidaa_ads_param=1190602996
 #EXTINF:-1 tvg-name="Dove"tvg-id="d93912b4b21158fd95af2ceb8979c586"tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/d93912b4b21158fd95af2ceb8979c586/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1738599967209_DoveRefresh_RokuLinear_260X147.png"tvg-chno="276"group-title="Religious":http-referrer="",Dove
@@ -12137,7 +12133,7 @@ https://d1n314cytqn9r3.cloudfront.net/XITE_80s_Flashback.m3u8
 #EXTINF:-1 tvg-name="Travelxp"tvg-id="travelxp-fr"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/HUWEnc5.png"tvg-chno=""group-title="Lifestyle & Travel":http-referrer="",Travelxp
 https://8f2e9d0b11c24eafb34c1e151467b631.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-fr_TravelXPFR/playlist.m3u8
 #EXTINF:-1 tvg-name="4K Travel TV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/4k-travel-tv.png"tvg-chno=""group-title="Lifestyle & Travel":http-referrer="",4K Travel TV
-https://streams2.sofast.tv/sofast2/v1/01977dd01f661ebd47042b72b0c07c/01977dd12cc51ebd416a3eb5c6c77f/4k_travel_tv_3500k.m3u8
+https://streams2.sofast.tv/sofast2/v1/01977dd01f661ebd47042b72b0c07c/01977dd12cc51ebd416a3eb5c6c77f/playlist.m3u8
 #EXTINF:-1 tvg-name=""tvg-id=""tvg-logo="https://cdn.phototourl.com/member/2026-10-02-3029981f-f43e-49d5-b0f3-55156ab12e12.webp"tvg-chno=""group-title="Lifestyle & Travel":http-referrer="",Outdoor TV
 https://amg00718-outdoorchannela-outdoortvnz-samsungnz-lylq4.amagi.tv/playlist/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8
 #EXTINF:-1 tvg-name="4UV"tvg-id="USBD70000412"tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD70000412_20250520T211332SQUARE.png"tvg-chno="2954"group-title="Lifestyle & Travel":http-referrer="",4UV
@@ -17813,7 +17809,7 @@ https://video.uitzending.tv:19360/zo34/zo34.m3u8
 #EXTINF:-1 tvg-name="TRT 1"tvg-id="TRT1.tr@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png"tvg-chno=""group-title="Turkey":http-referrer="",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="ATV"tvg-id="ATV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/HyVUwFC.png"tvg-chno=""group-title="Turkey":http-referrer="",ATV
-http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
+http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 #EXTINF:-1 tvg-name="Kanal D"tvg-id="KanalD.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/9o1atM6.png"tvg-chno=""group-title="Turkey":http-referrer="",Kanal D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
 #EXTINF:-1 tvg-name="Star TV"tvg-id="StarTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/9O3DHRB.png"tvg-chno=""group-title="Turkey":http-referrer="",Star TV
@@ -17821,11 +17817,11 @@ https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41
 #EXTINF:-1 tvg-name="NOW TV"tvg-id="NOWTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/5EYjWK7.png"tvg-chno=""group-title="Turkey":http-referrer="",NOW TV
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
 #EXTINF:-1 tvg-name="NOW TV (Server 2)"tvg-id="NOWTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/5EYjWK7.png"tvg-chno=""group-title="Turkey":http-referrer="",NOW TV
-http://edge01.cdn.omxx.net/live/tr/tr/unit/now_tv/tracks-v1a1/mono.ts.m3u8
+http://edge01.cdn.omxx.net/live/tr/tr/unit/now_tv/index.m3u8
 #EXTINF:-1 tvg-name="Show TV"tvg-id="ShowTV.tr"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/1l7SCCu.png"tvg-chno=""group-title="Turkey":http-referrer="",Show TV
-http://edge01.cdn.omxx.net/live/tr/tr/unit/show_tv/tracks-v1a1/mono.ts.m3u8
+http://edge01.cdn.omxx.net/live/tr/tr/unit/show_tv/index.m3u8
 #EXTINF:-1 tvg-name="Beyaz TV HD"tvg-id="BeyazTV.tr"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/uykIdML.png"tvg-chno=""group-title="Turkey":http-referrer="",Beyaz TV HD
-http://edge01.cdn.omxx.net/live/tr/tr/unit/beyaz_tv_hd/tracks-v1a1/mono.ts.m3u8
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beyaz_tv_hd/index.m3u8
 #EXTINF:-1 tvg-name="teve2"tvg-id="teve2.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/tvl-teve2-tr.png"tvg-chno=""group-title="Turkey":http-referrer="",teve2
 https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd
 #EXTINF:-1 tvg-name="360 TV"tvg-id="360.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/agn47sQ.png"tvg-chno=""group-title="Turkey":http-referrer="",360 TV
@@ -18500,9 +18496,9 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/197?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/238?Billybob.rulez!
 #EXTINF:-1 tvg-name="AD Sport 2 HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/y1I2jFK.png"tvg-chno=""group-title="Arabic TV":http-referrer="",AD Sport 2 HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/239?Billybob.rulez!
-#EXTINF:-1 tvg-name="SPORTS NEWS HD" tvg-id="" tvg-logo="https://i.imgur.com/IjN1Nhm.png" tvg-chno="" group-title="Arabic TV" http-referrer="",SPORTS NEWS HD
+#EXTINF:-1 tvg-name="SPORTS NEWS HD" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/IjN1Nhm.png" tvg-chno="" group-title="Arabic TV" http-referrer="",SPORTS NEWS HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/240?Billybob.rulez!
-#EXTINF:-1 tvg-name="YAS Sports HD" tvg-id="" tvg-logo="https://i.imgur.com/EVJuFRs.png" tvg-chno="" group-title="Arabic TV" http-referrer="",YAS Sports HD
+#EXTINF:-1 tvg-name="YAS Sports HD" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/EVJuFRs.png" tvg-chno="" group-title="Arabic TV" http-referrer="",YAS Sports HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/242?Billybob.rulez!
 #EXTINF:-1 tvg-name="KSA Sports 1"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/ONKNOAp.png"tvg-chno=""group-title="Arabic TV":http-referrer="",KSA Sports 1
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/246?Billybob.rulez!
@@ -18520,7 +18516,7 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/267?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/268?Billybob.rulez!
 #EXTINF:-1 tvg-name="Saudi Ch for Sunnah HD"tvg-id=""tvg-logo=""tvg-chno=""group-title="Arabic TV":http-referrer="",Saudi Ch for Sunnah HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/269?Billybob.rulez!
-#EXTINF:-1 tvg-name="Ressala HD" tvg-id="" tvg-logo="https://i.imgur.com/wzU41aN.png" tvg-chno="" group-title="Arabic TV" http-referrer="",Ressala HD
+#EXTINF:-1 tvg-name="Ressala HD" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/wzU41aN.png" tvg-chno="" group-title="Arabic TV" http-referrer="",Ressala HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/273?Billybob.rulez!
 #EXTINF:-1 tvg-name="Aflam 7"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/cTLj7Yt.png"tvg-chno=""group-title="Arabic TV":http-referrer="",Aflam 7
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/347?Billybob.rulez!
@@ -18562,7 +18558,7 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/673?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/678?Billybob.rulez!
 #EXTINF:-1 tvg-name="EL BILAD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/7c1JjCd.png"tvg-chno=""group-title="Arabic TV":http-referrer="",EL BILAD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/682?Billybob.rulez!
-#EXTINF:-1 tvg-name="TUNISIA" tvg-id="" tvg-logo="https://i.imgur.com/EePmh2R.png" tvg-chno="" group-title="Arabic TV" http-referrer="",TUNISIA
+#EXTINF:-1 tvg-name="TUNISIA" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/EePmh2R.png" tvg-chno="" group-title="Arabic TV" http-referrer="",TUNISIA
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/683?Billybob.rulez!
 #EXTINF:-1 tvg-name="Nessma"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/66CJtdz.png"tvg-chno=""group-title="Arabic TV":http-referrer="",Nessma
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/684?Billybob.rulez!
@@ -18580,7 +18576,7 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/696?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/697?Billybob.rulez!
 #EXTINF:-1 tvg-name="Attessia TV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/kmfRNVy.png"tvg-chno=""group-title="Arabic TV":http-referrer="",Attessia TV
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/698?Billybob.rulez!
-#EXTINF:-1 tvg-name="MOROCCO" tvg-id="" tvg-logo="https://i.imgur.com/QFzCKRa.png" tvg-chno="" group-title="Arabic TV" http-referrer="",MOROCCO
+#EXTINF:-1 tvg-name="MOROCCO" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/QFzCKRa.png" tvg-chno="" group-title="Arabic TV" http-referrer="",MOROCCO
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/699?Billybob.rulez!
 #EXTINF:-1 tvg-name="2M Maroc"tvg-id=""tvg-logo="http://www.casasat.com/pics/1552305_2mtv.jpg"tvg-chno=""group-title="Arabic TV":http-referrer="",2M Maroc
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/700?Billybob.rulez!
@@ -18612,7 +18608,7 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/718?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/719?Billybob.rulez!
 #EXTINF:-1 tvg-name="Al Maghribia"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/7GaahYh.png"tvg-chno=""group-title="Arabic TV":http-referrer="",Al Maghribia
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/720?Billybob.rulez!
-#EXTINF:-1 tvg-name="Medi1 TV" tvg-id="" tvg-logo="https://i.imgur.com/2AawZD8.jpeg" tvg-chno="" group-title="Arabic TV" http-referrer="",Medi1 TV
+#EXTINF:-1 tvg-name="Medi1 TV" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/2AawZD8.png" tvg-chno="" group-title="Arabic TV" http-referrer="",Medi1 TV
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/721?Billybob.rulez!
 #EXTINF:-1 tvg-name="2M"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/PJYTfHi.png"tvg-chno=""group-title="Arabic TV":http-referrer="",2M
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/722?Billybob.rulez!
@@ -18632,7 +18628,7 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/729?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/730?Billybob.rulez!
 #EXTINF:-1 tvg-name="2M"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/PJYTfHi.png"tvg-chno=""group-title="Arabic TV":http-referrer="",2M
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/731?Billybob.rulez!
-#EXTINF:-1 tvg-name="Medi1 TV" tvg-id="" tvg-logo="https://i.imgur.com/2AawZD8.jpeg" tvg-chno="" group-title="Arabic TV" http-referrer="",Medi1 TV
+#EXTINF:-1 tvg-name="Medi1 TV" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/2AawZD8.png" tvg-chno="" group-title="Arabic TV" http-referrer="",Medi1 TV
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/732?Billybob.rulez!
 #EXTINF:-1 tvg-name="Al Maghribia"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/7GaahYh.png"tvg-chno=""group-title="Arabic TV":http-referrer="",Al Maghribia
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/733?Billybob.rulez!
@@ -18668,13 +18664,13 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/1095?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/1141?Billybob.rulez!
 #EXTINF:-1 tvg-name="MOVIES 4K 1" tvg-id="" tvg-logo="https://static.moviestvnetwork.com/images/fran_modal/franchise_modal_marquee_wide_v2.jpg" tvg-chno="" group-title="Arabic TV" http-referrer="",MOVIES 4K 1
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/1342?Billybob.rulez!
-#EXTINF:-1 tvg-name="MOVIES 4K 2" tvg-id="" tvg-logo="https://i.imgur.com/ndf8v1j.png" tvg-chno="" group-title="Arabic TV" http-referrer="",MOVIES 4K 2
+#EXTINF:-1 tvg-name="MOVIES 4K 2" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/ndf8v1j.png" tvg-chno="" group-title="Arabic TV" http-referrer="",MOVIES 4K 2
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/1343?Billybob.rulez!
 #EXTINF:-1 tvg-name="MOVIES 4K 3" tvg-id="" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3643.png" tvg-chno="" group-title="Arabic TV" http-referrer="",MOVIES 4K 3
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/1344?Billybob.rulez!
-#EXTINF:-1 tvg-name="SERIES 4K 1" tvg-id="" tvg-logo="https://i.imgur.com/MSc8YZY.png" tvg-chno="" group-title="Arabic TV" http-referrer="",SERIES 4K 1
+#EXTINF:-1 tvg-name="SERIES 4K 1" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/MSc8YZY.png" tvg-chno="" group-title="Arabic TV" http-referrer="",SERIES 4K 1
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/1346?Billybob.rulez!
-#EXTINF:-1 tvg-name="SERIES 4K 2" tvg-id="" tvg-logo="https://i.imgur.com/MSc8YZY.png" tvg-chno="" group-title="Arabic TV" http-referrer="",SERIES 4K 2
+#EXTINF:-1 tvg-name="SERIES 4K 2" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/MSc8YZY.png" tvg-chno="" group-title="Arabic TV" http-referrer="",SERIES 4K 2
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/1347?Billybob.rulez!
 #EXTINF:-1 tvg-name="BARAEAM 4K"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/7woV4Cz.png"tvg-chno=""group-title="Arabic TV":http-referrer="",BARAEAM 4K
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/1348?Billybob.rulez!
@@ -18728,9 +18724,9 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2257?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2260?Billybob.rulez!
 #EXTINF:-1 tvg-name="TV5 Monde Maghreb Orient HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/tqz4M37.png"tvg-chno=""group-title="Arabic TV":http-referrer="",TV5 Monde Maghreb Orient HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2261?Billybob.rulez!
-#EXTINF:-1 tvg-name="Tunisia 1 HD" tvg-id="" tvg-logo="https://i.imgur.com/dyfdLna.png" tvg-chno="" group-title="Arabic TV" http-referrer="",Tunisia 1 HD
+#EXTINF:-1 tvg-name="Tunisia 1 HD" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/dyfdLna.png" tvg-chno="" group-title="Arabic TV" http-referrer="",Tunisia 1 HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2329?Billybob.rulez!
-#EXTINF:-1 tvg-name="Tunisia 2 HD" tvg-id="" tvg-logo="https://i.imgur.com/qISgdAr.png" tvg-chno="" group-title="Arabic TV" http-referrer="",Tunisia 2 HD
+#EXTINF:-1 tvg-name="Tunisia 2 HD" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/qISgdAr.png" tvg-chno="" group-title="Arabic TV" http-referrer="",Tunisia 2 HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2330?Billybob.rulez!
 #EXTINF:-1 tvg-name="Arryadia FULL HD"tvg-id=""tvg-logo="http://www.casasat.com/pics/2623845_arryadia.jpg"tvg-chno=""group-title="Arabic TV":http-referrer="",Arryadia FULL HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2331?Billybob.rulez!
@@ -18884,7 +18880,7 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2731?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2732?Billybob.rulez!
 #EXTINF:-1 tvg-name="Alsouriya TV-HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/8FILgXT.png"tvg-chno=""group-title="Arabic TV":http-referrer="",Alsouriya TV-HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2733?Billybob.rulez!
-#EXTINF:-1 tvg-name="Arirang HD" tvg-id="" tvg-logo="https://i.imgur.com/kk2MdNC.png" tvg-chno="" group-title="Arabic TV" http-referrer="",Arirang HD
+#EXTINF:-1 tvg-name="Arirang HD" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/kk2MdNC.png" tvg-chno="" group-title="Arabic TV" http-referrer="",Arirang HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2734?Billybob.rulez!
 #EXTINF:-1 tvg-name="Awdeh HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/NEEB8NH.png"tvg-chno=""group-title="Arabic TV":http-referrer="",Awdeh HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2735?Billybob.rulez!
@@ -18928,7 +18924,7 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2757?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2759?Billybob.rulez!
 #EXTINF:-1 tvg-name="RUDAW TV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/Zo3IWOn.png"tvg-chno=""group-title="Arabic TV":http-referrer="",RUDAW TV
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2760?Billybob.rulez!
-#EXTINF:-1 tvg-name="SABA HD" tvg-id="" tvg-logo="https://i.imgur.com/iaegMMm.png" tvg-chno="" group-title="Arabic TV" http-referrer="",SABA HD
+#EXTINF:-1 tvg-name="SABA HD" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/iaegMMm.png" tvg-chno="" group-title="Arabic TV" http-referrer="",SABA HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2761?Billybob.rulez!
 #EXTINF:-1 tvg-name="SUHAIL TV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/wgSGdkv.png"tvg-chno=""group-title="Arabic TV":http-referrer="",SUHAIL TV
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2762?Billybob.rulez!
@@ -18944,7 +18940,7 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2766?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2767?Billybob.rulez!
 #EXTINF:-1 tvg-name="TAHA"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/hdsrxvX.png"tvg-chno=""group-title="Arabic TV":http-referrer="",TAHA
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2768?Billybob.rulez!
-#EXTINF:-1 tvg-name="TCHAD TV HD" tvg-id="" tvg-logo="https://i.imgur.com/ePgnp68.png" tvg-chno="" group-title="Arabic TV" http-referrer="",TCHAD TV HD
+#EXTINF:-1 tvg-name="TCHAD TV HD" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/ePgnp68.png" tvg-chno="" group-title="Arabic TV" http-referrer="",TCHAD TV HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2769?Billybob.rulez!
 #EXTINF:-1 tvg-name="TRT KURDI"tvg-id=""tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/TRT_Kurd%C3%AE_logo.svg/960px-TRT_Kurd%C3%AE_logo.svg.png"tvg-chno=""group-title="Arabic TV":http-referrer="",TRT KURDI
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2771?Billybob.rulez!
@@ -18970,7 +18966,7 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2786?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2787?Billybob.rulez!
 #EXTINF:-1 tvg-name="ALLAHDAH TV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/v9VOJC1.png"tvg-chno=""group-title="Arabic TV":http-referrer="",ALLAHDAH TV
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2788?Billybob.rulez!
-#EXTINF:-1 tvg-name="ALWAQIE TV HD" tvg-id="" tvg-logo="https://i.imgur.com/kJCCtQI.png" tvg-chno="" group-title="Arabic TV" http-referrer="",ALWAQIE TV HD
+#EXTINF:-1 tvg-name="ALWAQIE TV HD" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/kJCCtQI.png" tvg-chno="" group-title="Arabic TV" http-referrer="",ALWAQIE TV HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2790?Billybob.rulez!
 #EXTINF:-1 tvg-name="AVA TV"tvg-id=""tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/83/Ava_logo_2013.svg"tvg-chno=""group-title="Arabic TV":http-referrer="",AVA TV
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2791?Billybob.rulez!
@@ -19038,7 +19034,7 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2824?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2825?Billybob.rulez!
 #EXTINF:-1 tvg-name="MTA3"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/m3PEldJ.png"tvg-chno=""group-title="Arabic TV":http-referrer="",MTA3
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2827?Billybob.rulez!
-#EXTINF:-1 tvg-name="Misr ELBald" tvg-id="" tvg-logo="https://i.imgur.com/dfKxdbt.png" tvg-chno="" group-title="Arabic TV" http-referrer="",Misr ELBald
+#EXTINF:-1 tvg-name="Misr ELBald" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/dfKxdbt.png" tvg-chno="" group-title="Arabic TV" http-referrer="",Misr ELBald
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2828?Billybob.rulez!
 #EXTINF:-1 tvg-name="NourSat"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/6Zs5rx4.png"tvg-chno=""group-title="Arabic TV":http-referrer="",NourSat
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2830?Billybob.rulez!
@@ -19072,7 +19068,7 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2849?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2850?Billybob.rulez!
 #EXTINF:-1 tvg-name="AlHadath Alyoum"tvg-id=""tvg-logo="https://i.ibb.co/sd2k94pS/Final-Hadath.png"tvg-chno=""group-title="Arabic TV":http-referrer="",AlHadath Alyoum
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2851?Billybob.rulez!
-#EXTINF:-1 tvg-name="Alhayat Muslsalat" tvg-id="" tvg-logo="https://i.imgur.com/vVM7I4a.png" tvg-chno="" group-title="Arabic TV" http-referrer="",Alhayat Muslsalat
+#EXTINF:-1 tvg-name="Alhayat Muslsalat" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/vVM7I4a.png" tvg-chno="" group-title="Arabic TV" http-referrer="",Alhayat Muslsalat
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2852?Billybob.rulez!
 #EXTINF:-1 tvg-name="Jawhara FM-TV"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/mRSQ5bP.png"tvg-chno=""group-title="Arabic TV":http-referrer="",Jawhara FM-TV
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2854?Billybob.rulez!
@@ -19114,9 +19110,9 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2879?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2880?Billybob.rulez!
 #EXTINF:-1 tvg-name="Madrastna 1"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/8M5hquk.png"tvg-chno=""group-title="Arabic TV":http-referrer="",Madrastna 1
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2881?Billybob.rulez!
-#EXTINF:-1 tvg-name="N Africa" tvg-id="" tvg-logo="https://i.imgur.com/4MYjMsD.png" tvg-chno="" group-title="Arabic TV" http-referrer="",N Africa
+#EXTINF:-1 tvg-name="N Africa" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/4MYjMsD.png" tvg-chno="" group-title="Arabic TV" http-referrer="",N Africa
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2882?Billybob.rulez!
-#EXTINF:-1 tvg-name="Syria 2 HD" tvg-id="" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" tvg-chno="" group-title="Arabic TV" http-referrer="",Syria 2 HD
+#EXTINF:-1 tvg-name="Syria 2 HD" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/FjuVuXF.png" tvg-chno="" group-title="Arabic TV" http-referrer="",Syria 2 HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2883?Billybob.rulez!
 #EXTINF:-1 tvg-name="Syria News"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/G17eCq6.png"tvg-chno=""group-title="Arabic TV":http-referrer="",Syria News
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2884?Billybob.rulez!
@@ -19138,7 +19134,7 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2891?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2892?Billybob.rulez!
 #EXTINF:-1 tvg-name="Chinguit"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/acUPRii.png"tvg-chno=""group-title="Arabic TV":http-referrer="",Chinguit
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2893?Billybob.rulez!
-#EXTINF:-1 tvg-name="ERI TV" tvg-id="" tvg-logo="https://i.imgur.com/nx03blS.png" tvg-chno="" group-title="Arabic TV" http-referrer="",ERI TV
+#EXTINF:-1 tvg-name="ERI TV" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/nx03blS.png" tvg-chno="" group-title="Arabic TV" http-referrer="",ERI TV
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2895?Billybob.rulez!
 #EXTINF:-1 tvg-name="El Mahadra"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/ArW6bTZ.png"tvg-chno=""group-title="Arabic TV":http-referrer="",El Mahadra
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2896?Billybob.rulez!
@@ -19176,7 +19172,7 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2911?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2912?Billybob.rulez!
 #EXTINF:-1 tvg-name="2M NAT"tvg-id=""tvg-logo=""tvg-chno=""group-title="Arabic TV":http-referrer="",2M NAT
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2913?Billybob.rulez!
-#EXTINF:-1 tvg-name="Aghani" tvg-id="" tvg-logo="https://i.imgur.com/lW0SgCa.png" tvg-chno="" group-title="Arabic TV" http-referrer="",Aghani
+#EXTINF:-1 tvg-name="Aghani" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/lW0SgCa.png" tvg-chno="" group-title="Arabic TV" http-referrer="",Aghani
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2914?Billybob.rulez!
 #EXTINF:-1 tvg-name="Almajd 01"tvg-id=""tvg-logo=""tvg-chno=""group-title="Arabic TV":http-referrer="",Almajd 01
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2915?Billybob.rulez!
@@ -20652,7 +20648,7 @@ https://linear-1016.frequency.stream/dist/stirr/1016/hls/master/playlist.m3u8
 https://a-cdn.klowdtv.com/live2/asn/playlist.m3u8
 #EXTINF:-1 tvg-name="Artist of the Year"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/xumo-88896035.png"tvg-chno=""group-title="Free Streaming (FAST)":http-referrer="",Artist of the Year
 https://d3cm8xyrjwa22p.cloudfront.net/30504/88896035/hls/master.m3u8?ads.xumo_channelId=88896035
-#EXTINF:-1 tvg-name="Automotion" tvg-id="" tvg-logo="https://i.imgur.com/ebf2uc7.png" tvg-chno="" group-title="Free Streaming (FAST)" http-referrer="",Automotion
+#EXTINF:-1 tvg-name="Automotion" tvg-id="" tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/ebf2uc7.png" tvg-chno="" group-title="Free Streaming (FAST)" http-referrer="",Automotion
 https://streams2.sofast.tv/sofastplayout/0c3229e2-6ca5-4714-859e-c0ac6b9aa58a_0_HLS/master.m3u8
 #EXTINF:-1 tvg-name="BBC Impossible"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/unTvrpe.png"tvg-chno=""group-title="Free Streaming (FAST)":http-referrer="",BBC Impossible
 https://bbc-impossible-1-us.xumo.wurl.tv/playlist.m3u8

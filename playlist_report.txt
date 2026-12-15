@@ -1,8 +1,8 @@
-M3U Cleaner report - 2026-12-14 11:05:40
+M3U Cleaner report - 2026-12-15 17:06:23
 Source: playlist.m3u
 Output: playlist.m3u
 
-Total channels kept:  22048
+Total channels kept:  22046
 Blocked (blocklist):  0 (KEPT, needs your OK)
 Duplicate links:      6 (KEPT, needs your OK)
 Malformed links:      0 (KEPT, needs your OK)
@@ -20,7 +20,7 @@ Malformed links:      0 (KEPT, needs your OK)
   News: 990
   Entertainment: 526
   Music: 760
-  Religious: 596
+  Religious: 594
   Quran: 512
   Comedy: 216
   Crime & Mystery: 151
