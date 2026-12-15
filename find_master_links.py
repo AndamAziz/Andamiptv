@@ -18,6 +18,9 @@ Name, logo, group and position are never changed; only the URL line.
 Usage:
   python find_master_links.py playlist.m3u              # dry run: report only
   python find_master_links.py playlist.m3u --apply      # also rewrite playlist.m3u (+ --snapshot)
+
+The weekly workflow (.github/workflows/master-links.yml) applies the changes and pushes them to main
+automatically right after finding them.
 """
 import argparse
 import re
@@ -180,19 +183,18 @@ def main():
         print(line)
 
     if a.apply and found:
-        # Two qualities of one channel in the same group (e.g. 480p + 720p) can lead to the same master;
-        # the nightly build would then drop one as a duplicate. Only the first gets the master, and an
-        # entry is skipped when its master is already in that group.
-        group = lambda l: (re.search(r'group-title="([^"]*)"', l) or [0, ""])[1]
-        taken = {(group(lines[i]), no_query(lines[j].strip())) for i, j in entries(lines)}
-        applied, skipped = {}, 0
+        # No duplicates: a master is used only if that link is not already anywhere in the playlist
+        # (any group). Two qualities of one channel can lead to the same master: only the first gets it.
+        # A skipped entry keeps its old link exactly as it is (nothing is deleted).
+        taken = {no_query(lines[j].strip()) for i, j in entries(lines)}
+        applied, skipped = {}, []
         for i, j in entries(lines):
             u = lines[j].strip()
             if 'tvg-type="' in lines[i] or u not in found:
                 continue
-            key = (group(lines[i]), no_query(found[u]))
+            key = no_query(found[u])
             if key in taken:
-                skipped += 1
+                skipped.append((lines[i].rsplit(",", 1)[-1].strip(), u, found[u]))
                 continue
             taken.add(key)
             lines[j] = found[u]
@@ -205,7 +207,11 @@ def main():
                 if 'tvg-type="' not in ls[i] and ls[j].strip() in applied:
                     ls[j] = applied[ls[j].strip()]
             snap.write_text("\n".join(ls), encoding="utf-8")
-        print(f"applied {len(applied)} replacement(s), skipped {skipped} (master already in the same group)")
+        extra = ["", f"applied: {len(applied)}", f"skipped (master already in the playlist, old link kept): {len(skipped)}"]
+        extra += [f"  {n}\n    kept: {u}\n    already in playlist: {m}" for n, u, m in skipped]
+        with open(a.report, "a", encoding="utf-8") as f:
+            f.write("\n".join(extra) + "\n")
+        print(f"applied {len(applied)} replacement(s), skipped {len(skipped)} (master already in the playlist)")
     return 0
 
 
