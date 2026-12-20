@@ -1,8 +1,8 @@
-M3U Cleaner report - 2026-12-19 02:45:47
+M3U Cleaner report - 2026-12-20 02:27:46
 Source: playlist.m3u
 Output: playlist.m3u
 
-Total channels kept:  22056
+Total channels kept:  22057
 Blocked (blocklist):  0 (KEPT, needs your OK)
 Duplicate links:      6 (KEPT, needs your OK)
 Malformed links:      0 (KEPT, needs your OK)
@@ -81,7 +81,7 @@ Malformed links:      0 (KEPT, needs your OK)
   Western: 53
   Free Classics: 35
   Unnamed Films: 4
-  Turkish Drama: 5282
+  Turkish Drama: 5283
   Arabic Drama: 59
   Turkish TV Shows: 814
   Documentary Series: 83
