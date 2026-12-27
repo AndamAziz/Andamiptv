@@ -1710,9 +1710,9 @@ https://amg01796-amg01796c19-rakuten-gb-7486.playouts.now.amagi.tv/playlist/amg0
 https://amagi-streams.akamaized.net/hls/live/2120483/cbckids/master.m3u8
 #EXTINF:-1 tvg-name="Kidoodle.TV"tvg-id="KidoodleTV.ca@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/MaFtbM5.png"tvg-chno=""group-title="Kids & Family":http-referrer="",Kidoodle.TV
 https://amg07653-apmc-amg07653c9-samsung-us-8740.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="LooLoo Kids"tvg-id=""tvg-logo=""tvg-chno=""group-title="Kids & Family":http-referrer="",LooLoo Kids
+#EXTINF:-1 tvg-name="LooLoo Kids" tvg-id="" tvg-logo="https://tv.loolookids.com/assets/identity/logo.png" tvg-chno="" group-title="Kids & Family" http-referrer="",LooLoo Kids
 https://amg02757-amg02757c5-samsung-gb-5765.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkenfast-samsunggb/playlist.m3u8
-#EXTINF:-1 tvg-name="LooLoo Kids TV"tvg-id=""tvg-logo=""tvg-chno=""group-title="Kids & Family":http-referrer="",LooLoo Kids TV
+#EXTINF:-1 tvg-name="LooLoo Kids TV" tvg-id="" tvg-logo="https://tv.loolookids.com/assets/identity/logo.png" tvg-chno="" group-title="Kids & Family" http-referrer="",LooLoo Kids TV
 https://amg02757-amg02757c3-rakuten-de-6135.playouts.now.amagi.tv/playlist/amg02757-loolookids-llkdefast-rakutende/playlist.m3u8
 #EXTINF:-1 tvg-name="Baby Shark TV"tvg-id="RakutenTV-UK_baby-shark-tv"tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/a037e33c-a084-4a63-b433-b227d0bc2c59.jpeg"tvg-chno=""group-title="Kids & Family":http-referrer="",Baby Shark TV
 https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/playlist.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=com.rakutentv.web&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_categories=IAB1&ads.content_genre=animation%2Cchildren&ads.content_livestream=0&ads.device_lmt=0&ads.device_make=chrome&ads.device_model=GENERIC&ads.device_type=web&ads.device_year=1970&ads.env=prod&ads.extra_eids=&ads.gam_correlator=283910008697892&ads.gdpr_consent=&ads.ifa_type=ppid&ads.inv_partner_domain=rakuten.tv&ads.ip=185.164.139.44&ads.market=uk&ads.network_name=RakutenTV&ads.nonce=&ads.os_language=&ads.placement=1&ads.player_height=1080&ads.player_width=1920&ads.pod_type=playerpage_midroll&ads.ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads.prodq=1&ads.rating=7&ads.rtv_content_id=3587&ads.rtv_content_language=en&ads.rtvid=271858&ads.streaming_id=4897b5c5-3e91-4c1f-b4ab-900da368ed15&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&ads.wurl_channel_id=696
@@ -18914,7 +18914,7 @@ http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2752?Billybob.rulez!
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2753?Billybob.rulez!
 #EXTINF:-1 tvg-name="LIBYA SPORT 1 HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/8pPhlQr.png"tvg-chno=""group-title="Arabic TV":http-referrer="",LIBYA SPORT 1 HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2754?Billybob.rulez!
-#EXTINF:-1 tvg-name="LIBYA TRIPOLY TV"tvg-id=""tvg-logo=""tvg-chno=""group-title="Arabic TV":http-referrer="",LIBYA TRIPOLY TV
+#EXTINF:-1 tvg-name="LIBYA TRIPOLY TV" tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpfoMImVkp9l_fD6h4MFmkl7w6hJSPC-1DtwozmpNRDti5HLQKNJPrIF6W&s=10" tvg-chno="" group-title="Arabic TV" http-referrer="",LIBYA TRIPOLY TV
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2755?Billybob.rulez!
 #EXTINF:-1 tvg-name="MUSAWA HD"tvg-id=""tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/GB2Q9kl.png"tvg-chno=""group-title="Arabic TV":http-referrer="",MUSAWA HD
 http://cms-ar.accesss.me:25461/Me37RYlfhw/717461472772/2756?Billybob.rulez!
