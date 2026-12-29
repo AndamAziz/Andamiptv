@@ -17809,19 +17809,15 @@ https://video.uitzending.tv:19360/zo34/zo34.m3u8
 #EXTINF:-1 tvg-name="TRT 1"tvg-id="TRT1.tr@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/TRT_1_logo_%282021-%29.svg/960px-TRT_1_logo_%282021-%29.svg.png"tvg-chno=""group-title="Turkey":http-referrer="",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="ATV"tvg-id="ATV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/HyVUwFC.png"tvg-chno=""group-title="Turkey":http-referrer="",ATV
-http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8
 #EXTINF:-1 tvg-name="Kanal D"tvg-id="KanalD.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/9o1atM6.png"tvg-chno=""group-title="Turkey":http-referrer="",Kanal D
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3
+#EXTINF:-1 tvg-name="Show TV"tvg-id="ShowTV.tr"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/1l7SCCu.png"tvg-chno=""group-title="Turkey":http-referrer="",Show TV
+http://edge01.cdn.omxx.net/live/tr/tr/unit/show_tv/index.m3u8
 #EXTINF:-1 tvg-name="Star TV"tvg-id="StarTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/9O3DHRB.png"tvg-chno=""group-title="Turkey":http-referrer="",Star TV
 https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3
 #EXTINF:-1 tvg-name="NOW TV"tvg-id="NOWTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/5EYjWK7.png"tvg-chno=""group-title="Turkey":http-referrer="",NOW TV
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
-#EXTINF:-1 tvg-name="NOW TV (Server 2)"tvg-id="NOWTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/5EYjWK7.png"tvg-chno=""group-title="Turkey":http-referrer="",NOW TV
-http://edge01.cdn.omxx.net/live/tr/tr/unit/now_tv/index.m3u8
-#EXTINF:-1 tvg-name="Show TV"tvg-id="ShowTV.tr"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/1l7SCCu.png"tvg-chno=""group-title="Turkey":http-referrer="",Show TV
-http://edge01.cdn.omxx.net/live/tr/tr/unit/show_tv/index.m3u8
-#EXTINF:-1 tvg-name="Beyaz TV HD"tvg-id="BeyazTV.tr"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/uykIdML.png"tvg-chno=""group-title="Turkey":http-referrer="",Beyaz TV HD
-http://edge01.cdn.omxx.net/live/tr/tr/unit/beyaz_tv_hd/index.m3u8
 #EXTINF:-1 tvg-name="teve2"tvg-id="teve2.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/tvl-teve2-tr.png"tvg-chno=""group-title="Turkey":http-referrer="",teve2
 https://demiroren.daioncdn.net/teve2/teve2.m3u8?ce=3&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd
 #EXTINF:-1 tvg-name="360 TV"tvg-id="360.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/agn47sQ.png"tvg-chno=""group-title="Turkey":http-referrer="",360 TV
@@ -17844,6 +17840,10 @@ https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="TRT Avaz"tvg-id="TRTAvaz.tr@SD"tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/TRT_Avaz_logo.svg/960px-TRT_Avaz_logo.svg.png"tvg-chno=""group-title="Turkey":http-referrer="",TRT Avaz
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="NOW TV (Server 2)"tvg-id="NOWTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/5EYjWK7.png"tvg-chno=""group-title="Turkey":http-referrer="",NOW TV
+http://edge01.cdn.omxx.net/live/tr/tr/unit/now_tv/index.m3u8
+#EXTINF:-1 tvg-name="Beyaz TV HD"tvg-id="BeyazTV.tr"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/uykIdML.png"tvg-chno=""group-title="Turkey":http-referrer="",Beyaz TV HD
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beyaz_tv_hd/index.m3u8
 #EXTINF:-1 tvg-name="Kanal D"tvg-id="KanalD.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/9o1atM6.png"tvg-chno=""group-title="Turkey":http-referrer="",Kanal D
 https://duhnet.hipodrom.com/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 #EXTINF:-1 tvg-name="Afroturk TV"tvg-id="AfroturkTV.tr@SD"tvg-logo="https://raw.githubusercontent.com/AndamAziz/Andamiptv/main/logos/fWlLvRA.png"tvg-chno=""group-title="Turkey":http-referrer="",Afroturk TV
@@ -23164,6 +23164,8 @@ https://vmcdn.ciner.com.tr/ht/2026/12/23/DB91A2D302ECC624AC2613BFBD3B34B5_1920x1
 https://vmcdn.ciner.com.tr/ht/2026/12/24/6A680F89BB125FB7C311969D6D7451A3_1920x1080.mp4
 #EXTINF:-1 tvg-name="Menekşe {tmdb-342184} - S01E15"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/f692utVcJJhbmK3biJYMGHPFTYv.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Menekşe {tmdb-342184} - S01E15
 https://vmcdn.ciner.com.tr/ht/2026/12/25/B5CF2BFEB37097F1777291377980ED19_1920x1080.mp4
+#EXTINF:-1 tvg-name="Menekşe {tmdb-342184} - S01E16"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/f692utVcJJhbmK3biJYMGHPFTYv.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Menekşe {tmdb-342184} - S01E16
+https://vmcdn.ciner.com.tr/ht/2026/12/28/30FA946B3DC2C134E3D3902CC5F16819_1920x1080.mp4
 #EXTINF:-1 tvg-name="Mira {tmdb-316474} - S01E01"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/sPTDlNpTCJkbDxVPlQvnOItDzuf.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Mira {tmdb-316474} - S01E01
 https://hlszone.com/cdn/hls/d1bbcdaceccf408733884005a511aa73/master.txt
 #EXTINF:-1 tvg-name="Mira {tmdb-316474} - S01E02"tvg-id=""tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/sPTDlNpTCJkbDxVPlQvnOItDzuf.jpg"tvg-chno=""tvg-type="series"group-title="Turkish Drama":http-referrer="",Mira {tmdb-316474} - S01E02
@@ -35624,6 +35626,10 @@ https://eu1.tabii.com/apigateway/pbr/v1/media/713777/713775.m3u8
 https://eu1.tabii.com/apigateway/pbr/v1/media/717448/717447.m3u8
 #EXTINF:-1 tvg-name="İpek'çe Sohbetler - S01E35"tvg-id=""tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w600/q85/52018_0-0-2557-3840.png"tvg-chno=""tvg-type="series"group-title="Documentary Series":http-referrer="",İpek'çe Sohbetler - S01E35
 https://eu1.tabii.com/apigateway/pbr/v1/media/717528/717527.m3u8
+#EXTINF:-1 tvg-name="İpek'çe Sohbetler - S01E36"tvg-id=""tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w600/q85/52018_0-0-2557-3840.png"tvg-chno=""tvg-type="series"group-title="Documentary Series":http-referrer="",İpek'çe Sohbetler - S01E36
+https://eu1.tabii.com/apigateway/pbr/v1/media/718499/718498.m3u8
+#EXTINF:-1 tvg-name="İpek'çe Sohbetler - S01E37"tvg-id=""tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w600/q85/52018_0-0-2557-3840.png"tvg-chno=""tvg-type="series"group-title="Documentary Series":http-referrer="",İpek'çe Sohbetler - S01E37
+https://eu1.tabii.com/apigateway/pbr/v1/media/718425/718424.m3u8
 #EXTINF:-1 tvg-name="Parola Vatan: Sıfır Terör - S01E01"tvg-id=""tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w600/q85/51505_0-0-2557-3840.png"tvg-chno=""tvg-type="series"group-title="Documentary Series":http-referrer="",Parola Vatan: Sıfır Terör - S01E01
 https://eu1.tabii.com/apigateway/pbr/v1/media/514040/514039.m3u8
 #EXTINF:-1 tvg-name="Parola Vatan: Sıfır Terör - S01E02"tvg-id=""tvg-logo="https://cms-tabii-public-image.tabii.com/int/webp/w600/q85/51505_0-0-2557-3840.png"tvg-chno=""tvg-type="series"group-title="Documentary Series":http-referrer="",Parola Vatan: Sıfır Terör - S01E02
